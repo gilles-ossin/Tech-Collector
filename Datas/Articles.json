@@ -27824,6 +27824,65 @@
       "created_at": "2026-11-28T07:35:30Z",
       "updated_at": "2026-11-28T17:26:44+00:00",
       "id": 884
+    },
+    {
+      "title": "INEC mock exercise: BVAS performs smoothly in Lagos; faults, absent officials and low turnout affect many states",
+      "slug": "inec-mock-exercise-bvas-performs-smoothly-in-lagos-faults-absent-officials-and-low-turnout-affect-many-states",
+      "is_active": false,
+      "summary": "The Independent National Electoral Commission (INEC) has staged its nationwide mock accreditation and result upload exercise, the last…",
+      "content": {
+        "title": "INEC mock exercise: BVAS performs smoothly in Lagos; faults, absent officials and low turnout affect many states",
+        "subtitle": "",
+        "desc": "The Independent National Electoral Commission (INEC) has staged its nationwide mock accreditation and result upload exercise, the last…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "editor_pick",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/inec-mock-exercise-bvas-perform-smoothly-lagos",
+      "q": [
+        "lagos"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/11/392687.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-28T20:12:36Z",
+      "updated_at": "2026-11-28T23:30:20+00:00",
+      "id": 885
+    },
+    {
+      "title": "Au Off de la Biennale de Dakar, le monde de la pêche photographié",
+      "slug": "au-off-de-la-biennale-de-dakar-le-monde-de-la-peche-photographie",
+      "is_active": false,
+      "summary": "À Dakar, la Biennale d'art contemporain bat son plein, jusqu'au 19 décembre. Et le Off, quelque 450 projets indépendants, s'invite partout dans la capitale : dans une chambre de notaires, des hôtels, des cours d'immeuble… et sur la plage de Ouakam, où un pêcheur et deux photographes exposent leurs clichés du monde de la pêche.",
+      "content": {
+        "title": "Au Off de la Biennale de Dakar, le monde de la pêche photographié",
+        "subtitle": "",
+        "desc": "À Dakar, la Biennale d'art contemporain bat son plein, jusqu'au 19 décembre. Et le Off, quelque 450 projets indépendants, s'invite partout dans la capitale : dans une chambre de notaires, des hôtels, des cours d'immeuble… et sur la plage de Ouakam, où un pêcheur et deux photographes exposent leurs clichés du monde de la pêche.",
+        "sections": []
+      },
+      "author_name": "Juliette Dubois",
+      "author_username": null,
+      "tags": [
+        "Reportage Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261128-au-off-de-la-biennale-de-dakar-le-monde-de-la-p%C3%AAche-photographi%C3%A9",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/dce053da-eb44-11f1-8cc1-1991d4929b54/w:1024/p:16x9/IMG-0496-5-1.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-28T23:05:46Z",
+      "updated_at": "2026-11-28T23:30:24+00:00",
+      "id": 886
     }
   ]
 }
