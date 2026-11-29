@@ -27972,6 +27972,157 @@
       "created_at": "2026-11-29T04:01:46Z",
       "updated_at": "2026-11-29T06:44:30+00:00",
       "id": 889
+    },
+    {
+      "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+      "slug": "the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it",
+      "is_active": false,
+      "summary": "Vodacom's plan to build data centres in Kenya has a demand problem.",
+      "content": {
+        "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+        "subtitle": "",
+        "desc": "Vodacom's plan to build data centres in Kenya has a demand problem.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "The Next Wave",
+        "Cassava",
+        "Strive Masiyiwa",
+        "Vodacom",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it",
+      "q": [
+        "kenya",
+        "ai",
+        "data"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/c8418d96-1557-4f33-a26f-09b6aaf33e47/Next_Wave_Hero_image_%2B__updated___latest__sponsor_asset___3_.png?t=1795961123"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-29T14:19:48Z",
+      "updated_at": "2026-11-29T17:33:38+00:00",
+      "id": 890
+    },
+    {
+      "title": "OPay to launch cybersecurity lab at the University of Calabar in 2027",
+      "slug": "opay-to-launch-cybersecurity-lab-at-the-university-of-calabar-in-2027",
+      "is_active": false,
+      "summary": "OPay has announced plans to open a cybersecurity laboratory at the University of Calabar (UniCal) in 2027, marking…",
+      "content": {
+        "title": "OPay to launch cybersecurity lab at the University of Calabar in 2027",
+        "subtitle": "",
+        "desc": "OPay has announced plans to open a cybersecurity laboratory at the University of Calabar (UniCal) in 2027, marking…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/opay-cybersecurity-lab-university-of-calabar",
+      "q": [
+        "cybersecurity"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/08/opayy.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-29T16:00:00Z",
+      "updated_at": "2026-11-29T17:33:43+00:00",
+      "id": 891
+    },
+    {
+      "title": "Bank of Ghana launches emergency crackdown, slashes bank and mobile money limits",
+      "slug": "bank-of-ghana-launches-emergency-crackdown-slashes-bank-and-mobile-money-limits",
+      "is_active": false,
+      "summary": "In response to recent cyberattacks on Ghana’s financial sector, the Bank of Ghana (BoG) has announced a reduction…",
+      "content": {
+        "title": "Bank of Ghana launches emergency crackdown, slashes bank and mobile money limits",
+        "subtitle": "",
+        "desc": "In response to recent cyberattacks on Ghana’s financial sector, the Bank of Ghana (BoG) has announced a reduction…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/bank-of-ghana-launches-emergency-crackdown",
+      "q": [
+        "ghana",
+        "mobile"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/11/image-85.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-29T15:11:41Z",
+      "updated_at": "2026-11-29T17:33:43+00:00",
+      "id": 892
+    },
+    {
+      "title": "Absa, Vodacom Partner to Tap Africa’s Growing Digital Finance Market",
+      "slug": "absa-vodacom-partner-to-tap-africas-growing-digital-finance-market",
+      "is_active": false,
+      "summary": "Absa Group and Vodacom South Africa have partnered to integrate banking and telecommunications services, seeking to capitalise on Africa’s expanding digital economy and growing demand for connected financial services. The collaboration will combine Absa’s banking capabilities with Vodacom’s telecommunications infrastructure to develop integrated digital services, loyalty programmes, device financing and connectivity solutions, as competition intensifies […] The post Absa, Vodacom Partner to Tap ",
+      "content": {
+        "title": "Absa, Vodacom Partner to Tap Africa’s Growing Digital Finance Market",
+        "subtitle": "",
+        "desc": "Absa Group and Vodacom South Africa have partnered to integrate banking and telecommunications services, seeking to capitalise on Africa’s expanding digital economy and growing demand for connected financial services. The collaboration will combine Absa’s banking capabilities with Vodacom’s telecommunications infrastructure to develop integrated digital services, loyalty programmes, device financing and connectivity solutions, as competition intensifies […] The post Absa, Vodacom Partner to Tap Africa’s Growing Digital Finance Market appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "James Musoba",
+      "author_username": null,
+      "tags": [
+        "Business",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/11/29/absa-vodacom-partner-to-tap-africas-growing-digital-finance-market",
+      "q": [
+        "africa",
+        "south africa",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-11-29T17:15:49Z",
+      "updated_at": "2026-11-29T17:33:44+00:00",
+      "id": 893
+    },
+    {
+      "title": "Afrique du Sud : des « hôtels » pour abeilles installés dans les grandes villes",
+      "slug": "afrique-du-sud-des-hotels-pour-abeilles-installes-dans-les-grandes-villes",
+      "is_active": false,
+      "summary": "À Johannesburg et au Cap, des centaines de petits hôtels en bois accueillent des abeilles solitaires. Installés dans les jardins de volontaires, ils permettent aux chercheurs d'étudier l'influence de l'urbanisation sur ces pollinisateurs, tout en sensibilisant les habitants à la biodiversité.",
+      "content": {
+        "title": "Afrique du Sud : des « hôtels » pour abeilles installés dans les grandes villes",
+        "subtitle": "",
+        "desc": "À Johannesburg et au Cap, des centaines de petits hôtels en bois accueillent des abeilles solitaires. Installés dans les jardins de volontaires, ils permettent aux chercheurs d'étudier l'influence de l'urbanisation sur ces pollinisateurs, tout en sensibilisant les habitants à la biodiversité.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/11/29/afrique-du-sud-des-hotels-pour-abeilles-installes-dans-les-grandes-villes",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/01/24/49/640x360_cmsv2_03333c39-db16-5a3e-87fd-da4c64f2482a-10012449.jpg?1795868107"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-29T10:44:21Z",
+      "updated_at": "2026-11-29T17:33:46+00:00",
+      "id": 894
     }
   ]
 }
