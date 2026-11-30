@@ -6435,6 +6435,210 @@
         "conference"
       ],
       "id": 248
+    },
+    {
+      "title": "Starlight Arena: AI Red-Teaming Competition",
+      "slug": "starlight-arena-ai-red-teaming-competition",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon Online",
+      "event_date": "2026-11-30",
+      "location": "En ligne",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/starlight-arena-ai-red-teaming-competition-lov04t-u",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Starlight%2520Arena%253A%2520AI%2520Red-Teaming%2520Competition,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Nov%252030%2520-%2520Dec%252013%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:42:17+00:00",
+      "updated_at": "2026-11-30T23:42:17+00:00",
+      "eventDate": "2026-11-30",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 249
+    },
+    {
+      "title": "Agents in Production 002: AI code you can trust",
+      "slug": "agents-in-production-002-ai-code-you-can-trust",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-03",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agents-in-production-002-ai-code-you-can-trust-imcg-lk5",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agents%2520in%2520Production%2520002%253A%2520AI%2520code%2520you%2520can%2520trust,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25203%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-03",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 250
+    },
+    {
+      "title": "Agents in Production 003: Keep them cheap and running",
+      "slug": "agents-in-production-003-keep-them-cheap-and-running",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-10",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agents-in-production-003-keep-them-cheap-and-running-5gx1bkre",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agents%2520in%2520Production%2520003%253A%2520Keep%2520them%2520cheap%2520and%2520running,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 251
+    },
+    {
+      "title": "AWS Notes + re:Invent re:Cap",
+      "slug": "aws-notes-re-invent-re-cap",
+      "is_active": false,
+      "description": "AWS meetup Online",
+      "event_date": "2026-12-16",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-notes-re-invent-re-cap-fkwep7bu",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520Notes%2520%252B%2520re%253AInvent%2520re%253ACap,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252016%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-16",
+      "q": [
+        "meetup"
+      ],
+      "id": 252
+    },
+    {
+      "title": "DevFest Morocco 26",
+      "slug": "devfest-morocco-26",
+      "is_active": false,
+      "description": "Google conference in Benguerir, Morocco",
+      "event_date": "2026-12-19",
+      "location": "Benguerir",
+      "type": "Conférence",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/dev-fest-morocco-26-72ytuy-d",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:DevFest%2520Morocco%252026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252019%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Benguerir%252C%2520Morocco,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-19",
+      "q": [
+        "conference",
+        "devfest",
+        "morocco"
+      ],
+      "id": 253
+    },
+    {
+      "title": "Where to Start with AI Automation in Your Company",
+      "slug": "where-to-start-with-ai-automation-in-your-company",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Barcelona, Spain",
+      "event_date": "2026-12-03",
+      "location": "Barcelona",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/where-to-start-with-ai-automation-in-your-company-edtbexqr",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Where%2520to%2520Start%2520with%2520AI%2520Automation%2520in%2520Your%2520Company,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25203%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Barcelona%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-03",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 254
+    },
+    {
+      "title": "AI x Voices #3",
+      "slug": "ai-x-voices-3",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Krakow, Poland",
+      "event_date": "2026-12-10",
+      "location": "Krakow",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-x-voices-3-fz6lu2tx",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520x%2520Voices%2520%25233,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Krakow%252C%2520Poland,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 255
+    },
+    {
+      "title": "PyPhoenix Meetup",
+      "slug": "pyphoenix-meetup",
+      "is_active": false,
+      "description": "Python meetup in Phoenix, United States",
+      "event_date": "2027-01-16",
+      "location": "Phoenix",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/py-phoenix-meetup-9jb-6fhi",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PyPhoenix%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Phoenix%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-11-30T23:43:21+00:00",
+      "updated_at": "2026-11-30T23:43:21+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "meetup"
+      ],
+      "id": 256
     }
   ]
 }
