@@ -31061,6 +31061,1333 @@
       "created_at": "2026-12-01T02:57:48Z",
       "updated_at": "2026-12-01T15:21:03+00:00",
       "id": 988
+    },
+    {
+      "title": "Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy",
+      "slug": "africa-eats-writes-down-7-7-million-truk-stake-after-fleet-discrepancy",
+      "is_active": false,
+      "summary": "Africa Eats, a Mauritius-listed investor in African food companies, has written off its $7.69 million investment in Rwandan trucking and cold chain startup TRUK after discovering the company operated six trucks, instead of the reported 22.",
+      "content": {
+        "title": "Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy",
+        "subtitle": "",
+        "desc": "Africa Eats, a Mauritius-listed investor in African food companies, has written off its $7.69 million investment in Rwandan trucking and cold chain startup TRUK after discovering the company operated six trucks, instead of the reported 22.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Venture Capital",
+        "Africa Eats",
+        "TRUK",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/africa-eats-writes-down-7-7m-truk-stake",
+      "q": [
+        "africa",
+        "african",
+        "startup"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T12:52:48Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 989
+    },
+    {
+      "title": "Onosajerhe: How a boy who lost his sight at nine became a teacher of blind AI coders",
+      "slug": "onosajerhe-how-a-boy-who-lost-his-sight-at-nine-became-a-teacher-of-blind-ai-coders",
+      "is_active": false,
+      "summary": "In this edition of My Life in Tech, JOHN ADOYI traces how Peace Onosajerhe turned early exclusion into technical mastery—from being handed video tutorials as a visually impaired learner to building BRAG26 and mentoring blind and low-vision developers in AI software engineering. In 2018, Peace Onosajerhe heard about Code Lagos, a free coding programme the […]",
+      "content": {
+        "title": "Onosajerhe: How a boy who lost his sight at nine became a teacher of blind AI coders",
+        "subtitle": "",
+        "desc": "In this edition of My Life in Tech, JOHN ADOYI traces how Peace Onosajerhe turned early exclusion into technical mastery—from being handed video tutorials as a visually impaired learner to building BRAG26 and mentoring blind and low-vision developers in AI software engineering. In 2018, Peace Onosajerhe heard about Code Lagos, a free coding programme the […]",
+        "sections": []
+      },
+      "author_name": "Adeola Olatunji",
+      "author_username": null,
+      "tags": [
+        "My Life In Tech",
+        "AI",
+        "coding",
+        "Software Engineer",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/onosajerhe-training-blind-software-engineers",
+      "q": [
+        "lagos",
+        "tech",
+        "software",
+        "ai"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/This-is-of-me-wearing-mirrored-blue-sunglasses-and-earphones-working-on-a-laptop-at-a-desk.-in-a-computer-lab-1024x1024.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T12:06:36Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 990
+    },
+    {
+      "title": "Uber riders in Kenya report fares up to twice their usual prices",
+      "slug": "uber-riders-in-kenya-report-fares-up-to-twice-their-usual-prices",
+      "is_active": false,
+      "summary": "Uber riders in Nairobi have reported paying up to twice their usual fares since mid-November, with some trips costing substantially more than those from competing services.",
+      "content": {
+        "title": "Uber riders in Kenya report fares up to twice their usual prices",
+        "subtitle": "",
+        "desc": "Uber riders in Nairobi have reported paying up to twice their usual fares since mid-November, with some trips costing substantially more than those from competing services.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Mobility",
+        "Uber",
+        "Uber Kenya",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/uber-riders-higher-prices-kenya",
+      "q": [
+        "kenya",
+        "nairobi"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-1-1024x576.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T10:31:10Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 991
+    },
+    {
+      "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
+      "slug": "circle-brings-its-stablecoin-infrastructure-ambitions-to-three-african-markets",
+      "is_active": false,
+      "summary": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty and the growing influence of the US dollar.",
+      "content": {
+        "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
+        "subtitle": "",
+        "desc": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty and the growing influence of the US dollar.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Cryptocurrency",
+        "Blockchain. Luno",
+        "Circle",
+        "cryptocurrency",
+        "Jeremy Allaire",
+        "stablecoins",
+        "usdc",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc",
+      "q": [
+        "africa",
+        "african",
+        "blockchain"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T08:40:03Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 992
+    },
+    {
+      "title": "The battle for South African e-commerce is getting tougher for Takealot",
+      "slug": "the-battle-for-south-african-e-commerce-is-getting-tougher-for-takealot",
+      "is_active": false,
+      "summary": "Takealot has spent more than a decade building its marketplace, logistics network and technology. As Amazon, Shein, Temu and local retailers expand their online operations, the South African e-commerce leader faces a tougher challenge: turning its scale into a lasting competitive advantage.",
+      "content": {
+        "title": "The battle for South African e-commerce is getting tougher for Takealot",
+        "subtitle": "",
+        "desc": "Takealot has spent more than a decade building its marketplace, logistics network and technology. As Amazon, Shein, Temu and local retailers expand their online operations, the South African e-commerce leader faces a tougher challenge: turning its scale into a lasting competitive advantage.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "Amazon South Africa",
+        "online retail",
+        "shein",
+        "South African e-commerce",
+        "takealot",
+        "Temu",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/takealot-sa-e-commerce-competition",
+      "q": [
+        "african",
+        "technology",
+        "e-commerce"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T07:14:27Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 993
+    },
+    {
+      "title": "👨🏿‍🚀TechCabal Daily – A $21 million menu",
+      "slug": "techcabal-daily-a-21-million-menu",
+      "is_active": false,
+      "summary": "In today's edition: LoftyInc closes $60 million fund || Chowdeck raises $21 million || Nation Media Group plans 150 job cuts || EBRD commits up to $75 million to African fund",
+      "content": {
+        "title": "👨🏿‍🚀TechCabal Daily – A $21 million menu",
+        "subtitle": "",
+        "desc": "In today's edition: LoftyInc closes $60 million fund || Chowdeck raises $21 million || Nation Media Group plans 150 job cuts || EBRD commits up to $75 million to African fund",
+        "sections": []
+      },
+      "author_name": "Emmanuel Nwosu",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "TC Daily",
+        "chowdeck",
+        "EBRD",
+        "LoftyInc",
+        "Nation Media Group",
+        "NMG",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/02/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-21-million-menu",
+      "q": [
+        "african"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553970"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T05:59:58Z",
+      "updated_at": "2026-12-02T14:59:19+00:00",
+      "id": 994
+    },
+    {
+      "title": "Stablecoins : Luno et Circle signent un protocole d’accord pour explorer l’USDC en Afrique du Sud, au Nigeria et au Kenya",
+      "slug": "stablecoins-luno-et-circle-signent-un-protocole-daccord-pour-explorer-lusdc-en-afrique-du-sud-au-nigeria-et-au-kenya",
+      "is_active": false,
+      "summary": "Le 1er décembre 2026, la plateforme d’actifs numériques Luno et Circle, émetteur de l’USDC, ont annoncé la signature d’un protocole d’accord (MOU) pour explorer le rôle de l’USDC et de l’infrastructure financière onchain en Afrique, d’abord en Afrique du Sud, au Nigeria et au Kenya. Il prévoit en premier lieu des actions d’information et de partage de connaissances avec des institutions ; l’écosystème de Circle (Circle Payments Network, Arc, StableFX) pourrait être évalué ensuite, sous réserve d",
+      "content": {
+        "title": "Stablecoins : Luno et Circle signent un protocole d’accord pour explorer l’USDC en Afrique du Sud, au Nigeria et au Kenya",
+        "subtitle": "",
+        "desc": "Le 1er décembre 2026, la plateforme d’actifs numériques Luno et Circle, émetteur de l’USDC, ont annoncé la signature d’un protocole d’accord (MOU) pour explorer le rôle de l’USDC et de l’infrastructure financière onchain en Afrique, d’abord en Afrique du Sud, au Nigeria et au Kenya. Il prévoit en premier lieu des actions d’information et de partage de connaissances avec des institutions ; l’écosystème de Circle (Circle Payments Network, Arc, StableFX) pourrait être évalué ensuite, sous réserve de la réglementation. Il s’agit d’un simple accord exploratoire : aucun produit, montant ni calendrier de déploiement n’a été annoncé. Un protocole d’accord annoncé le 1er décembre pour trois marchés Luno et Circle ont annoncé le 1er décembre 2026 la signature d’un protocole d’accord (memorandum of understanding, MOU) visant à explorer le rôle que l’USDC et l’infrastructure financière onchain pourraient jouer dans la « prochaine génération de la finance » en Afrique. Le périmètre initial couvre l",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Stablecoins-Luno-et-Circle-signent-un-protocole-d-accord-pour-explorer-l-USDC-en-Afrique-du-Sud-au-Nigeria-et-au-Kenya_a2600.html",
+      "q": [
+        "afrique",
+        "nigeria",
+        "kenya",
+        "blockchain",
+        "internet"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/98863490-69025368.jpg?v=1796198558"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T10:40:00Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 995
+    },
+    {
+      "title": "Nigeria : le haut débit dépasse pour la première fois 60 % de pénétration, à 130,25 millions d’abonnements",
+      "slug": "nigeria-le-haut-debit-depasse-pour-la-premiere-fois-60-de-penetration-a-130-25-millions-dabonnements",
+      "is_active": false,
+      "summary": "Selon les statistiques de la Commission nigériane des communications (NCC), la pénétration du haut débit a atteint 60,08 % en octobre 2026, contre 49,89 % un an plus tôt, avec 130,25 millions d’abonnements. La consommation de données a atteint un record de 1,81 million de téraoctets, en hausse de 46,7 % sur un an, et la 5G représente 5,25 % des abonnés. Les quatre opérateurs mobiles ont gagné 2,85 millions de lignes actives, pour un total de 202,96 millions ; MTN en a capté 53,2 % des gains, tan",
+      "content": {
+        "title": "Nigeria : le haut débit dépasse pour la première fois 60 % de pénétration, à 130,25 millions d’abonnements",
+        "subtitle": "",
+        "desc": "Selon les statistiques de la Commission nigériane des communications (NCC), la pénétration du haut débit a atteint 60,08 % en octobre 2026, contre 49,89 % un an plus tôt, avec 130,25 millions d’abonnements. La consommation de données a atteint un record de 1,81 million de téraoctets, en hausse de 46,7 % sur un an, et la 5G représente 5,25 % des abonnés. Les quatre opérateurs mobiles ont gagné 2,85 millions de lignes actives, pour un total de 202,96 millions ; MTN en a capté 53,2 % des gains, tandis que T2 est le seul à reculer. Le coup d’envoi du projet de fibre BRIDGE est prévu ce 2 décembre à Katsina, sans garantie de date. 60,08 % en octobre 2026, contre 49,89 % un an plus tôt La pénétration du haut débit au Nigeria a franchi le seuil de 60 % pour la première fois, selon les statistiques d’octobre 2026 publiées par la Commission nigériane des communications (NCC). Elle s’établit à 60,08 %, contre 59,05 % en septembre et 49,89 % en octobre 2025. La NCC dénombre 130 248 767 abonnement",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-le-haut-debit-depasse-pour-la-premiere-fois-60-de-penetration-a-13025-millions-d-abonnements_a2599.html",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/98863455-69025300.jpg?v=1796198403"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T09:55:00Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 996
+    },
+    {
+      "title": "Nigeria : Chowdeck lève 21 millions de dollars en série B pour accélérer son expansion en Afrique de l’Ouest",
+      "slug": "nigeria-chowdeck-leve-21-millions-de-dollars-en-serie-b-pour-accelerer-son-expansion-en-afrique-de-louest",
+      "is_active": false,
+      "summary": "Le 1er décembre 2026, la plateforme nigériane de livraison Chowdeck a annoncé une série B de 21 millions de dollars, co-menée par Novastar Ventures et Norrsken22, avec une participation importante de TLCOM et la présence d’Endeavor Catalyst. Elle revendique 3,5 millions d’utilisateurs et un pic de plus de 100 000 commandes en une journée en novembre, des chiffres qu’elle a elle-même communiqués. Les fonds iront aux opérations, au commerce express Chowstore, à des services financiers pour restaur",
+      "content": {
+        "title": "Nigeria : Chowdeck lève 21 millions de dollars en série B pour accélérer son expansion en Afrique de l’Ouest",
+        "subtitle": "",
+        "desc": "Le 1er décembre 2026, la plateforme nigériane de livraison Chowdeck a annoncé une série B de 21 millions de dollars, co-menée par Novastar Ventures et Norrsken22, avec une participation importante de TLCOM et la présence d’Endeavor Catalyst. Elle revendique 3,5 millions d’utilisateurs et un pic de plus de 100 000 commandes en une journée en novembre, des chiffres qu’elle a elle-même communiqués. Les fonds iront aux opérations, au commerce express Chowstore, à des services financiers pour restaurateurs et livreurs, et à l’ouverture de nouvelles villes. La valorisation n’a pas été dévoilée. Une série B de 21 millions de dollars co-menée par Novastar et Norrsken22 Chowdeck, plateforme nigériane de livraison de repas et de produits du quotidien, a annoncé le 1er décembre 2026, sur son blog, une série B de 21 millions de dollars. Le tour est co-mené par Novastar Ventures et Norrsken22, avec une « participation significative » de TLCOM ; Endeavor Catalyst, AAIC, GFR Fund, Unpopular Ventures,",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-Chowdeck-leve-21-millions-de-dollars-en-serie-B-pour-accelerer-son-expansion-en-Afrique-de-l-Ouest_a2598.html",
+      "q": [
+        "afrique",
+        "nigeria",
+        "ghana"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/98863398-69025265.jpg?v=1796198276"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T07:53:00Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 997
+    },
+    {
+      "title": "Livraison de repas : pourquoi les plateformes africaines peinent à rentabiliser leurs activités",
+      "slug": "livraison-de-repas-pourquoi-les-plateformes-africaines-peinent-a-rentabiliser-leurs-activites",
+      "is_active": false,
+      "summary": "Written by: Samira Njoya Portées par les usages numériques et l'intérêt des investisseurs, les plateformes de livraison se développent sur plusieurs marchés africains. Mais entre commissions, frais de transport et fidélisation des clients, leur équilibre financier reste difficile à atteindre. La livraison de repas attire toujours des investisseurs en Afrique, malgré les difficultés rencontrées par plusieurs plateformes du secteur. Le mardi 1er décembre, la start-up nigériane Chowdeck a annoncé u",
+      "content": {
+        "title": "Livraison de repas : pourquoi les plateformes africaines peinent à rentabiliser leurs activités",
+        "subtitle": "",
+        "desc": "Written by: Samira Njoya Portées par les usages numériques et l'intérêt des investisseurs, les plateformes de livraison se développent sur plusieurs marchés africains. Mais entre commissions, frais de transport et fidélisation des clients, leur équilibre financier reste difficile à atteindre. La livraison de repas attire toujours des investisseurs en Afrique, malgré les difficultés rencontrées par plusieurs plateformes du secteur. Le mardi 1er décembre, la start-up nigériane Chowdeck a annoncé une levée de fonds de 21 millions de dollars en série B. Présente dans 20 villes au Nigeria et au Ghana, l'entreprise revendique plus de 3,5 millions d'utilisateurs dans ces deux pays. Elle prévoit notamment de renforcer ses infrastructures logistiques et d'étendre son service de livraison de courses. Cette stratégie illustre une évolution du secteur : pour rentabiliser leurs activités, les plateformes cherchent à diversifier les produits et services proposés aux consommateurs. Le modèle économiq",
+        "sections": []
+      },
+      "author_name": "Samira Njoya",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "ECOMMERCE",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/tech/livraison-de-repas-pourquoi-les-plateformes-africaines-peinent-a-rentabiliser-leurs-activites",
+      "q": [
+        "afrique",
+        "nigeria",
+        "ghana",
+        "rwanda",
+        "abidjan",
+        "tech",
+        "mobile"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/3a5a3a29170e9861d8c2232070688eef_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T11:43:09Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 998
+    },
+    {
+      "title": "Cybersécurité en Afrique : comment l’IA redéfinit la lutte entre attaquants et défenseurs",
+      "slug": "cybersecurite-en-afrique-comment-lia-redefinit-la-lutte-entre-attaquants-et-defenseurs",
+      "is_active": false,
+      "summary": "Written by: Adoni Conrad Quenum Les lundi 16 et mardi 17 novembre s’est tenue à Cotonou, au Bénin, la 6e édition du Cyber Africa Forum. Divers sujets liés à la cybersécurité et à l’intelligence artificielle ont été au centre des débats lors des panels et des keynotes animés par des experts et des représentants des gouvernements. En marge du Cyber Africa Forum 2026, Ouanilo Medegan, directeur du Centre national d’investigations numériques (CNIN) du Bénin, a résumé en une phrase l’un des principau",
+      "content": {
+        "title": "Cybersécurité en Afrique : comment l’IA redéfinit la lutte entre attaquants et défenseurs",
+        "subtitle": "",
+        "desc": "Written by: Adoni Conrad Quenum Les lundi 16 et mardi 17 novembre s’est tenue à Cotonou, au Bénin, la 6e édition du Cyber Africa Forum. Divers sujets liés à la cybersécurité et à l’intelligence artificielle ont été au centre des débats lors des panels et des keynotes animés par des experts et des représentants des gouvernements. En marge du Cyber Africa Forum 2026, Ouanilo Medegan, directeur du Centre national d’investigations numériques (CNIN) du Bénin, a résumé en une phrase l’un des principaux enjeux de la cybersécurité à l’ère de l’intelligence artificielle (IA) lors du panel « Anatomie d’une crise de confiance numérique en Afrique ». Si cette technologie facilite la préparation et l’exécution des cyberattaques, elle offre également aux spécialistes de la sécurité de nouveaux moyens de détecter les menaces et de limiter leurs conséquences. « Nous avons observé une telle augmentation du nombre d’attaques, qui provient aussi de la vitesse à laquelle l’IA découvre des vulnérabilités a",
+        "sections": []
+      },
+      "author_name": "Adoni Conrad Quenum",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "EADMIN",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-en-afrique-comment-l-ia-redefinit-la-lutte-entre-attaquants-et-defenseurs",
+      "q": [
+        "africa",
+        "afrique",
+        "ghana",
+        "tech",
+        "machine learning",
+        "digital",
+        "internet"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/bf02142b75a6411469557e285a700ee5_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T07:47:30Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 999
+    },
+    {
+      "title": "Ghana : une task force pour renforcer la cybersécurité du secteur financier",
+      "slug": "ghana-une-task-force-pour-renforcer-la-cybersecurite-du-secteur-financier",
+      "is_active": false,
+      "summary": "Written by: Isaac K. Kassouwi L’accélération de la transformation numérique et le développement des paiements électroniques exposent davantage le secteur financier aux cybermenaces. La sécurisation des systèmes bancaires et des plateformes de paiement devient ainsi une préoccupation croissante pour les autorités. Le Ghana met en place une task force chargée d'enquêter sur les cyberattaques ciblant le secteur financier et de proposer des mesures pour renforcer la sécurité des systèmes bancaires e",
+      "content": {
+        "title": "Ghana : une task force pour renforcer la cybersécurité du secteur financier",
+        "subtitle": "",
+        "desc": "Written by: Isaac K. Kassouwi L’accélération de la transformation numérique et le développement des paiements électroniques exposent davantage le secteur financier aux cybermenaces. La sécurisation des systèmes bancaires et des plateformes de paiement devient ainsi une préoccupation croissante pour les autorités. Le Ghana met en place une task force chargée d'enquêter sur les cyberattaques ciblant le secteur financier et de proposer des mesures pour renforcer la sécurité des systèmes bancaires et de paiement numérique. Cette initiative intervient dans un contexte de perturbations des services financiers provoquées par des incidents de cybersécurité. Le ministre de la Communication, des Technologies numériques et de l'Innovation, Samuel Nartey George (photo, à droite), a piloté la constitution de cette équipe le mardi 1er décembre, à l'issue d'une réunion avec plusieurs institutions publiques, autorités de régulation, services de sécurité et opérateurs de paiement. Cette démarche fait s",
+        "sections": []
+      },
+      "author_name": "Isaac K. Kassouwi",
+      "author_username": null,
+      "tags": [
+        "Finance",
+        "FINTECH",
+        "EADMIN",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/finance/ghana-une-task-force-pour-renforcer-la-cybersecurite-du-secteur-financier",
+      "q": [
+        "ghana",
+        "digital",
+        "mobile",
+        "innovation"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/733d75668a4fe30c60a725a327a164e0_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T07:17:51Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1000
+    },
+    {
+      "title": "Verto décroche une licence de paiement à Malte pour l'axe Europe-Afrique",
+      "slug": "verto-decroche-une-licence-de-paiement-a-malte-pour-l-axe-europe-afrique",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Verto ouvre un nouveau chapitre européen avec son agrément de paiement à Malte. L'offre couvre 48 devises, dont l'euro, le naira, le shilling kenyan, le rand et les francs CFA (XAF et XOF), via SEPA (Espace unique de paiement en euros) et virements internationaux pour fluidifier les échanges commerciaux entre l'Europe et l'Afrique. Lire aussi: L’entreprise égyptienne de logistique Trella lève 22 millions $ pour le Moyen-Orient",
+      "content": {
+        "title": "Verto décroche une licence de paiement à Malte pour l'axe Europe-Afrique",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Verto ouvre un nouveau chapitre européen avec son agrément de paiement à Malte. L'offre couvre 48 devises, dont l'euro, le naira, le shilling kenyan, le rand et les francs CFA (XAF et XOF), via SEPA (Espace unique de paiement en euros) et virements internationaux pour fluidifier les échanges commerciaux entre l'Europe et l'Afrique. Lire aussi: L’entreprise égyptienne de logistique Trella lève 22 millions $ pour le Moyen-Orient",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/verto-decroche-une-licence-de-paiement-a-malte-pour-laxe-europe-afrique",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/6e0c1893055b1c347cb76613564741e9_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T07:05:49Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1001
+    },
+    {
+      "title": "La start-up tunisienne Cynoia lance Hannibal AI pour les équipes africaines",
+      "slug": "la-start-up-tunisienne-cynoia-lance-hannibal-ai-pour-les-equipes-africaines",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La plateforme tunisienne de gestion du travail Cynoia lance Hannibal AI, un assistant intelligent intégré à son espace collaboratif pour analyser projets, tâches et fichiers des équipes africaines dans neuf langues. L'outil s'ouvre aussi à ChatGPT, Claude et Cursor. Cynoia, qui compte plus de 7000 utilisateurs surtout en Afrique de l'Ouest, vise l'Égypte en 2027. Lire aussi: Payaza Africa rembourse intégralement 65,2 millions de dollars aux investisseurs",
+      "content": {
+        "title": "La start-up tunisienne Cynoia lance Hannibal AI pour les équipes africaines",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La plateforme tunisienne de gestion du travail Cynoia lance Hannibal AI, un assistant intelligent intégré à son espace collaboratif pour analyser projets, tâches et fichiers des équipes africaines dans neuf langues. L'outil s'ouvre aussi à ChatGPT, Claude et Cursor. Cynoia, qui compte plus de 7000 utilisateurs surtout en Afrique de l'Ouest, vise l'Égypte en 2027. Lire aussi: Payaza Africa rembourse intégralement 65,2 millions de dollars aux investisseurs",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/la-start-up-tunisienne-cynoia-lance-hannibal-ai-pour-les-equipes-africaines",
+      "q": [
+        "africa",
+        "afrique",
+        "ai"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/bc44a3a9332675bd0d88ffd664df6919_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:50:51Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1002
+    },
+    {
+      "title": "Le Britannique Yousend s'implante au Kenya avec Flex Money Transfer",
+      "slug": "le-britannique-yousend-s-implante-au-kenya-avec-flex-money-transfer",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La fintech londonienne Yousend étend ses activités au Kenya grâce à un partenariat avec Flex Money Transfer, établissement agréé par la Banque centrale kényane. Cette collaboration permet aux diasporas d’effectuer des transferts vers des portefeuilles mobiles et des comptes bancaires, tout en offrant des services de paiement et d’achat d’eSIM pour les voyageurs internationaux. Lire aussi: Le nigérian Miden s'allie à Visa pour lancer des cartes commerciales virtuelles en ",
+      "content": {
+        "title": "Le Britannique Yousend s'implante au Kenya avec Flex Money Transfer",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La fintech londonienne Yousend étend ses activités au Kenya grâce à un partenariat avec Flex Money Transfer, établissement agréé par la Banque centrale kényane. Cette collaboration permet aux diasporas d’effectuer des transferts vers des portefeuilles mobiles et des comptes bancaires, tout en offrant des services de paiement et d’achat d’eSIM pour les voyageurs internationaux. Lire aussi: Le nigérian Miden s'allie à Visa pour lancer des cartes commerciales virtuelles en Afrique",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/le-britannique-yousend-simplante-au-kenya-avec-flex-money-transfer",
+      "q": [
+        "afrique",
+        "kenya",
+        "fintech"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/5d6b82f07a77bb14bb9b5921ebfa9176_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:49:41Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1003
+    },
+    {
+      "title": "RDC : Rama Djuma évalue, prépare et connecte les start-up aux investisseurs",
+      "slug": "rdc-rama-djuma-evalue-prepare-et-connecte-les-start-up-aux-investisseurs",
+      "is_active": false,
+      "summary": "Written by: Melchior Koba L’accès aux capitaux demeure l’un des principaux freins à la croissance des jeunes pousses et des entreprises sur le continent africain. Face à ce constat, cet entrepreneur entend outiller les entreprises locales. Fondateur et directeur exécutif de Fondigne, l’entrepreneur congolais Rama Djuma (photo) mise sur la technologie pour réduire le déficit de financement des start-up et des petites et moyennes entreprises (PME). Lancée en 2025, sa plateforme numérique connecte ",
+      "content": {
+        "title": "RDC : Rama Djuma évalue, prépare et connecte les start-up aux investisseurs",
+        "subtitle": "",
+        "desc": "Written by: Melchior Koba L’accès aux capitaux demeure l’un des principaux freins à la croissance des jeunes pousses et des entreprises sur le continent africain. Face à ce constat, cet entrepreneur entend outiller les entreprises locales. Fondateur et directeur exécutif de Fondigne, l’entrepreneur congolais Rama Djuma (photo) mise sur la technologie pour réduire le déficit de financement des start-up et des petites et moyennes entreprises (PME). Lancée en 2025, sa plateforme numérique connecte les porteurs de projets africains aux investisseurs tout en structurant l’information financière et stratégique des jeunes pousses. Concrètement, les entrepreneurs créent un compte gratuit et renseignent leur activité, leur équipe, leur marché, leur produit, leurs finances et leur impact. Un système alimenté par l’intelligence artificielle analyse ces données et attribue une note sur 100 dans les 48 heures suivant la soumission d’un dossier complet. Un rapport détaillé aide ensuite chaque fondat",
+        "sections": []
+      },
+      "author_name": "Melchior Koba",
+      "author_username": null,
+      "tags": [
+        "Tech Stars",
+        "WHOSWHO",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/tech-stars/rdc-rama-djuma-evalue-prepare-et-connecte-les-start-up-aux-investisseurs",
+      "q": [
+        "afrique",
+        "startup",
+        "digital",
+        "innovation"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/73572aec9102419ae713ebaedfeffa4b_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:39:10Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1004
+    },
+    {
+      "title": "Chowdeck lève 21 millions de dollars en série B pour étendre son quick-commerce",
+      "slug": "chowdeck-leve-21-millions-de-dollars-en-serie-b-pour-etendre-son-quick-commerce",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La plateforme nigériane de livraison à la demande Chowdeck boucle un tour de série B de 21 millions de dollars co-dirigé par Novastar Ventures et Norrsken22. Les fonds soutiendront l'expansion au-delà de ses 20 villes au Nigeria et au Ghana, la croissance de Chowstore et des services financiers pour marchands et livreurs. Chowdeck revendique 3,5 millions d'utilisateurs et plus de 100 000 commandes quotidiennes. Lire aussi: Amazon lance Quick Docs, Sheets et Slides pour e",
+      "content": {
+        "title": "Chowdeck lève 21 millions de dollars en série B pour étendre son quick-commerce",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La plateforme nigériane de livraison à la demande Chowdeck boucle un tour de série B de 21 millions de dollars co-dirigé par Novastar Ventures et Norrsken22. Les fonds soutiendront l'expansion au-delà de ses 20 villes au Nigeria et au Ghana, la croissance de Chowstore et des services financiers pour marchands et livreurs. Chowdeck revendique 3,5 millions d'utilisateurs et plus de 100 000 commandes quotidiennes. Lire aussi: Amazon lance Quick Docs, Sheets et Slides pour enrichir son espace de travail",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/chowdeck-leve-21-millions-de-dollars-en-serie-b-pour-etendre-son-quick-commerce",
+      "q": [
+        "nigeria",
+        "ghana"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/7375939eb03da55b8596bb2c2dd31e16_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:35:16Z",
+      "updated_at": "2026-12-02T14:59:20+00:00",
+      "id": 1005
+    },
+    {
+      "title": "There’s a difference between believing in Africa, and betting on Africa",
+      "slug": "theres-a-difference-between-believing-in-africa-and-betting-on-africa",
+      "is_active": false,
+      "summary": "There’s a difference between believing in Africa and betting on Africa. And for too long, we’ve had an abundance of the former and a shortage of the latter. At a time when global capital is becoming more cautious, Africa faces a defining question. That is according to ‘Tokunboh Ishmael. co-founder and managing partner of Alitheia [...] The post There’s a difference between believing in Africa, and betting on Africa appeared first on Disrupt Africa .",
+      "content": {
+        "title": "There’s a difference between believing in Africa, and betting on Africa",
+        "subtitle": "",
+        "desc": "There’s a difference between believing in Africa and betting on Africa. And for too long, we’ve had an abundance of the former and a shortage of the latter. At a time when global capital is becoming more cautious, Africa faces a defining question. That is according to ‘Tokunboh Ishmael. co-founder and managing partner of Alitheia [...] The post There’s a difference between believing in Africa, and betting on Africa appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "Events",
+        "Features",
+        "North Africa",
+        "Southern Africa",
+        "West Africa",
+        "'Tokunboh Ishmael",
+        "AESIS",
+        "Alitheia",
+        "featured",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/02/theres-a-difference-between-believing-in-africa-and-betting-on-africa",
+      "q": [
+        "africa"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T09:00:09Z",
+      "updated_at": "2026-12-02T14:59:22+00:00",
+      "id": 1006
+    },
+    {
+      "title": "Talk360 targets business users as South African calling app enters second decade",
+      "slug": "talk360-targets-business-users-as-south-african-calling-app-enters-second-decade",
+      "is_active": false,
+      "summary": "South African international calling app Talk360 is expanding its business offering as it enters its second decade, after internal data showed commercial use has overtaken personal calls in its home market. Co-founded in 2016 by Dean Hiine and Hans Osnabrugge, Talk360 is an easy-to-use calling app that helps consumers make affordable international calls to any [...] The post Talk360 targets business users as South African calling app enters second decade appeared first on Disrupt Africa .",
+      "content": {
+        "title": "Talk360 targets business users as South African calling app enters second decade",
+        "subtitle": "",
+        "desc": "South African international calling app Talk360 is expanding its business offering as it enters its second decade, after internal data showed commercial use has overtaken personal calls in its home market. Co-founded in 2016 by Dean Hiine and Hans Osnabrugge, Talk360 is an easy-to-use calling app that helps consumers make affordable international calls to any [...] The post Talk360 targets business users as South African calling app enters second decade appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "Southern Africa",
+        "Startups",
+        "featured",
+        "Talk360",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/02/talk360-targets-business-users-as-south-african-calling-app-enters-second-decade",
+      "q": [
+        "africa",
+        "african",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T08:00:44Z",
+      "updated_at": "2026-12-02T14:59:22+00:00",
+      "id": 1007
+    },
+    {
+      "title": "Nigerian on-demand delivery startup Chowdeck raises $21m Series B round",
+      "slug": "nigerian-on-demand-delivery-startup-chowdeck-raises-21m-series-b-round",
+      "is_active": false,
+      "summary": "Nigerian on-demand delivery startup Chowdeck has raised US$21 million in Series B funding to fund its expansion across Africa and into other emerging markets. Founded in October 2021, Chowdeck brings together smart logistics, seamless payments, inventory management, and real-time performance tools. Combining reliable infrastructure with strong merchant partnerships, Chowdeck enables thousands of businesses to run [...] The post Nigerian on-demand delivery startup Chowdeck raises $21m Series B ro",
+      "content": {
+        "title": "Nigerian on-demand delivery startup Chowdeck raises $21m Series B round",
+        "subtitle": "",
+        "desc": "Nigerian on-demand delivery startup Chowdeck has raised US$21 million in Series B funding to fund its expansion across Africa and into other emerging markets. Founded in October 2021, Chowdeck brings together smart logistics, seamless payments, inventory management, and real-time performance tools. Combining reliable infrastructure with strong merchant partnerships, Chowdeck enables thousands of businesses to run [...] The post Nigerian on-demand delivery startup Chowdeck raises $21m Series B round appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "News",
+        "West Africa",
+        "Chowdeck",
+        "featured",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/02/nigerian-on-demand-delivery-startup-chowdeck-raises-21m-series-b-round",
+      "q": [
+        "africa",
+        "startup"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T06:00:59Z",
+      "updated_at": "2026-12-02T14:59:22+00:00",
+      "id": 1008
+    },
+    {
+      "title": "Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m",
+      "slug": "pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m",
+      "is_active": false,
+      "summary": "Pan-African venture capital (VC) firm LoftyInc Capital has reached a final close of its Alpha Fund at more than US$60 million, and will now back African startups from late seed through to Series A. Founded in 2017, LoftyInc Capital has teams in Lagos, Cairo, Cape Town and San Francisco. It has backed more than 150 [...] The post Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m appeared first on Disrupt Africa .",
+      "content": {
+        "title": "Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m",
+        "subtitle": "",
+        "desc": "Pan-African venture capital (VC) firm LoftyInc Capital has reached a final close of its Alpha Fund at more than US$60 million, and will now back African startups from late seed through to Series A. Founded in 2017, LoftyInc Capital has teams in Lagos, Cairo, Cape Town and San Francisco. It has backed more than 150 [...] The post Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "News",
+        "North Africa",
+        "Southern Africa",
+        "West Africa",
+        "featured",
+        "Loftyinc",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/01/pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m",
+      "q": [
+        "africa",
+        "african",
+        "lagos"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-01T21:27:34Z",
+      "updated_at": "2026-12-02T14:59:22+00:00",
+      "id": 1009
+    },
+    {
+      "title": "Inside ISF 2026: Hard truths on trust, compliance, and building global competitive startups from Ibadan",
+      "slug": "inside-isf-2026-hard-truths-on-trust-compliance-and-building-global-competitive-startups-from-ibadan",
+      "is_active": false,
+      "summary": "For years, Nigeria’s technology conversation has run on a stubborn bias that says a serious startup is built…",
+      "content": {
+        "title": "Inside ISF 2026: Hard truths on trust, compliance, and building global competitive startups from Ibadan",
+        "subtitle": "",
+        "desc": "For years, Nigeria’s technology conversation has run on a stubborn bias that says a serious startup is built…",
+        "sections": []
+      },
+      "author_name": "Blessed Frank",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/isf-2026-scale-without-borders-recap",
+      "q": [
+        "nigeria",
+        "technology",
+        "startup"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/346A0771-1.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T11:33:42Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1010
+    },
+    {
+      "title": "GTBank’s 40% raise dates to 2024 as fresh salary claims emerge at FirstBank, Access Bank",
+      "slug": "gtbanks-40-raise-dates-to-2024-as-fresh-salary-claims-emerge-at-firstbank-access-bank",
+      "is_active": false,
+      "summary": "Reports of salary increases at some of Nigeria’s biggest banks are circulating online, with claims that GTBank raised…",
+      "content": {
+        "title": "GTBank’s 40% raise dates to 2024 as fresh salary claims emerge at FirstBank, Access Bank",
+        "subtitle": "",
+        "desc": "Reports of salary increases at some of Nigeria’s biggest banks are circulating online, with claims that GTBank raised…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/gtbank-firstbank-access-bank-salary-increase",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-11.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T11:03:11Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1011
+    },
+    {
+      "title": "The Rise of AI-Powered Fraud: Rethinking Financial Crime Defence in Africa’s Digital Economy",
+      "slug": "the-rise-of-ai-powered-fraud-rethinking-financial-crime-defence-in-africas-digital-economy",
+      "is_active": false,
+      "summary": "Africa’s financial services sector is undergoing a fundamental transformation. Digital banking, mobile money, instant payments and fintech innovation…",
+      "content": {
+        "title": "The Rise of AI-Powered Fraud: Rethinking Financial Crime Defence in Africa’s Digital Economy",
+        "subtitle": "",
+        "desc": "Africa’s financial services sector is undergoing a fundamental transformation. Digital banking, mobile money, instant payments and fintech innovation…",
+        "sections": []
+      },
+      "author_name": "Sponsored",
+      "author_username": null,
+      "tags": [
+        "Sponsored",
+        "Technext"
+      ],
+      "link": "https://technext24.com/sponsored/rise-of-ai-powered-fraud-financial-crime",
+      "q": [
+        "africa",
+        "ai",
+        "fintech",
+        "digital",
+        "mobile",
+        "innovation"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Article-Image-AI-Powered-1.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T08:52:05Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1012
+    },
+    {
+      "title": "Vodacom secures €433 million for 5,500 telecom towers in Africa",
+      "slug": "vodacom-secures-433-million-for-5-500-telecom-towers-in-africa",
+      "is_active": false,
+      "summary": "Vodacom, through its parent company Vodafone, has secured a €433 million ($470 million) investment package from the European…",
+      "content": {
+        "title": "Vodacom secures €433 million for 5,500 telecom towers in Africa",
+        "subtitle": "",
+        "desc": "Vodacom, through its parent company Vodafone, has secured a €433 million ($470 million) investment package from the European…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/vodacom-5500-telecom-towers-in-africa",
+      "q": [
+        "africa",
+        "telecom"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/EIB-logos-dotcom.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T08:35:17Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1013
+    },
+    {
+      "title": "Can Your ISP See Your Browsing History? What You Should Know",
+      "slug": "can-your-isp-see-your-browsing-history-what-you-should-know",
+      "is_active": false,
+      "summary": "Have you ever wondered how much your internet provider knows about what you do online? Whether you’re scrolling…",
+      "content": {
+        "title": "Can Your ISP See Your Browsing History? What You Should Know",
+        "subtitle": "",
+        "desc": "Have you ever wondered how much your internet provider knows about what you do online? Whether you’re scrolling…",
+        "sections": []
+      },
+      "author_name": "Guest Contributor",
+      "author_username": null,
+      "tags": [
+        "Explainer",
+        "Technext"
+      ],
+      "link": "https://technext24.com/explainer/can-your-isp-see-your-browsing-history",
+      "q": [
+        "internet"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-8.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T08:28:22Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1014
+    },
+    {
+      "title": "INEC approves AI governance framework ahead of 2027 polls, removes 2.4m invalid voter records",
+      "slug": "inec-approves-ai-governance-framework-ahead-of-2027-polls-removes-2-4m-invalid-voter-records",
+      "is_active": false,
+      "summary": "The Independent National Electoral Commission (INEC) has approved an Artificial Intelligence (AI) Governance Framework to guide its use…",
+      "content": {
+        "title": "INEC approves AI governance framework ahead of 2027 polls, removes 2.4m invalid voter records",
+        "subtitle": "",
+        "desc": "The Independent National Electoral Commission (INEC) has approved an Artificial Intelligence (AI) Governance Framework to guide its use…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/inec-ai-governance-framework-2027-polls",
+      "q": [
+        "artificial intelligence",
+        "ai"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/HYdbX9NW8AAMV-L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-01T16:17:17Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1015
+    },
+    {
+      "title": "Kenya’s Pesalink to Open Up Its APIs to Fintechs and MFIs",
+      "slug": "kenyas-pesalink-to-open-up-its-apis-to-fintechs-and-mfis",
+      "is_active": false,
+      "summary": "Kenya’s Pesalink is set to expand access to its application programming interfaces (APIs) to more financial technology companies and microfinance institutions, following an initial phase of sandbox testing with selected fintechs, as it seeks to accelerate the adoption of instant account-to-account payments. The move will enable more financial service providers to integrate Pesalink’s payments infrastructure […] The post Kenya’s Pesalink to Open Up Its APIs to Fintechs and MFIs appeared first on ",
+      "content": {
+        "title": "Kenya’s Pesalink to Open Up Its APIs to Fintechs and MFIs",
+        "subtitle": "",
+        "desc": "Kenya’s Pesalink is set to expand access to its application programming interfaces (APIs) to more financial technology companies and microfinance institutions, following an initial phase of sandbox testing with selected fintechs, as it seeks to accelerate the adoption of instant account-to-account payments. The move will enable more financial service providers to integrate Pesalink’s payments infrastructure […] The post Kenya’s Pesalink to Open Up Its APIs to Fintechs and MFIs appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Sam Wakoba",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/02/kenyas-pesalink-to-open-up-its-apis-to-fintechs-and-mfis",
+      "q": [
+        "kenya",
+        "technology",
+        "programming"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T13:59:02Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1016
+    },
+    {
+      "title": "Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology",
+      "slug": "africas-delta40-expands-to-silicon-valley-to-tap-us-capital-and-technology",
+      "is_active": false,
+      "summary": "Delta40, an Africa-focused venture capital fund and venture studio, has opened an office in San Francisco as it seeks to connect African startups with Silicon Valley investors, technology companies and talent while improving access to follow-on funding and potential acquisitions. The expansion adds a US presence to the firm’s existing operations in Nairobi and Lagos, […] The post Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology appeared first on TechMoran .",
+      "content": {
+        "title": "Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology",
+        "subtitle": "",
+        "desc": "Delta40, an Africa-focused venture capital fund and venture studio, has opened an office in San Francisco as it seeks to connect African startups with Silicon Valley investors, technology companies and talent while improving access to follow-on funding and potential acquisitions. The expansion adds a US presence to the firm’s existing operations in Nairobi and Lagos, […] The post Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "James Musoba",
+      "author_username": null,
+      "tags": [
+        "Startups",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/02/africas-delta40-expands-to-silicon-valley-to-tap-us-capital-and-technology",
+      "q": [
+        "africa",
+        "african",
+        "lagos",
+        "nairobi",
+        "technology"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T03:49:08Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1017
+    },
+    {
+      "title": "Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa",
+      "slug": "chowdeck-raises-21-million-to-expand-delivery-and-quick-commerce-across-africa",
+      "is_active": false,
+      "summary": "Nigerian on-demand delivery startup Chowdeck has raised $21 million in Series B funding to expand into new African cities, scale its quick-commerce business and introduce financial services for merchants and delivery riders. The equity round was co-led by Novastar Ventures and Norrsken22, with significant participation from TLcom Capital. Other investors include Endeavor Catalyst, AAIC, GFR […] The post Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa appeared firs",
+      "content": {
+        "title": "Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa",
+        "subtitle": "",
+        "desc": "Nigerian on-demand delivery startup Chowdeck has raised $21 million in Series B funding to expand into new African cities, scale its quick-commerce business and introduce financial services for merchants and delivery riders. The equity round was co-led by Novastar Ventures and Norrsken22, with significant participation from TLcom Capital. Other investors include Endeavor Catalyst, AAIC, GFR […] The post Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Startups",
+        "Ghana",
+        "Nigeria",
+        "startups",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/02/chowdeck-raises-21-million-to-expand-delivery-and-quick-commerce-across-africa",
+      "q": [
+        "africa",
+        "african",
+        "startup"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-01T21:03:24Z",
+      "updated_at": "2026-12-02T14:59:25+00:00",
+      "id": 1018
+    },
+    {
+      "title": "Mise en demeure de X, Meta,Telegram par l’ARCOM : Jean-Noël Barrot hausse le ton",
+      "slug": "mise-en-demeure-de-x-meta-telegram-par-larcom-jean-noel-barrot-hausse-le-ton",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Jean-Noël Barrot met la pression ( politique) sur Meta,Telegram et X. Le ministre de l’Europe et des Affaires étrangères rappelle à ces plateformes le devoir de bloquer les comptes de médias russes sous sanctions européennes. Cette déclaration sur France Info du ministre ce mardi 1ᵉʳ décembre 2026 rejoint la sortie de […]",
+      "content": {
+        "title": "Mise en demeure de X, Meta,Telegram par l’ARCOM : Jean-Noël Barrot hausse le ton",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Jean-Noël Barrot met la pression ( politique) sur Meta,Telegram et X. Le ministre de l’Europe et des Affaires étrangères rappelle à ces plateformes le devoir de bloquer les comptes de médias russes sous sanctions européennes. Cette déclaration sur France Info du ministre ce mardi 1ᵉʳ décembre 2026 rejoint la sortie de […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Actualité",
+        "Dernières publications",
+        "International",
+        "SLIDEHOME",
+        "Technologies",
+        "ARCOM",
+        "Jean-Noël Barrot",
+        "Meta",
+        "Telegram",
+        "X",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/mise-en-demeure-de-x-metatelegram-par-larcom-jean-noel-barrot-hausse-le-ton",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T07:18:50Z",
+      "updated_at": "2026-12-02T14:59:29+00:00",
+      "id": 1019
+    },
+    {
+      "title": "Mauritanie : 529 500 dollars pour former 50 000 Mauriciens à l’usage pratique de l’IA",
+      "slug": "mauritanie-529-500-dollars-pour-former-50-000-mauriciens-a-lusage-pratique-de-lia",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Les chantiers numériques de 2027 se dessinent en Mauritanie. Et l’un des premiers sur la feuille de route l’inclusion des Mauriciens dans l’intelligence artificielle. 50 000 Mauriciens seront formés à l’usage pratique de l’IA en 2027. L’annonce a été faite ce lundi 30 novembre 2026 par le ministre des Technologies de […]",
+      "content": {
+        "title": "Mauritanie : 529 500 dollars pour former 50 000 Mauriciens à l’usage pratique de l’IA",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Les chantiers numériques de 2027 se dessinent en Mauritanie. Et l’un des premiers sur la feuille de route l’inclusion des Mauriciens dans l’intelligence artificielle. 50 000 Mauriciens seront formés à l’usage pratique de l’IA en 2027. L’annonce a été faite ce lundi 30 novembre 2026 par le ministre des Technologies de […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Dernières publications",
+        "E-education",
+        "Formation",
+        "Mauritanie",
+        "SLIDEHOME",
+        "Technologies",
+        "AI4AI",
+        "IA",
+        "National AI Learning Platform",
+        "TIC",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/mauritanie-529-500-dollars-pour-former-50-000-mauriciens-a-lusage-pratique-de-lia",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-02T05:57:42Z",
+      "updated_at": "2026-12-02T14:59:29+00:00",
+      "id": 1020
+    },
+    {
+      "title": "Afrique du Sud : \"Athletes for Peace\" veut rapprocher les jeunes par le sport",
+      "slug": "afrique-du-sud-athletes-for-peace-veut-rapprocher-les-jeunes-par-le-sport",
+      "is_active": false,
+      "summary": "Faire du sport un vecteur de paix. À Johannesburg, en Afrique du Sud, l'ancien président du Comité international olympique, Thomas Bach, a lancé mardi la fondation « Athletes for Peace », dotée de 30 millions de dollars.",
+      "content": {
+        "title": "Afrique du Sud : \"Athletes for Peace\" veut rapprocher les jeunes par le sport",
+        "subtitle": "",
+        "desc": "Faire du sport un vecteur de paix. À Johannesburg, en Afrique du Sud, l'ancien président du Comité international olympique, Thomas Bach, a lancé mardi la fondation « Athletes for Peace », dotée de 30 millions de dollars.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Laetitia Lago Dregnounou)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/02/athletes-for-peace-une-fondation-pour-rapprocher-les-jeunes-par-le-sport",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/01/64/85/640x360_cmsv2_d3cf60e7-b207-50a4-8f5c-432a55a088e6-10016485.jpg?1796189567"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T09:26:14Z",
+      "updated_at": "2026-12-02T14:59:29+00:00",
+      "id": 1021
+    },
+    {
+      "title": "Nigéria : l'action Dangote s'envole après une introduction en bourse historique",
+      "slug": "nigeria-l-action-dangote-s-envole-apres-une-introduction-en-bourse-historique",
+      "is_active": false,
+      "summary": "Aliko Dangote voit grand. Le milliardaire nigérian ambitionne de faire de sa raffinerie de Lagos la plus grande au monde d'ici deux ans. Pour y parvenir, il prévoit de doubler sa capacité actuelle, estimée à 700 000 barils par jour, dépassant ainsi le complexe indien de Jamnagar.",
+      "content": {
+        "title": "Nigéria : l'action Dangote s'envole après une introduction en bourse historique",
+        "subtitle": "",
+        "desc": "Aliko Dangote voit grand. Le milliardaire nigérian ambitionne de faire de sa raffinerie de Lagos la plus grande au monde d'ici deux ans. Pour y parvenir, il prévoit de doubler sa capacité actuelle, estimée à 700 000 barils par jour, dépassant ainsi le complexe indien de Jamnagar.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Laetitia Lago Dregnounou)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/02/les-actions-de-dangote-senvolent-apres-une-introduction-en-bourse-historique",
+      "q": [
+        "lagos"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/01/60/61/640x360_cmsv2_a32807d3-6d67-5d68-b844-7fa6a8bafc87-10016061.jpg?1796140509"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T10:02:38Z",
+      "updated_at": "2026-12-02T14:59:29+00:00",
+      "id": 1022
+    },
+    {
+      "title": "Le zellige devant l’Unesco: le «carreau» de la discorde entre Alger et Rabat",
+      "slug": "le-zellige-devant-lunesco-le-carreau-de-la-discorde-entre-alger-et-rabat",
+      "is_active": false,
+      "summary": "C’est un petit carreau de céramique au centre d'une formidable dispute diplomatique entre l'Algérie et le Maroc, qui en revendiquent tous deux la paternité. L’Unesco devait examiner ce mercredi l’inscription du Zellige au patrimoine immatériel de l’humanité. Rien d’illégitime, sauf que le dossier a été présenté par l’Algérie, suscitant la colère de son voisin et rival marocain.",
+      "content": {
+        "title": "Le zellige devant l’Unesco: le «carreau» de la discorde entre Alger et Rabat",
+        "subtitle": "",
+        "desc": "C’est un petit carreau de céramique au centre d'une formidable dispute diplomatique entre l'Algérie et le Maroc, qui en revendiquent tous deux la paternité. L’Unesco devait examiner ce mercredi l’inscription du Zellige au patrimoine immatériel de l’humanité. Rien d’illégitime, sauf que le dossier a été présenté par l’Algérie, suscitant la colère de son voisin et rival marocain.",
+        "sections": []
+      },
+      "author_name": "Daniel Vallot",
+      "author_username": null,
+      "tags": [
+        "La fabrique du monde",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261202-le-zellige-devant-l-unesco-le-carreau-de-la-discorde-entre-alger-et-rabat",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/d88f9b76-ee44-11f1-b83b-2196f73d5710/w:1024/p:16x9/Le-Zelling-ce-petit-carreau-de-mosa%C3%AFque.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T13:06:20Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1023
+    },
+    {
+      "title": "Mauritanie: plus de 200 migrants perdent la vie lors d'une tentative de traversée vers les îles Canaries",
+      "slug": "mauritanie-plus-de-200-migrants-perdent-la-vie-lors-d-une-tentative-de-traversee-vers-les-iles-canaries",
+      "is_active": false,
+      "summary": "Après des jours d’errance en mer, une pirogue a échoué vendredi 27 novembre sur les côtes mauritaniennes au niveau de la ville de Nouadhibou. Partie de Bargny à 30 km de Dakar le 19 novembre, avec 395 personnes à son bord selon une source officielle locale, elle devait rallier les îles Canaries en Espagne.",
+      "content": {
+        "title": "Mauritanie: plus de 200 migrants perdent la vie lors d'une tentative de traversée vers les îles Canaries",
+        "subtitle": "",
+        "desc": "Après des jours d’errance en mer, une pirogue a échoué vendredi 27 novembre sur les côtes mauritaniennes au niveau de la ville de Nouadhibou. Partie de Bargny à 30 km de Dakar le 19 novembre, avec 395 personnes à son bord selon une source officielle locale, elle devait rallier les îles Canaries en Espagne.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261201-plus-de-200-morts-apr%C3%A8s-le-naufrage-d-une-embarcation-de-migrants-au-large-de-la-mauritanie",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/d5a62846-e4c9-11f1-9fa1-13439ca2fe89/w:1024/p:16x9/AP26319584735892.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-01T22:16:59Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1024
+    },
+    {
+      "title": "«Djelimady n°1», l’album hommage de Ballaké Sissoko à son père, maître de la kora",
+      "slug": "djelimady-n1-lalbum-hommage-de-ballake-sissoko-a-son-pere-maitre-de-la-kora",
+      "is_active": false,
+      "summary": "Accompagné de sa kora sur les scènes internationales depuis plusieurs décennies, le musicien malien Ballaké Sissoko consacre son nouvel album Djelimady n°1 à son père, l’un des premiers à avoir fait rayonner cet instrument emblématique d’Afrique de l’Ouest.",
+      "content": {
+        "title": "«Djelimady n°1», l’album hommage de Ballaké Sissoko à son père, maître de la kora",
+        "subtitle": "",
+        "desc": "Accompagné de sa kora sur les scènes internationales depuis plusieurs décennies, le musicien malien Ballaké Sissoko consacre son nouvel album Djelimady n°1 à son père, l’un des premiers à avoir fait rayonner cet instrument emblématique d’Afrique de l’Ouest.",
+        "sections": []
+      },
+      "author_name": "Bertrand Lavaine",
+      "author_username": null,
+      "tags": [
+        "Musique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/musique/20261202-djelimady-n%C2%B01-l-album-hommage-de-ballak%C3%A9-sissoko-%C3%A0-son-p%C3%A8re-ma%C3%AEtre-de-la-kora",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/ea66f23a-ecd3-11f1-9ba1-f3f429403790/w:1024/p:16x9/Ballake-sissoko-kora-hommage.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:00:25Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1025
+    },
+    {
+      "title": "Abolition de l'esclavage: «Il y a une omission totale sur la traite transsaharienne» pour Biram Dah Abeid",
+      "slug": "abolition-de-l-esclavage-il-y-a-une-omission-totale-sur-la-traite-transsaharienne-pour-biram-dah-abeid",
+      "is_active": false,
+      "summary": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains de « plus grave crime contre l'humanité ». C'était en mars dernier. Le projet de résolution était porté par le Ghana. Mais certains militants anti-esclavagistes dénoncent ce texte, ils appellent les Nations unies et l'Union africaine à revoir leur copie. C'est le cas de Biram Dah Abeid, président",
+      "content": {
+        "title": "Abolition de l'esclavage: «Il y a une omission totale sur la traite transsaharienne» pour Biram Dah Abeid",
+        "subtitle": "",
+        "desc": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains de « plus grave crime contre l'humanité ». C'était en mars dernier. Le projet de résolution était porté par le Ghana. Mais certains militants anti-esclavagistes dénoncent ce texte, ils appellent les Nations unies et l'Union africaine à revoir leur copie. C'est le cas de Biram Dah Abeid, président de l'IRA (Initiative pour la résurgence du mouvement abolitionniste) et figure de l'opposition mauritanienne. Il plaide pour une prise en compte de la traite intra-africaine, et dénonce aussi la persistance des pratiques esclavagistes en Mauritanie. Il répond aux questions de Magali Lagrange.",
+        "sections": []
+      },
+      "author_name": "Magali Lagrange",
+      "author_username": null,
+      "tags": [
+        "Le grand invité Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261202-abolition-de-l-esclavage-il-y-a-une-omission-totale-sur-la-traite-transsaharienne-pour-biram-dah-abeid",
+      "q": [
+        "ghana"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/3fdf10b2-0e47-11ea-993f-005056a9aa4d/w:1024/p:16x9/000_par7911783_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T06:16:50Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1026
+    },
+    {
+      "title": "L'Afrique du Sud échappe à la récession au troisième trimestre",
+      "slug": "l-afrique-du-sud-echappe-a-la-recession-au-troisieme-trimestre",
+      "is_active": false,
+      "summary": "L'Afrique du Sud échappe à la récession, malgré les contrecoups de la crise d'Ormuz. Après une baisse de son activité au deuxième trimestre, la première économie du continent affiche une petite hausse de son PIB au troisième trimestre (0,4 %), grâce à la bonne santé de quelques secteurs. Mais cette reprise reste très fragile.",
+      "content": {
+        "title": "L'Afrique du Sud échappe à la récession au troisième trimestre",
+        "subtitle": "",
+        "desc": "L'Afrique du Sud échappe à la récession, malgré les contrecoups de la crise d'Ormuz. Après une baisse de son activité au deuxième trimestre, la première économie du continent affiche une petite hausse de son PIB au troisième trimestre (0,4 %), grâce à la bonne santé de quelques secteurs. Mais cette reprise reste très fragile.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Économie",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261202-l-afrique-du-sud-%C3%A9chappe-%C3%A0-la-r%C3%A9cession-au-troisi%C3%A8me-trimestre",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/de8b22ca-4b06-11ec-8225-005056bf30b7/w:1024/p:16x9/GettyImages-1133580209.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T10:07:56Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1027
+    },
+    {
+      "title": "Espagne: après la victoire de la droite aux législatives, quel avenir pour les relations avec le Maroc?",
+      "slug": "espagne-apres-la-victoire-de-la-droite-aux-legislatives-quel-avenir-pour-les-relations-avec-le-maroc",
+      "is_active": false,
+      "summary": "Deux jours après la victoire du Parti Populaire, classé à droite, lors des dernières élections législatives en Espagne, le sujet des relations diplomatiques avec le Maroc a animé le débat politique. Les prises de positions du PP, et surtout de Vox, sont plus radicales, notamment sur la question de l'immigration.",
+      "content": {
+        "title": "Espagne: après la victoire de la droite aux législatives, quel avenir pour les relations avec le Maroc?",
+        "subtitle": "",
+        "desc": "Deux jours après la victoire du Parti Populaire, classé à droite, lors des dernières élections législatives en Espagne, le sujet des relations diplomatiques avec le Maroc a animé le débat politique. Les prises de positions du PP, et surtout de Vox, sont plus radicales, notamment sur la question de l'immigration.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261202-espagne-apr%C3%A8s-la-victoire-de-la-droite-aux-l%C3%A9gislatives-quel-avenir-pour-les-relations-avec-le-maroc",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/32d14ad2-ec8b-11f1-a0f6-174dac1c1bf0/w:1024/p:16x9/2026-11-29T232638Z-1074364672-RC2YXOA8GZKZ-RTRMADP-3-SPAIN-ELECTION.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T01:56:33Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1028
+    },
+    {
+      "title": "L'installation d'une ambassade russe aux Comores marque le rapprochement diplomatique entre Moscou et Moroni",
+      "slug": "l-installation-d-une-ambassade-russe-aux-comores-marque-le-rapprochement-diplomatique-entre-moscou-et-moroni",
+      "is_active": false,
+      "summary": "La Russie dispose désormais d’un ambassadeur installé aux Comores. Vadim Barabanov a présenté ce mardi ses lettres de créance au président Azali Assoumani. Jusqu’ici, Moscou était représenté depuis Madagascar. Après cinquante ans de relations diplomatiques, cette installation confirme le rapprochement illustré par la création de Comruss, plateforme d’échanges entre les deux pays. Le projet d’ambassade a toutefois rencontré des difficultés matérielles et des réticences politiques, selon Africa In",
+      "content": {
+        "title": "L'installation d'une ambassade russe aux Comores marque le rapprochement diplomatique entre Moscou et Moroni",
+        "subtitle": "",
+        "desc": "La Russie dispose désormais d’un ambassadeur installé aux Comores. Vadim Barabanov a présenté ce mardi ses lettres de créance au président Azali Assoumani. Jusqu’ici, Moscou était représenté depuis Madagascar. Après cinquante ans de relations diplomatiques, cette installation confirme le rapprochement illustré par la création de Comruss, plateforme d’échanges entre les deux pays. Le projet d’ambassade a toutefois rencontré des difficultés matérielles et des réticences politiques, selon Africa Intelligence.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261202-l-installation-d-une-ambassade-russe-aux-comores-marque-le-rapprochement-diplomatique-entre-moscou-et-moroni",
+      "q": [
+        "africa"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/9d671e12-87a2-11ef-8d23-005056bfb2b6/w:1024/p:16x9/000_34EW4L4.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T05:15:36Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1029
+    },
+    {
+      "title": "Kenya: à Moyale, la solidarité transfrontalière à l’épreuve du conflit [3/3]",
+      "slug": "kenya-a-moyale-la-solidarite-transfrontaliere-a-lepreuve-du-conflit-3-3",
+      "is_active": false,
+      "summary": "À Moyale, ville du nord du Kenya et frontalière de l’Éthiopie, malgré les difficultés, la solidarité s’organise avec les dizaines de milliers de personnes qui fuient le conflit entre les communautés oromo et somali en Éthiopie.",
+      "content": {
+        "title": "Kenya: à Moyale, la solidarité transfrontalière à l’épreuve du conflit [3/3]",
+        "subtitle": "",
+        "desc": "À Moyale, ville du nord du Kenya et frontalière de l’Éthiopie, malgré les difficultés, la solidarité s’organise avec les dizaines de milliers de personnes qui fuient le conflit entre les communautés oromo et somali en Éthiopie.",
+        "sections": []
+      },
+      "author_name": "Victor Moturi",
+      "author_username": null,
+      "tags": [
+        "Reportage Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261201-kenya-%C3%A0-moyale-la-solidarit%C3%A9-transfrontali%C3%A8re-%C3%A0-l-%C3%A9preuve-du-conflit-3-3",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/e09c8d1e-edaa-11f1-8a08-f3f429403790/w:1024/p:16x9/4eaf3cb2-279f-4bd6-887d-ceec2015fecc.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-01T23:03:25Z",
+      "updated_at": "2026-12-02T14:59:30+00:00",
+      "id": 1030
     }
   ]
 }
