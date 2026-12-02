@@ -6639,6 +6639,1002 @@
         "meetup"
       ],
       "id": 256
+    },
+    {
+      "title": "Merry Shipmas Online",
+      "slug": "merry-shipmas-online",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon Online",
+      "event_date": "2026-12-13",
+      "location": "En ligne",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/merry-shipmas-online-ua4jd8lw",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Merry%2520Shipmas%2520Online,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252013%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-13",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 257
+    },
+    {
+      "title": "Merry Shipmas Bengaluru",
+      "slug": "merry-shipmas-bengaluru",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in Bengaluru, India",
+      "event_date": "2026-12-12",
+      "location": "Bengaluru",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Merry%2520Shipmas%2520Bengaluru,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252012%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bengaluru%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-12",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 258
+    },
+    {
+      "title": "Merry Shipmas London",
+      "slug": "merry-shipmas-london",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in London, United Kingdom",
+      "event_date": "2026-12-18",
+      "location": "London",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/merry-shipmas-london-spq93je6",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Merry%2520Shipmas%2520London,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252018%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:London%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-18",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 259
+    },
+    {
+      "title": "Anthropic x Microsoft x Durable Intelligence",
+      "slug": "anthropic-x-microsoft-x-durable-intelligence",
+      "is_active": false,
+      "description": "Microsoft hackathon in Mountain View, United States",
+      "event_date": "2026-12-12",
+      "location": "Mountain View",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Anthropic%2520x%2520Microsoft%2520x%2520Durable%2520Intelligence,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252012%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Mountain%2520View%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-12",
+      "q": [
+        "hackathon"
+      ],
+      "id": 260
+    },
+    {
+      "title": "Merry Shipmas · San Francisco",
+      "slug": "merry-shipmas-san-francisco",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in San Francisco, United States",
+      "event_date": "2026-12-12",
+      "location": "San Francisco",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/merry-shipmas-san-francisco-wmxwy58l",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Merry%2520Shipmas%2520%25C2%25B7%2520San%2520Francisco,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252012%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-12",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 261
+    },
+    {
+      "title": "Merry Shipmas New York",
+      "slug": "merry-shipmas-new-york",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in New York, United States",
+      "event_date": "2026-12-14",
+      "location": "New York",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/merry-shipmas-new-york-e5e16nbh",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Merry%2520Shipmas%2520New%2520York,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252014%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:New%2520York%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-14",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 262
+    },
+    {
+      "title": "ASU Video to Embodied AI Hackathon",
+      "slug": "asu-video-to-embodied-ai-hackathon",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in Tempe, United States",
+      "event_date": "2027-01-30",
+      "location": "Tempe",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/asu-video-to-embodied-ai-hackathon-gnamd3tv",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:ASU%2520Video%2520to%2520Embodied%2520AI%2520Hackathon,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252030%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Tempe%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2027-01-30",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 263
+    },
+    {
+      "title": "Hackathon São Paulo",
+      "slug": "hackathon-sao-paulo",
+      "is_active": false,
+      "description": "Tech hackathon in Sao Paulo, Brazil",
+      "event_date": "2026-12-16",
+      "location": "Sao Paulo",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/hackathon-sao-paulo-ecobdwa4",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Hackathon%2520S%25C3%25A3o%2520Paulo,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252016%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sao%2520Paulo%252C%2520Brazil,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:27:01+00:00",
+      "updated_at": "2026-12-02T16:27:01+00:00",
+      "eventDate": "2026-12-16",
+      "q": [
+        "hackathon",
+        "tech"
+      ],
+      "id": 264
+    },
+    {
+      "title": "How to Let Long-tail Guide Your 3D Annotation",
+      "slug": "how-to-let-long-tail-guide-your-3d-annotation",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-08",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-let-long-tail-guide-your-3-d-annotation-jld27dxs",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520Let%2520Long-tail%2520Guide%2520Your%25203D%2520Annotation,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25208%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2026-12-08",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 265
+    },
+    {
+      "title": "AI, ML and Computer Vision Meetup",
+      "slug": "ai-ml-and-computer-vision-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-10",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-ml-and-computer-vision-meetup-q7cj1lp9",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%252C%2520ML%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 266
+    },
+    {
+      "title": "General Purpose Robots",
+      "slug": "general-purpose-robots",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-13",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/general-purpose-robots-xscyevqe",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:General%2520Purpose%2520Robots,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252013%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-13",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 267
+    },
+    {
+      "title": "MCP/Agents/Skills Meetup",
+      "slug": "mcp-agents-skills-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-14",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-agents-skills-meetup-oenc9n0f",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%252FAgents%252FSkills%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252014%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-14",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 268
+    },
+    {
+      "title": "AI, ML and Computer Vision Meetup",
+      "slug": "ai-ml-and-computer-vision-meetup-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-21",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-ml-and-computer-vision-meetup-r2k-d9av",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%252C%2520ML%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-21",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 269
+    },
+    {
+      "title": "Purpose-Built Robots",
+      "slug": "purpose-built-robots",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/purpose-built-robots-4hvz9ind",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Purpose-Built%2520Robots,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252027%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-27",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 270
+    },
+    {
+      "title": "MCP/Agents/Skills Meetup",
+      "slug": "mcp-agents-skills-meetup-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-09",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-agents-skills-meetup-mkue72gl",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%252FAgents%252FSkills%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-09",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 271
+    },
+    {
+      "title": "Robot Brains and Models",
+      "slug": "robot-brains-and-models",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-10",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/robot-brains-and-models-fwqzzqjp",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Robot%2520Brains%2520and%2520Models,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252010%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 272
+    },
+    {
+      "title": "Robotic Data Collection",
+      "slug": "robotic-data-collection",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-24",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/robotic-data-collection-39bv-up3",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Robotic%2520Data%2520Collection,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252024%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-24",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence",
+        "data"
+      ],
+      "id": 273
+    },
+    {
+      "title": "MCP/Agents/Skills Meetup",
+      "slug": "mcp-agents-skills-meetup-3",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-25",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-agents-skills-meetup-wd-qucq8",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%252FAgents%252FSkills%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252025%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-25",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 274
+    },
+    {
+      "title": "Robotic Data Quality and Evaluation",
+      "slug": "robotic-data-quality-and-evaluation",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-03-10",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/robotic-data-quality-and-evaluation-ctxcqfi0",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Robotic%2520Data%2520Quality%2520and%2520Evaluation,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%252010%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-03-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence",
+        "data"
+      ],
+      "id": 275
+    },
+    {
+      "title": "MCP/Agents/Skills Meetup",
+      "slug": "mcp-agents-skills-meetup-4",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-03-11",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-agents-skills-meetup-lmmw5hgy",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%252FAgents%252FSkills%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%252011%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-03-11",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 276
+    },
+    {
+      "title": "Robotic Simulation, Infrastructure and Development Tools",
+      "slug": "robotic-simulation-infrastructure-and-development-tools",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-03-24",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/robotic-simulation-infrastructure-and-development-tools-x-zh39bg",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Robotic%2520Simulation%252C%2520Infrastructure%2520and%2520Development%2520Tools,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%252024%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-03-24",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 277
+    },
+    {
+      "title": "Robotic Hardware and Sensors",
+      "slug": "robotic-hardware-and-sensors",
+      "is_active": false,
+      "description": "Hardware / IoT meetup Online",
+      "event_date": "2027-04-07",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/robotic-hardware-and-sensors-b7dho93d",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Robotic%2520Hardware%2520and%2520Sensors,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-04-07",
+      "q": [
+        "meetup"
+      ],
+      "id": 278
+    },
+    {
+      "title": "Physical AI, ML and Computer Vision: Robotic Retrofitting",
+      "slug": "physical-ai-ml-and-computer-vision-robotic-retrofitting",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-04-21",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/physical-ai-ml-and-computer-vision-robotic-retrofitting-0f0uapwh",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Physical%2520AI%252C%2520ML%2520and%2520Computer%2520Vision%253A%2520Robotic%2520Retrofitting,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-04-21",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 279
+    },
+    {
+      "title": "Physical AI, ML and Computer Vision Meetup",
+      "slug": "physical-ai-ml-and-computer-vision-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-05-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/physical-ai-ml-and-computer-vision-meetup-2i4z2j4y",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Physical%2520AI%252C%2520ML%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-05-05",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 280
+    },
+    {
+      "title": "Sacramento Physical AI Workshop and Meetup",
+      "slug": "sacramento-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Sacramento, United States",
+      "event_date": "2027-01-25",
+      "location": "Sacramento",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sacramento-physical-ai-workshop-and-meetup-7cldbuwj",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Sacramento%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252025%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sacramento%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-25",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 281
+    },
+    {
+      "title": "Los Angeles Physical AI Workshop and Meetup",
+      "slug": "los-angeles-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Los Angeles, United States",
+      "event_date": "2027-01-27",
+      "location": "Los Angeles",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/los-angeles-physical-ai-workshop-and-meetup-w7j07rk",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Los%2520Angeles%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252027%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Los%2520Angeles%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-27",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 282
+    },
+    {
+      "title": "UC San Diego Physical AI Workshop and Meetup",
+      "slug": "uc-san-diego-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Diego, United States",
+      "event_date": "2027-01-28",
+      "location": "San Diego",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/uc-san-diego-physical-ai-workshop-and-meetup-pfq-imob",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:UC%2520San%2520Diego%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252028%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Diego%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-01-28",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 283
+    },
+    {
+      "title": "Silicon Valley Physical AI Workshop and Meetup",
+      "slug": "silicon-valley-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Menlo Park, United States",
+      "event_date": "2027-02-04",
+      "location": "Menlo Park",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-valley-physical-ai-workshop-and-meetup-cl-c6wz0",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Valley%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Menlo%2520Park%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-04",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 284
+    },
+    {
+      "title": "Cincinnati Physical AI Workshop and Meetup",
+      "slug": "cincinnati-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Cincinnati, United States",
+      "event_date": "2027-02-17",
+      "location": "Cincinnati",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/cincinnati-physical-ai-workshop-and-meetup-hukyzos7",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Cincinnati%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252017%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Cincinnati%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-17",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 285
+    },
+    {
+      "title": "Chicago AI, ML, and Computer Vision Meetup",
+      "slug": "chicago-ai-ml-and-computer-vision-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Chicago, United States",
+      "event_date": "2027-02-18",
+      "location": "Chicago",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/chicago-ai-ml-and-computer-vision-meetup-e90dzybe",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Chicago%2520AI%252C%2520ML%252C%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252018%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Chicago%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-02-18",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 286
+    },
+    {
+      "title": "San Francisco Physical AI Workshop and Meetup",
+      "slug": "san-francisco-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2027-03-03",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/san-francisco-physical-ai-workshop-and-meetup-nb2emuhh",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:San%2520Francisco%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-03-03",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 287
+    },
+    {
+      "title": "Washington DC Physical AI Workshop and Meetup",
+      "slug": "washington-dc-physical-ai-workshop-and-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Washington, United States",
+      "event_date": "2027-03-23",
+      "location": "Washington",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/washington-dc-physical-ai-workshop-and-meetup-msfmu-mg",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Washington%2520DC%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%252023%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Washington%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-03-23",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 288
+    },
+    {
+      "title": "San Francisco Physical AI, ML, and Computer Vision Meetup",
+      "slug": "san-francisco-physical-ai-ml-and-computer-vision-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2027-05-05",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/san-francisco-physical-ai-ml-and-computer-vision-meetup-7vv-kja4",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:San%2520Francisco%2520Physical%2520AI%252C%2520ML%252C%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-05-05",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 289
+    },
+    {
+      "title": "Silicon Valley Physical AI Workshop and Meetup",
+      "slug": "silicon-valley-physical-ai-workshop-and-meetup-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Menlo Park, United States",
+      "event_date": "2027-05-13",
+      "location": "Menlo Park",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-valley-physical-ai-workshop-and-meetup-ddv6hrhb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Valley%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%252013%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Menlo%2520Park%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-05-13",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 290
+    },
+    {
+      "title": "San Francisco Physical AI Workshop and Meetup",
+      "slug": "san-francisco-physical-ai-workshop-and-meetup-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2027-07-07",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/san-francisco-physical-ai-workshop-and-meetup-a6aw2l2f",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:San%2520Francisco%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jul%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-07-07",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 291
+    },
+    {
+      "title": "Silicon Valley Physical AI Workshop and Meetup",
+      "slug": "silicon-valley-physical-ai-workshop-and-meetup-3",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Menlo Park, United States",
+      "event_date": "2027-08-05",
+      "location": "Menlo Park",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-valley-physical-ai-workshop-and-meetup-nkojhao",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Valley%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Aug%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Menlo%2520Park%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-08-05",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 292
+    },
+    {
+      "title": "San Francisco Physical AI, ML, and Computer Vision Meetup",
+      "slug": "san-francisco-physical-ai-ml-and-computer-vision-meetup-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2027-09-01",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/san-francisco-physical-ai-ml-and-computer-vision-meetup-i5qqs98a",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:San%2520Francisco%2520Physical%2520AI%252C%2520ML%252C%2520and%2520Computer%2520Vision%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Sep%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-09-01",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 293
+    },
+    {
+      "title": "Silicon Valley Physical AI Workshop and Meetup",
+      "slug": "silicon-valley-physical-ai-workshop-and-meetup-4",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Menlo Park, United States",
+      "event_date": "2027-10-28",
+      "location": "Menlo Park",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-valley-physical-ai-workshop-and-meetup-suosq6gw",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Valley%2520Physical%2520AI%2520Workshop%2520and%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Oct%252028%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Menlo%2520Park%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-02T16:28:21+00:00",
+      "updated_at": "2026-12-02T16:28:21+00:00",
+      "eventDate": "2027-10-28",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 294
     }
   ]
 }
