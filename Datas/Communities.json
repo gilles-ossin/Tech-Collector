@@ -1234,7 +1234,50 @@
       "_source_": "All About Accra - communautés tech",
       "_origin_": "section",
       "id": 44
+    },
+    {
+      "name": "The kinds of group",
+      "slug": "the-kinds-of-group",
+      "initials": "K",
+      "location": "Accra, Ghana",
+      "is_active": false,
+      "members_count": null,
+      "description": "Language and platform communities — the JavaScript, Python, PHP, Java and mobile groups. These run the most regular meetups and are the easiest to walk into cold. Google Developer Groups Accra has been running for years and is the usual first stop. Developer collectives — DevCongress is the best-known Ghanaian developer community, running a conference and a busy online space. Women in technology — Developers in Vogue, Women in Tech Africa, Soronko Academy and Tech Needs Girls have all done susta",
+      "next_meetup_title": null,
+      "next_meetup_date": null,
+      "action_label": "Rejoindre",
+      "link": "https://dashme.now/all-about-accra",
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-03T16:49:56+00:00",
+      "updated_at": "2026-12-03T16:49:56+00:00",
+      "q": [
+        "community",
+        "communities",
+        "developers",
+        "developer",
+        "girls",
+        "women",
+        "open source",
+        "africa",
+        "kumasi",
+        "accra",
+        "technology",
+        "tech",
+        "ai",
+        "fintech",
+        "data",
+        "mobile",
+        "open source",
+        "product",
+        "design",
+        "javascript",
+        "python"
+      ],
+      "_source_": "All About Accra - communautés tech",
+      "_origin_": "section",
+      "id": 45
     }
   ],
-  "last_update": "2026-11-12T16:11:47+00:00"
+  "last_update": "2026-12-03T16:49:59+00:00"
 }
