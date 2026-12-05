@@ -35535,6 +35535,133 @@
       "created_at": "2026-12-04T16:48:39Z",
       "updated_at": "2026-12-04T20:34:46+00:00",
       "id": 1132
+    },
+    {
+      "title": "OAPI : Perspectives de promotion de l’innovation technologique",
+      "slug": "oapi-perspectives-de-promotion-de-linnovation-technologique",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Un nouveau leader à la tête de l’Organisation africaine de la propriété intellectuelle. Michel Boukar, l’ingénieur et polytechnicien tchadien, insuffle un nouveau dynamisme à l’OAPI. Il a été nommé directeur général de l’organisation ce 3 novembre 2026, à Abidjan, lors de la 66ᵉ session ordinaire de l’Organisation africaine de la propriété […]",
+      "content": {
+        "title": "OAPI : Perspectives de promotion de l’innovation technologique",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Un nouveau leader à la tête de l’Organisation africaine de la propriété intellectuelle. Michel Boukar, l’ingénieur et polytechnicien tchadien, insuffle un nouveau dynamisme à l’OAPI. Il a été nommé directeur général de l’organisation ce 3 novembre 2026, à Abidjan, lors de la 66ᵉ session ordinaire de l’Organisation africaine de la propriété […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Cameroun",
+        "Dernières publications",
+        "SLIDEHOME",
+        "Tchad",
+        "Technologies",
+        "Calistus Gentry",
+        "innovations",
+        "Michel Boukar",
+        "Oapi",
+        "technologies",
+        "transformation numérique",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/oapi-perspectives-de-promotion-de-linnovation-technologique",
+      "q": [
+        "africa",
+        "abidjan",
+        "digital",
+        "innovation"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-04T21:29:13Z",
+      "updated_at": "2026-12-05T02:49:45+00:00",
+      "id": 1133
+    },
+    {
+      "title": "Afrique du Sud : les Union Buildings distinguées par l’UNESCO",
+      "slug": "afrique-du-sud-les-union-buildings-distinguees-par-lunesco",
+      "is_active": false,
+      "summary": "Vendredi, le président Cyril Ramaphosa a dévoilé une plaque commémorant cette reconnaissance, qui distingue plusieurs lieux emblématiques de la lutte pour la liberté et la démocratie.",
+      "content": {
+        "title": "Afrique du Sud : les Union Buildings distinguées par l’UNESCO",
+        "subtitle": "",
+        "desc": "Vendredi, le président Cyril Ramaphosa a dévoilé une plaque commémorant cette reconnaissance, qui distingue plusieurs lieux emblématiques de la lutte pour la liberté et la démocratie.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/04/afrique-du-sud-les-union-buildings-distinguees-par-lunesco",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/02/12/93/640x360_cmsv2_424f7d7e-a3de-5629-b318-a6520ba690a4-10021293.jpg?1796397361"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-04T21:15:22Z",
+      "updated_at": "2026-12-05T02:49:46+00:00",
+      "id": 1134
+    },
+    {
+      "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
+      "slug": "jai-ete-un-objet-que-lon-possedait-a-son-proces-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne",
+      "is_active": false,
+      "summary": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
+      "content": {
+        "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
+        "subtitle": "",
+        "desc": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
+        "sections": []
+      },
+      "author_name": "Léa Bouard",
+      "author_username": null,
+      "tags": [
+        "France",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne",
+      "q": [
+        "abidjan",
+        "ai"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/66ebf2e2-f026-11f1-a60a-39135063a4e7/w:1024/p:16x9/AP25310681147058.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-04T21:08:13Z",
+      "updated_at": "2026-12-05T02:49:46+00:00",
+      "id": 1135
+    },
+    {
+      "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
+      "slug": "senegal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-a-bargny",
+      "is_active": false,
+      "summary": "Au Sénégal, des rescapés des pirogues parties vers les îles Canaries sont rentrés au pays vendredi 4 décembre, après les nombreux drames sur la route atlantique. C'est le cas à Bargny, près de Dakar, d'où une pirogue de près de 400 personnes était partie le 19 novembre dernier. Sur place, les 171 rescapés sont pris en charge, tandis que des familles cherchent encore leurs proches disparus.",
+      "content": {
+        "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
+        "subtitle": "",
+        "desc": "Au Sénégal, des rescapés des pirogues parties vers les îles Canaries sont rentrés au pays vendredi 4 décembre, après les nombreux drames sur la route atlantique. C'est le cas à Bargny, près de Dakar, d'où une pirogue de près de 400 personnes était partie le 19 novembre dernier. Sur place, les 171 rescapés sont pris en charge, tandis que des familles cherchent encore leurs proches disparus.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261204-s%C3%A9n%C3%A9gal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-%C3%A0-bargny",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/ef5ee1be-f02d-11f1-99d7-3d6b480227b1/w:1024/p:16x9/2026-12-04T101906Z-1506245056-RC2ROCAMZ35S-RTRMADP-3-MIGRATION-SENEGAL-TIKTOK.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-04T22:00:28Z",
+      "updated_at": "2026-12-05T02:49:46+00:00",
+      "id": 1136
     }
   ]
 }
