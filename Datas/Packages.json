@@ -16,7 +16,7 @@
     "package_manager_command": "pip install scrapling",
     "version": "v0.5.2",
     "license": "BSD-3-Clause",
-    "stars": 108002,
+    "stars": 108088,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Karim shoair",
@@ -24,7 +24,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2026-12-04T20:23:26Z",
+    "updated_at": "2026-12-05T08:27:55Z",
     "reviews": [],
     "q": [
       "location:egypt"
@@ -48,7 +48,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 24171,
+    "stars": 24172,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Abhishek B.",
@@ -56,7 +56,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-01-13T18:53:25Z",
-    "updated_at": "2026-12-04T13:04:59Z",
+    "updated_at": "2026-12-05T02:53:16Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -88,7 +88,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-09-17T11:15:29Z",
-    "updated_at": "2026-12-04T19:35:13Z",
+    "updated_at": "2026-12-05T01:53:36Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -125,7 +125,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T21:07:45Z"
+    "last_activity": "2026-12-04T21:27:12Z"
   },
   {
     "id": 85325902,
@@ -157,7 +157,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T00:30:52Z"
+    "last_activity": "2026-12-05T00:20:44Z"
   },
   {
     "id": 67095586,
@@ -184,7 +184,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-09-01T03:41:47Z",
-    "updated_at": "2026-12-04T13:56:38Z",
+    "updated_at": "2026-12-05T06:38:39Z",
     "reviews": [],
     "q": [
       "location:algeria"
@@ -208,7 +208,7 @@
     "package_manager_command": "pip install pocket-tts",
     "version": "v4.0.1",
     "license": "MIT",
-    "stars": 10492,
+    "stars": 10500,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "kyutai",
@@ -216,7 +216,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-07T17:33:32Z",
-    "updated_at": "2026-12-04T18:19:28Z",
+    "updated_at": "2026-12-05T08:23:58Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -240,7 +240,7 @@
     "package_manager_command": "pip install countrystatecity-api",
     "version": "v5.2.0-export.1",
     "license": "ODbL-1.0",
-    "stars": 10090,
+    "stars": 10091,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Darshan Gada",
@@ -248,12 +248,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-07-20T14:13:45Z",
-    "updated_at": "2026-12-04T20:19:02Z",
+    "updated_at": "2026-12-05T00:30:12Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T19:00:35Z"
+    "last_activity": "2026-12-05T08:25:23Z"
   },
   {
     "id": 697193688,
@@ -272,7 +272,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 8721,
+    "stars": 8747,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "codeman008",
@@ -280,7 +280,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-09-27T08:40:59Z",
-    "updated_at": "2026-12-04T19:24:35Z",
+    "updated_at": "2026-12-05T08:22:50Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -312,7 +312,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-14T16:22:58Z",
-    "updated_at": "2026-12-04T14:27:39Z",
+    "updated_at": "2026-12-04T23:26:18Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -336,7 +336,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 5558,
+    "stars": 5557,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Nuxt",
@@ -344,7 +344,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-02-02T12:52:15Z",
-    "updated_at": "2026-12-04T19:34:11Z",
+    "updated_at": "2026-12-04T23:31:26Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -465,7 +465,7 @@
     "package_manager_command": "",
     "version": "2.2.1",
     "license": "Apache-2.0",
-    "stars": 3665,
+    "stars": 3666,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "VerneMQ",
@@ -473,7 +473,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-05-27T07:29:57Z",
-    "updated_at": "2026-12-04T01:51:39Z",
+    "updated_at": "2026-12-04T21:28:25Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -497,7 +497,7 @@
     "package_manager_command": "npm install npm@12.1.0",
     "version": "v0.37.2",
     "license": "AGPL-3.0",
-    "stars": 2960,
+    "stars": 2961,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "OpenFront",
@@ -505,12 +505,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-12-12T01:27:03Z",
-    "updated_at": "2026-12-04T19:38:24Z",
+    "updated_at": "2026-12-05T08:14:54Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T20:48:30Z"
+    "last_activity": "2026-12-05T03:53:41Z"
   },
   {
     "id": 382113082,
@@ -529,7 +529,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 2910,
+    "stars": 2911,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Plenary App",
@@ -537,7 +537,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2021-07-01T17:45:31Z",
-    "updated_at": "2026-12-04T17:59:34Z",
+    "updated_at": "2026-12-05T00:57:27Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -561,7 +561,7 @@
     "package_manager_command": "",
     "version": "v0.2.36",
     "license": "GPL-3.0",
-    "stars": 2554,
+    "stars": 2555,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "oneclickvirt",
@@ -569,7 +569,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-06-25T08:39:37Z",
-    "updated_at": "2026-12-04T18:55:41Z",
+    "updated_at": "2026-12-05T06:08:09Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -657,7 +657,7 @@
     "package_manager_command": "",
     "version": "v2026.5.103",
     "license": "",
-    "stars": 2319,
+    "stars": 2318,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "LetsFG",
@@ -665,7 +665,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-03-01T11:17:50Z",
-    "updated_at": "2026-12-04T20:40:07Z",
+    "updated_at": "2026-12-05T00:03:34Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -793,12 +793,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2021-07-30T16:24:54Z",
-    "updated_at": "2026-12-02T20:22:02Z",
+    "updated_at": "2026-12-05T02:22:53Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T15:22:35Z"
+    "last_activity": "2026-12-05T03:52:54Z"
   },
   {
     "id": 24120212,
@@ -1137,7 +1137,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 1075,
+    "stars": 1076,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Art/Paul",
@@ -1145,7 +1145,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-07-08T13:42:52Z",
-    "updated_at": "2026-12-04T05:02:28Z",
+    "updated_at": "2026-12-05T02:16:55Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1265,7 +1265,7 @@
     "package_manager_command": "",
     "version": "llmstxt-cli@0.4.1",
     "license": "",
-    "stars": 932,
+    "stars": 933,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "David Dias",
@@ -1273,12 +1273,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-02-20T15:59:19Z",
-    "updated_at": "2026-12-03T08:59:40Z",
+    "updated_at": "2026-12-05T00:06:49Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T12:24:22Z"
+    "last_activity": "2026-12-05T02:52:51Z"
   },
   {
     "id": 461051163,
@@ -1457,7 +1457,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 775,
+    "stars": 776,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "erikgahner",
@@ -1465,7 +1465,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-09-15T11:01:24Z",
-    "updated_at": "2026-12-04T11:11:31Z",
+    "updated_at": "2026-12-05T05:54:14Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1694,7 +1694,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-11-17T04:55:49Z"
+    "last_activity": "2026-12-05T08:26:13Z"
   },
   {
     "id": 98539507,
@@ -1758,7 +1758,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T13:28:01Z"
+    "last_activity": "2026-12-05T06:22:05Z"
   },
   {
     "id": 714441003,
@@ -2194,7 +2194,7 @@
     "package_manager_command": "pip install ersilia",
     "version": "v0.1.65",
     "license": "GPL-3.0",
-    "stars": 323,
+    "stars": 322,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ersilia Open Source Initiative",
@@ -2202,7 +2202,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2020-07-04T08:19:14Z",
-    "updated_at": "2026-12-03T04:29:05Z",
+    "updated_at": "2026-12-05T00:56:33Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2306,6 +2306,38 @@
     "last_activity": "2025-12-31T09:48:58Z"
   },
   {
+    "id": 1137742295,
+    "title": "monize",
+    "slug": "kenlasko-monize",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "My unabashedly AI-coded Microsoft Money/Quicken replacement",
+    "code_snippet": "DATABASE_HOST=localhost\nDATABASE_PORT=5432\nDATABASE_NAME=monize",
+    "documentation_url": "https://www.monize.net/docs/",
+    "github_url": "https://github.com/kenlasko/monize",
+    "package_manager_command": "npm install cp",
+    "version": "v1.21.0",
+    "license": "AGPL-3.0",
+    "stars": 271,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Ken Lasko",
+    "author_slug": "kenlasko",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-01-19T19:18:27Z",
+    "updated_at": "2026-12-05T07:11:48Z",
+    "reviews": [],
+    "q": [
+      "mobile money africa in:name,description,topics,readme"
+    ],
+    "last_activity": "2026-12-05T04:41:23Z"
+  },
+  {
     "id": 37424982,
     "title": "rnaturalearth",
     "slug": "ropensci-rnaturalearth",
@@ -2399,7 +2431,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T19:56:29Z"
+    "last_activity": "2026-12-05T00:16:29Z"
   },
   {
     "id": 247054942,
@@ -2527,7 +2559,39 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-04T20:36:29Z"
+    "last_activity": "2026-12-05T08:23:06Z"
+  },
+  {
+    "id": 1268625099,
+    "title": "SMSBridge",
+    "slug": "teesofttech-smsbridge",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "C#",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with delivery tracking, inbound messages, and failover support.",
+    "code_snippet": "{\n  \"SmsBridge\": {\n    \"DefaultProvider\": \"twilio\",",
+    "documentation_url": "https://github.com/teesofttech/SMSBridge",
+    "github_url": "https://github.com/teesofttech/SMSBridge",
+    "package_manager_command": "",
+    "version": "v0.11.0",
+    "license": "MIT",
+    "stars": 214,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "ESANJU BABATUNDE",
+    "author_slug": "teesofttech",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-06-13T18:49:01Z",
+    "updated_at": "2026-12-05T03:46:36Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-12-04T15:06:46Z"
   },
   {
     "id": 130794502,
@@ -2560,38 +2624,6 @@
       "africa in:readme package"
     ],
     "last_activity": "2026-02-27T06:59:16Z"
-  },
-  {
-    "id": 1268625099,
-    "title": "SMSBridge",
-    "slug": "teesofttech-smsbridge",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "C#",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with delivery tracking, inbound messages, and failover support.",
-    "code_snippet": "{\n  \"SmsBridge\": {\n    \"DefaultProvider\": \"twilio\",",
-    "documentation_url": "https://github.com/teesofttech/SMSBridge",
-    "github_url": "https://github.com/teesofttech/SMSBridge",
-    "package_manager_command": "",
-    "version": "v0.11.0",
-    "license": "MIT",
-    "stars": 205,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "ESANJU BABATUNDE",
-    "author_slug": "teesofttech",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-06-13T18:49:01Z",
-    "updated_at": "2026-12-04T21:06:54Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-12-04T15:06:46Z"
   },
   {
     "id": 208477824,
@@ -2960,7 +2992,7 @@
     "documentation_url": "https://gritframework.dev/docs/getting-started/installation",
     "github_url": "https://github.com/MUKE-coder/grit",
     "package_manager_command": "",
-    "version": "v3.595.0",
+    "version": "v3.598.0",
     "license": "MIT",
     "stars": 169,
     "reviews_count": 0,
@@ -2975,7 +3007,7 @@
     "q": [
       "location:uganda"
     ],
-    "last_activity": "2026-12-04T14:14:39Z"
+    "last_activity": "2026-12-05T08:01:54Z"
   },
   {
     "id": 47193714,
@@ -5002,7 +5034,7 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-04T17:22:30Z"
+    "last_activity": "2026-12-05T08:14:39Z"
   },
   {
     "id": 150046174,
@@ -5838,7 +5870,7 @@
       "african api in:name,description,topics",
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T21:08:22Z"
+    "last_activity": "2026-12-04T21:21:24Z"
   },
   {
     "id": 1273421576,
@@ -6457,7 +6489,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T21:07:00Z"
+    "last_activity": "2026-12-04T22:42:16Z"
   },
   {
     "id": 695051833,
@@ -6713,7 +6745,7 @@
     "q": [
       "location:rwanda"
     ],
-    "last_activity": "2026-11-30T21:15:10Z"
+    "last_activity": "2026-12-05T02:12:11Z"
   },
   {
     "id": 977159463,
@@ -8708,6 +8740,38 @@
     "last_activity": "2025-06-25T21:33:23Z"
   },
   {
+    "id": 1425899847,
+    "title": "tergniai-multilang",
+    "slug": "terngi-ai-tergniai-multilang",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "Python",
+    "supported_frameworks": "FastAPI",
+    "country": "",
+    "description": "Open-source translation & AI conversation API for 160 languages, including the local languages most software leaves out. FastAPI, Azure Translator, Groq, MORENA, Aletheia.",
+    "code_snippet": "{\"error\": true, \"message\": \"Target language 'fr' not supported. ...\", \"status_code\": 400}",
+    "documentation_url": "http://localhost:8000/docs",
+    "github_url": "https://github.com/Terngi-AI/tergniai-multilang",
+    "package_manager_command": "pip install requirements-dev.lock",
+    "version": "v1.3.0",
+    "license": "MIT",
+    "stars": 12,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "terngi-ai",
+    "author_slug": "terngi-ai",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-10-19T16:39:31Z",
+    "updated_at": "2026-12-04T21:38:20Z",
+    "reviews": [],
+    "q": [
+      "topic:african-languages"
+    ],
+    "last_activity": "2026-12-04T21:37:03Z"
+  },
+  {
     "id": 1183738319,
     "title": "mobile-money",
     "slug": "sublime247-mobile-money",
@@ -8738,38 +8802,6 @@
       "mobile money africa in:name,description,topics,readme"
     ],
     "last_activity": "2026-12-04T12:47:45Z"
-  },
-  {
-    "id": 1425899847,
-    "title": "tergniai-multilang",
-    "slug": "terngi-ai-tergniai-multilang",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "Python",
-    "supported_frameworks": "FastAPI",
-    "country": "",
-    "description": "Open-source translation & AI conversation API for 96 languages, including the local languages most software leaves out. FastAPI, Azure Translator, Groq, MORENA.",
-    "code_snippet": "{\"error\": true, \"message\": \"Target language 'fr' not supported. ...\", \"status_code\": 400}",
-    "documentation_url": "http://localhost:8000/docs",
-    "github_url": "https://github.com/Terngi-AI/tergniai-multilang",
-    "package_manager_command": "pip install requirements-dev.lock",
-    "version": "v1.2.0",
-    "license": "MIT",
-    "stars": 12,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "terngi-ai",
-    "author_slug": "terngi-ai",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-10-19T16:39:31Z",
-    "updated_at": "2026-11-30T14:22:37Z",
-    "reviews": [],
-    "q": [
-      "topic:african-languages"
-    ],
-    "last_activity": "2026-12-03T21:30:04Z"
   },
   {
     "id": 766697490,
@@ -9608,37 +9640,5 @@
       "topic:paystack"
     ],
     "last_activity": "2026-01-18T23:01:05Z"
-  },
-  {
-    "id": 1021488602,
-    "title": "api-workshops",
-    "slug": "bitnob-api-workshops",
-    "type": "api",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "Bitnob API Workshops",
-    "code_snippet": "",
-    "documentation_url": "https://www.bitnob.dev/docs/genesis/overview",
-    "github_url": "https://github.com/bitnob/api-workshops",
-    "package_manager_command": "",
-    "version": "",
-    "license": "Apache-2.0",
-    "stars": 10,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Bitnob",
-    "author_slug": "bitnob",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-07-17T13:24:05Z",
-    "updated_at": "2026-10-14T03:59:46Z",
-    "reviews": [],
-    "q": [
-      "mobile money africa in:name,description,topics,readme"
-    ],
-    "last_activity": "2025-07-24T08:55:53Z"
   }
 ]
