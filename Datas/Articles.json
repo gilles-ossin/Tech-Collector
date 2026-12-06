@@ -35992,6 +35992,91 @@
       "created_at": "2026-12-05T19:21:11Z",
       "updated_at": "2026-12-05T20:10:53+00:00",
       "id": 1147
+    },
+    {
+      "title": "Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push",
+      "slug": "absa-bank-kenya-increases-employees-with-disabilities-by-56-in-inclusion-push",
+      "is_active": false,
+      "summary": "Absa Bank Kenya has increased the number of employees living with disabilities by 56% since 2024, as the lender steps up investments in workplace inclusion, accessible banking infrastructure and equitable employment opportunities. The number of employees living with disabilities rose to 53 from 34 in 2024, supported by targeted recruitment, workplace accessibility improvements and specialised […] The post Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push appeared fir",
+      "content": {
+        "title": "Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push",
+        "subtitle": "",
+        "desc": "Absa Bank Kenya has increased the number of employees living with disabilities by 56% since 2024, as the lender steps up investments in workplace inclusion, accessible banking infrastructure and equitable employment opportunities. The number of employees living with disabilities rose to 53 from 34 in 2024, supported by targeted recruitment, workplace accessibility improvements and specialised […] The post Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Sam Wakoba",
+      "author_username": null,
+      "tags": [
+        "Business",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/06/absa-bank-kenya-increases-employees-with-disabilities-by-56-in-inclusion-push",
+      "q": [
+        "kenya"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-06T10:04:14Z",
+      "updated_at": "2026-12-06T11:37:44+00:00",
+      "id": 1148
+    },
+    {
+      "title": "Sénégal : rapatriement de 28 migrants après le drame de Bargny",
+      "slug": "senegal-rapatriement-de-28-migrants-apres-le-drame-de-bargny",
+      "is_active": false,
+      "summary": "Vingt-huit migrants sénégalais ont été rapatriés à Dakar depuis Dakhla, au Sahara. Ce premier retour s’inscrit dans une opération qui doit concerner au total 3 100 personnes, selon les autorités sénégalaises.",
+      "content": {
+        "title": "Sénégal : rapatriement de 28 migrants après le drame de Bargny",
+        "subtitle": "",
+        "desc": "Vingt-huit migrants sénégalais ont été rapatriés à Dakar depuis Dakhla, au Sahara. Ce premier retour s’inscrit dans une opération qui doit concerner au total 3 100 personnes, selon les autorités sénégalaises.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/06/senegal-rapatriement-de-28-migrants-apres-le-drame-de-bargny",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/02/24/16/640x360_cmsv2_599d948f-3e7c-5634-847e-7a0ef493bcb3-10022416.jpg?1796540859"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-06T10:25:31Z",
+      "updated_at": "2026-12-06T11:37:46+00:00",
+      "id": 1149
+    },
+    {
+      "title": "Ghana: face à la multiplication des Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
+      "slug": "ghana-face-a-la-multiplication-des-chinois-arretes-pour-extraction-miniere-illegale-accra-en-appelle-a-pekin",
+      "is_active": false,
+      "summary": "Alors que plusieurs ressortissants chinois ont été arrêtés pour leur implication dans cette activité clandestine aux conséquences économiques, environnementales et sanitaires néfastes, Accra interpelle Pékin et compte sur sa coopération pour démanteler les réseaux qui l'alimentent.",
+      "content": {
+        "title": "Ghana: face à la multiplication des Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
+        "subtitle": "",
+        "desc": "Alors que plusieurs ressortissants chinois ont été arrêtés pour leur implication dans cette activité clandestine aux conséquences économiques, environnementales et sanitaires néfastes, Accra interpelle Pékin et compte sur sa coopération pour démanteler les réseaux qui l'alimentent.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
+      "q": [
+        "ghana",
+        "accra"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/e0c2e7e2-4a41-11f0-8aca-005056a90284/w:1024/p:16x9/FMM-RFI-archive-Afrique-Ghana-carte-pays-RFI-archive.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-06T03:47:55Z",
+      "updated_at": "2026-12-06T11:37:46+00:00",
+      "id": 1150
     }
   ]
 }
