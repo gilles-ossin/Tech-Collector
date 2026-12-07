@@ -36225,6 +36225,65 @@
       "created_at": "2026-12-06T18:18:18Z",
       "updated_at": "2026-12-06T20:11:51+00:00",
       "id": 1155
+    },
+    {
+      "title": "Au Kenya, SheDefense forme les femmes à se défendre face aux agressions",
+      "slug": "au-kenya-shedefense-forme-les-femmes-a-se-defendre-face-aux-agressions",
+      "is_active": false,
+      "summary": "Au Kenya, selon le bureau des études statistiques nationales, 42 % des femmes âgées entre 15 et 49 ans ont subi des violences physiques ou sexuelles. L’agence ONU-Femmes dénonce une forme de « tolérance sociale » à ces violences. Pour donner les moyens aux femmes de lutter contre ce phénomène, l’académie du jiu-jitsu de Nairobi organise des cours d’autodéfense, baptisés « SheDefense ».",
+      "content": {
+        "title": "Au Kenya, SheDefense forme les femmes à se défendre face aux agressions",
+        "subtitle": "",
+        "desc": "Au Kenya, selon le bureau des études statistiques nationales, 42 % des femmes âgées entre 15 et 49 ans ont subi des violences physiques ou sexuelles. L’agence ONU-Femmes dénonce une forme de « tolérance sociale » à ces violences. Pour donner les moyens aux femmes de lutter contre ce phénomène, l’académie du jiu-jitsu de Nairobi organise des cours d’autodéfense, baptisés « SheDefense ».",
+        "sections": []
+      },
+      "author_name": "Gaëlle Laleix",
+      "author_username": null,
+      "tags": [
+        "Reportage Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261206-au-kenya-shedefense-forme-les-femmes-%C3%A0-se-d%C3%A9fendre-face-aux-agressions",
+      "q": [
+        "kenya",
+        "nairobi"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/b06d2bf6-f1b2-11f1-bccc-7347ce762d59/w:1024/p:16x9/PGK06927.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-06T23:00:45Z",
+      "updated_at": "2026-12-07T02:23:04+00:00",
+      "id": 1156
+    },
+    {
+      "title": "Production de médicaments en Afrique, des freins encore trop nombreux",
+      "slug": "production-de-medicaments-en-afrique-des-freins-encore-trop-nombreux",
+      "is_active": false,
+      "summary": "En Afrique, la fabrication de médicaments a progressé ces dernières années. Le continent compte plusieurs champions, comme l'Afrique du Sud ou la Tunisie, mais les disparités sous-régionales sont grandes : l'Afrique du Nord fabrique près de la moitié de ses médicaments, alors que l'Afrique centrale en produit moins de 10 %. Les entraves au développement de la production locale de médicaments commencent dès l'investissement.",
+      "content": {
+        "title": "Production de médicaments en Afrique, des freins encore trop nombreux",
+        "subtitle": "",
+        "desc": "En Afrique, la fabrication de médicaments a progressé ces dernières années. Le continent compte plusieurs champions, comme l'Afrique du Sud ou la Tunisie, mais les disparités sous-régionales sont grandes : l'Afrique du Nord fabrique près de la moitié de ses médicaments, alors que l'Afrique centrale en produit moins de 10 %. Les entraves au développement de la production locale de médicaments commencent dès l'investissement.",
+        "sections": []
+      },
+      "author_name": "Marie-Pierre Olphand",
+      "author_username": null,
+      "tags": [
+        "Afrique économie",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261206-production-de-m%C3%A9dicaments-en-afrique-des-freins-encore-trop-nombreux",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/87296870-f0d3-11f1-bc1b-7347ce762d59/w:1024/p:16x9/AP26330543608863.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-06T23:00:43Z",
+      "updated_at": "2026-12-07T02:23:04+00:00",
+      "id": 1157
     }
   ]
 }
