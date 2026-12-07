@@ -1,6 +1,6 @@
 {
   "source": "github-actions-bot",
-  "last_update": "2026-12-07T04:46:27.563504+00:00",
+  "last_update": "2026-12-07T22:12:37.447458+00:00",
   "queries_used": [
     "africa package pushed:>=2024-01-01",
     "africa african open-source-africa in:readme package pushed:>=2025-01-01",
@@ -10,1129 +10,95 @@
     "location:rwanda (users)",
     "location:morocco (users)"
   ],
-  "total_found": 647,
+  "total_found": 445,
   "items": [
+    {
+      "title": "ratelimit-sdk",
+      "description": "Generic Ratelimiter for Typescript/Javascript",
+      "type": "SDK / Package",
+      "github_url": "https://github.com/ikuzweelisa/ratelimit-sdk",
+      "updated_at": "2026-10-21T20:55:37Z",
+      "pushed_at": "2026-12-07T18:33:15Z",
+      "stars": 4,
+      "author": "ikuzweelisa",
+      "q?": "location:rwanda (users)"
+    },
+    {
+      "title": "zakarialaoui10",
+      "description": "Config files for my GitHub profile.",
+      "type": "SDK / Package",
+      "github_url": "https://github.com/zakarialaoui10/zakarialaoui10",
+      "updated_at": "2026-11-23T04:11:24Z",
+      "pushed_at": "2026-12-07T17:49:40Z",
+      "stars": 43,
+      "author": "zakarialaoui10",
+      "q?": "location:morocco (users)"
+    },
+    {
+      "title": "leetsolutions",
+      "description": "A collection of LeetCode questions Solved.",
+      "type": "SDK / Package",
+      "github_url": "https://github.com/Edouard144/leetsolutions",
+      "updated_at": "2026-11-07T19:50:12Z",
+      "pushed_at": "2026-12-07T17:17:11Z",
+      "stars": 4,
+      "author": "Edouard144",
+      "q?": "location:rwanda (users)"
+    },
+    {
+      "title": "MrMDrX",
+      "description": "Profile Readme File",
+      "type": "SDK / Package",
+      "github_url": "https://github.com/MrMDrX/MrMDrX",
+      "updated_at": "2026-07-24T16:40:18Z",
+      "pushed_at": "2026-12-07T07:12:12Z",
+      "stars": 12,
+      "author": "MrMDrX",
+      "q?": "location:morocco (users)"
+    },
     {
       "title": "Abdellahsyani",
       "description": "github profile",
       "type": "SDK / Package",
       "github_url": "https://github.com/Abdellahsyani/Abdellahsyani",
       "updated_at": "2026-11-16T17:15:29Z",
-      "pushed_at": "2026-12-07T04:45:23Z",
+      "pushed_at": "2026-12-07T06:25:01Z",
       "stars": 6,
       "author": "Abdellahsyani",
       "q?": "location:morocco (users)"
     },
     {
-      "title": "autopush",
-      "description": null,
+      "title": "moasko",
+      "description": "my personal repository",
       "type": "SDK / Package",
-      "github_url": "https://github.com/moseh12/autopush",
-      "updated_at": "2026-11-12T15:46:22Z",
-      "pushed_at": "2026-12-07T04:45:16Z",
-      "stars": 0,
-      "author": "moseh12",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Perfect-Nations",
-      "description": "SI updates for Perfect Nations",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/preetisinha70-PN/Perfect-Nations",
-      "updated_at": "2026-11-12T16:20:14Z",
-      "pushed_at": "2026-12-07T04:45:10Z",
-      "stars": 0,
-      "author": "preetisinha70-PN",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "bf-price-check",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Taity045/bf-price-check",
-      "updated_at": "2026-11-26T15:51:25Z",
-      "pushed_at": "2026-12-07T04:44:50Z",
-      "stars": 0,
-      "author": "Taity045",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "smspp-project",
-      "description": "Umbrella project that can be used to fetch and build all the SMS++ modules at once. | mirror of https://gitlab.com/smspp/smspp-project",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/SMSpp-Project/smspp-project",
-      "updated_at": "2026-11-12T15:27:45Z",
-      "pushed_at": "2026-12-07T04:43:55Z",
-      "stars": 0,
-      "author": "SMSpp-Project",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "OASIS",
-      "description": "The core WEB4 OASIS (Open Advanced Secure Interoperable Scalable-System) API that powers Our World. The OASIS API is a universal API that spans all of WEB2 and WEB3. WEB5 STAR API/ODK is the gamification/metaverse/app layer whereas the WEB4 OASIS API is the data aggregation, identity, reputation, token & NFT layer.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/NextGenSoftwareUK/OASIS",
-      "updated_at": "2026-11-20T23:58:28Z",
-      "pushed_at": "2026-12-07T04:43:01Z",
-      "stars": 70,
-      "author": "NextGenSoftwareUK",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "ascension",
-      "description": "RTS",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/alfu32/ascension",
-      "updated_at": "2026-11-23T14:46:57Z",
-      "pushed_at": "2026-12-07T04:42:57Z",
-      "stars": 0,
-      "author": "alfu32",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "av-layers",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/avlayers/av-layers",
-      "updated_at": "2026-11-17T06:19:50Z",
-      "pushed_at": "2026-12-07T04:42:46Z",
-      "stars": 0,
-      "author": "avlayers",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "GoldTickerLive",
-      "description": "Bilingual gold price tracker with live XAU/USD, karat pricing, local currency conversion, charts, calculator, and export tools.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/vctb12/GoldTickerLive",
-      "updated_at": "2026-12-05T16:32:09Z",
-      "pushed_at": "2026-12-07T04:42:24Z",
-      "stars": 6,
-      "author": "vctb12",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Heart-and-Mind",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Asif-Rezan/Heart-and-Mind",
-      "updated_at": "2026-11-11T12:44:02Z",
-      "pushed_at": "2026-12-07T04:42:19Z",
-      "stars": 0,
-      "author": "Asif-Rezan",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "my-strava-journey",
-      "description": "This is a static, data-driven explainer built from a personal Strava export.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/hpgerald/my-strava-journey",
-      "updated_at": "2026-11-12T09:30:35Z",
-      "pushed_at": "2026-12-07T04:42:16Z",
-      "stars": 0,
-      "author": "hpgerald",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "ltdi",
-      "description": "Language Technology Development Index",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/sandyfritchie/ltdi",
-      "updated_at": "2026-11-23T23:53:27Z",
-      "pushed_at": "2026-12-07T04:42:00Z",
-      "stars": 0,
-      "author": "sandyfritchie",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "atASSET",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/AtASSET-ZA/atASSET",
-      "updated_at": "2026-12-06T14:22:09Z",
-      "pushed_at": "2026-12-07T04:41:01Z",
-      "stars": 1,
-      "author": "AtASSET-ZA",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "learnAfrica",
-      "description": "An educational platform empowering African learners with accessible learning resources, skills development, and opportunities.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/oasistechnologies86-design/learnAfrica",
-      "updated_at": "2026-11-12T10:47:48Z",
-      "pushed_at": "2026-12-07T04:40:47Z",
-      "stars": 0,
-      "author": "oasistechnologies86-design",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "orbit",
-      "description": "Worldwide offline maps and turn-by-turn navigation. No accounts, no ads, no trackers. Open data, open source.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/namanwtf/orbit",
-      "updated_at": "2026-12-05T15:42:25Z",
-      "pushed_at": "2026-12-07T04:39:35Z",
-      "stars": 0,
-      "author": "namanwtf",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "match-forge",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/sir-radar/match-forge",
-      "updated_at": "2026-12-04T20:10:44Z",
-      "pushed_at": "2026-12-07T04:38:02Z",
-      "stars": 0,
-      "author": "sir-radar",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "second-growth",
-      "description": "A Pacific Northwest rewilding tycoon game: restore an old farm and let wildlife find its way back.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/nature-tycoon/second-growth",
-      "updated_at": "2026-11-12T15:43:28Z",
-      "pushed_at": "2026-12-07T04:37:11Z",
-      "stars": 1,
-      "author": "nature-tycoon",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "chill-flight",
-      "description": "A casual flight simulator set in a vast, ever-changing world.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/jimmyorr/chill-flight",
-      "updated_at": "2026-11-12T16:17:03Z",
-      "pushed_at": "2026-12-07T04:36:27Z",
-      "stars": 0,
-      "author": "jimmyorr",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Global-Travel-System",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/goldengates55/Global-Travel-System",
-      "updated_at": "2026-11-13T05:24:18Z",
-      "pushed_at": "2026-12-07T04:34:47Z",
-      "stars": 0,
-      "author": "goldengates55",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "free-proxy-list",
-      "description": "Free proxy list (HTTP, SOCKS4, SOCKS5), checked every hour. Each entry passed a real handshake, a second request with the same exit IP and an unchanged test page. Raw TXT per protocol and country, JSON, CSV.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/maximilianfeix/free-proxy-list",
-      "updated_at": "2026-12-03T13:52:50Z",
-      "pushed_at": "2026-12-07T04:34:00Z",
-      "stars": 25,
-      "author": "maximilianfeix",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Endo-Warrior",
-      "description": "Tracking and Support App for Endo-Warriors",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/loycle360-spec/Endo-Warrior",
-      "updated_at": "2026-12-07T03:54:27Z",
-      "pushed_at": "2026-12-07T04:33:59Z",
-      "stars": 1,
-      "author": "loycle360-spec",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "apify-au-agent-tools-mcp",
-      "description": "Pay-per-use MCP tools for AI agents via Apify: PDF/DOCX to Markdown, screenshots/PDF, Australian G-NAF address geocoder, AU/NZ public holidays, phone validator",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
-      "updated_at": "2026-11-30T05:39:31Z",
-      "pushed_at": "2026-12-07T04:33:19Z",
-      "stars": 0,
-      "author": "christurtleday-hue",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "AFT_palette",
-      "description": "ニシアフリカトカゲモドキの配合アプリ",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/koimedaka354/AFT_palette",
-      "updated_at": "2026-11-12T16:10:10Z",
-      "pushed_at": "2026-12-07T04:32:29Z",
-      "stars": 0,
-      "author": "koimedaka354",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "exness-bot",
-      "description": "Exness Bot: autonomous Boom (Exness Real) FX trading agent: code, research, journal, roadmap",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/amoakoh22/exness-bot",
-      "updated_at": "2026-12-04T23:03:00Z",
-      "pushed_at": "2026-12-07T04:32:16Z",
-      "stars": 0,
-      "author": "amoakoh22",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "openplacerules.github.io",
-      "description": "Open spec and registry for machine-readable place rules (camera glasses, recording, AI capture, robots, drones).",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/openplacerules/openplacerules.github.io",
-      "updated_at": "2026-12-06T14:44:58Z",
-      "pushed_at": "2026-12-07T04:32:00Z",
-      "stars": 0,
-      "author": "openplacerules",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "kora-live-stream-cinema",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/mohany6/kora-live-stream-cinema",
-      "updated_at": "2026-11-26T04:07:34Z",
-      "pushed_at": "2026-12-07T04:31:01Z",
-      "stars": 0,
-      "author": "mohany6",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "young-illustrators-primer",
-      "description": "Kids' drawings into personalized, narrated vocabulary storybooks. MLOps course team project.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/keithfernandes12/young-illustrators-primer",
-      "updated_at": "2026-11-11T16:16:10Z",
-      "pushed_at": "2026-12-07T04:29:24Z",
-      "stars": 0,
-      "author": "keithfernandes12",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "phenopaper-colab-notebooks",
-      "description": "AI-verified, runnable Colab notebooks for plant phenotyping papers in PhenoPaper",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/phytometrics/phenopaper-colab-notebooks",
-      "updated_at": "2026-11-03T05:17:02Z",
-      "pushed_at": "2026-12-07T04:28:47Z",
+      "github_url": "https://github.com/moasko/moasko",
+      "updated_at": "2026-07-12T05:02:29Z",
+      "pushed_at": "2026-12-07T06:11:25Z",
       "stars": 2,
-      "author": "phytometrics",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
+      "author": "moasko",
+      "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "RYANAI-Automous-Reasioning-Plat-main",
-      "description": "RYANAI-Automous-Reasioning-Plat-main",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ganyanentsiyeni-rgb/RYANAI-Automous-Reasioning-Plat-main",
-      "updated_at": "2026-11-30T07:00:43Z",
-      "pushed_at": "2026-12-07T04:28:37Z",
-      "stars": 1,
-      "author": "ganyanentsiyeni-rgb",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Yes-Father",
+      "title": "ILyasZobair",
       "description": null,
       "type": "SDK / Package",
-      "github_url": "https://github.com/MemberTechnologies/Yes-Father",
-      "updated_at": "2026-12-04T12:30:53Z",
-      "pushed_at": "2026-12-07T04:27:33Z",
-      "stars": 0,
-      "author": "MemberTechnologies",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "football-dynasty",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/yCxmbo/football-dynasty",
-      "updated_at": "2026-11-25T21:45:06Z",
-      "pushed_at": "2026-12-07T04:26:52Z",
-      "stars": 0,
-      "author": "yCxmbo",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "plus-ultra",
-      "description": "PLUS ULTRA — 더 먼 바다로: 대항해시대3 풍 모험·교역·해전 브라우저 게임 (바닐라 JS·WebGL)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/limeinstein/plus-ultra",
-      "updated_at": "2026-11-12T12:38:07Z",
-      "pushed_at": "2026-12-07T04:26:37Z",
-      "stars": 5,
-      "author": "limeinstein",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "audio-birdle",
-      "description": "Audio Birdle is a daily audio-based bird guessing game inspired by Wordle.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/zarguell/audio-birdle",
-      "updated_at": "2026-11-25T00:33:26Z",
-      "pushed_at": "2026-12-07T04:24:40Z",
-      "stars": 1,
-      "author": "zarguell",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "dodumodu-commerce",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Mountain-Michaelle/dodumodu-commerce",
-      "updated_at": "2026-11-12T13:13:20Z",
-      "pushed_at": "2026-12-07T04:23:05Z",
-      "stars": 0,
-      "author": "Mountain-Michaelle",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "worldmodel",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Nichevo/worldmodel",
-      "updated_at": "2026-11-12T10:22:54Z",
-      "pushed_at": "2026-12-07T04:20:57Z",
-      "stars": 1,
-      "author": "Nichevo",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "estreat-ndpa-dify-plugin",
-      "description": "MIT-licensed Nigeria NDPA 2023 and GAID 2025 compliance reference integration by Estreat Solutions Limited",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/NijTeck/estreat-ndpa-dify-plugin",
-      "updated_at": "2026-12-07T04:19:48Z",
-      "pushed_at": "2026-12-07T04:20:01Z",
-      "stars": 0,
-      "author": "NijTeck",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "bountix-reports-2026-11-29",
-      "description": "Bountix research report deliverables — November 2026",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/rezzrlnmy/bountix-reports-2026-11-29",
-      "updated_at": "2026-11-29T19:46:00Z",
-      "pushed_at": "2026-12-07T04:19:35Z",
-      "stars": 0,
-      "author": "rezzrlnmy",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "travel_triage",
-      "description": "Outbreak-aware decision support for returning travellers in emergency departments. Matches travel and GP history against live WHO, CDC, ECDC, UKHSA, FCDO and PAHO alerts.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/danielaccarvajall/travel_triage",
-      "updated_at": "2026-12-01T11:08:18Z",
-      "pushed_at": "2026-12-07T04:19:06Z",
-      "stars": 1,
-      "author": "danielaccarvajall",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "world-geographhy",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/evmsmith-dev/world-geographhy",
-      "updated_at": "2026-10-28T11:35:22Z",
-      "pushed_at": "2026-12-07T04:17:28Z",
-      "stars": 0,
-      "author": "evmsmith-dev",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "em-macro",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/EthanC100/em-macro",
-      "updated_at": "2026-11-12T16:21:10Z",
-      "pushed_at": "2026-12-07T04:17:26Z",
-      "stars": 0,
-      "author": "EthanC100",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "work-m-c-s",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/srinivas182/work-m-c-s",
-      "updated_at": "2026-11-11T06:08:10Z",
-      "pushed_at": "2026-12-07T04:14:18Z",
-      "stars": 0,
-      "author": "srinivas182",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "ezoblocker.app",
-      "description": "EZOBLOCKER's own DNS blocklists: domains we discover ourselves that public lists don't have yet. Ads, trackers, security (phishing, malware), gambling, adult, piracy, dating, social and bypass, one file per category in plain, hosts and adblock formats. Updated automatically. Works with Pi-hole, AdGuard Home, Blocky. https://ezoblocker.app",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ezoblocker/ezoblocker.app",
-      "updated_at": "2026-11-30T20:25:01Z",
-      "pushed_at": "2026-12-07T04:14:06Z",
-      "stars": 1,
-      "author": "ezoblocker",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "postbird",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/elvinasblazevicius/postbird",
-      "updated_at": "2026-11-12T15:39:21Z",
-      "pushed_at": "2026-12-07T04:12:34Z",
-      "stars": 0,
-      "author": "elvinasblazevicius",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "vervets",
-      "description": "Access and Analyze the International Vervet Research Consortium Dataset",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/fuzzyatelin/vervets",
-      "updated_at": "2026-12-02T03:52:07Z",
-      "pushed_at": "2026-12-07T04:11:27Z",
-      "stars": 0,
-      "author": "fuzzyatelin",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "FloCafe",
-      "description": "Free, open-source, offline-first Point of Sale (POS) for cafes, restaurants, and food businesses.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/FreeOpenSourcePOS/FloCafe",
-      "updated_at": "2026-12-06T10:58:32Z",
-      "pushed_at": "2026-12-07T04:11:12Z",
-      "stars": 225,
-      "author": "FreeOpenSourcePOS",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "NanoKit-ESP32",
-      "description": "Official PlatformIO repository for the NanoKit Integrated ESP32 Dev Board: examples, web applications and open-source projects, each with an animated wiring view and Circuit Studio on the documentation site. Part of the UMT (Unified Microchip Technology) vision. AGPL-3.0.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ProAmineOfficial/NanoKit-ESP32",
-      "updated_at": "2026-12-07T04:02:17Z",
-      "pushed_at": "2026-12-07T04:09:31Z",
-      "stars": 2,
-      "author": "ProAmineOfficial",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "tronx",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/nexusV1/tronx",
-      "updated_at": "2026-11-25T00:07:00Z",
-      "pushed_at": "2026-12-07T04:09:00Z",
-      "stars": 0,
-      "author": "nexusV1",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "hazard-capacity",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/alaamd-1000/hazard-capacity",
-      "updated_at": "2026-12-07T04:05:35Z",
-      "pushed_at": "2026-12-07T04:07:44Z",
-      "stars": 0,
-      "author": "alaamd-1000",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "myglobalroute",
-      "description": "Global Route: African Mobility & Global Migration Blueprint",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/global-route/myglobalroute",
-      "updated_at": "2026-11-15T05:12:27Z",
-      "pushed_at": "2026-12-07T04:06:20Z",
-      "stars": 0,
-      "author": "global-route",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "fauxx",
-      "description": "Data poisoning for your everyday tracking",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/digital-grease/fauxx",
-      "updated_at": "2026-12-07T04:25:07Z",
-      "pushed_at": "2026-12-07T04:05:57Z",
-      "stars": 772,
-      "author": "digital-grease",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "atom-extensions-catalog",
-      "description": "Curated extensions catalog for Access to Memory 2.10",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ArchiveHeritageGroup/atom-extensions-catalog",
-      "updated_at": "2026-11-11T06:18:07Z",
-      "pushed_at": "2026-12-07T04:04:18Z",
-      "stars": 3,
-      "author": "ArchiveHeritageGroup",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "education-kb",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gmilano/education-kb",
-      "updated_at": "2026-11-12T17:03:13Z",
-      "pushed_at": "2026-12-07T04:00:21Z",
-      "stars": 1,
-      "author": "gmilano",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "ArxivDaily",
-      "description": "每日论文日报：arXiv 关键词（翻译智能体/Agent/PPT）+ HF 本周热门榜 + LLM 全文中文总结，GitHub Actions 自动运行",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Wait021/ArxivDaily",
-      "updated_at": "2026-12-01T02:53:29Z",
-      "pushed_at": "2026-12-07T03:59:59Z",
-      "stars": 1,
-      "author": "Wait021",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "MTK-BILLING",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/IKIYY19/MTK-BILLING",
-      "updated_at": "2026-11-05T19:25:06Z",
-      "pushed_at": "2026-12-07T03:58:19Z",
-      "stars": 0,
-      "author": "IKIYY19",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "global-sand-watch",
-      "description": "Source-backed evidence on river sand extraction, aggregated across basins and countries",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/sadiulchyon/global-sand-watch",
-      "updated_at": "2026-12-05T02:11:20Z",
-      "pushed_at": "2026-12-07T03:53:03Z",
-      "stars": 0,
-      "author": "sadiulchyon",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "TheCommonPlan",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/zkhishy/TheCommonPlan",
-      "updated_at": "2026-12-07T03:46:45Z",
-      "pushed_at": "2026-12-07T03:51:23Z",
-      "stars": 0,
-      "author": "zkhishy",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "civic-communications-lab",
-      "description": "Research on media, political communication, civic capacity, and cross-community action.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/JessieJingxuGao/civic-communications-lab",
-      "updated_at": "2026-12-06T03:53:47Z",
-      "pushed_at": "2026-12-07T03:51:02Z",
-      "stars": 0,
-      "author": "JessieJingxuGao",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Glass-city",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/jaylonvideos112-jpg/Glass-city",
-      "updated_at": "2026-11-27T07:41:28Z",
-      "pushed_at": "2026-12-07T03:49:26Z",
-      "stars": 0,
-      "author": "jaylonvideos112-jpg",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "atom-ahg-plugins",
-      "description": "AHG Extensions for AtoM: plugins and themes for Access to Memory (AtoM) 2.10. Not Heratio - Heratio is a separate application: https://heratio.org",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ArchiveHeritageGroup/atom-ahg-plugins",
-      "updated_at": "2026-11-12T15:39:21Z",
-      "pushed_at": "2026-12-07T03:49:07Z",
-      "stars": 0,
-      "author": "ArchiveHeritageGroup",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "heratio",
-      "description": "Open-source (AGPL-3.0) GLAM platform on Laravel 12: archival description, museum collections management, digital asset management, and records management in one self-hostable app. Records in Contexts (RiC) native. ISAD(G)/ISAAR/ISDIAH, Spectrum-capable, OAIS/OCFL preservation, IIIF. A modern AtoM/ArchivesSpace alternative.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ArchiveHeritageGroup/heratio",
-      "updated_at": "2026-12-04T16:14:47Z",
-      "pushed_at": "2026-12-07T03:48:08Z",
-      "stars": 8,
-      "author": "ArchiveHeritageGroup",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "earthguardians-app",
-      "description": "Official EarthGuardians.org app — Android (Kotlin/Compose) + iOS (SwiftUI, three IPA tiers), CI-only builds",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/guardioesdaterra/earthguardians-app",
-      "updated_at": "2026-11-02T14:38:52Z",
-      "pushed_at": "2026-12-07T03:46:16Z",
-      "stars": 0,
-      "author": "guardioesdaterra",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "April-Fresh-Touch",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/jofforka/April-Fresh-Touch",
-      "updated_at": "2026-12-06T21:03:28Z",
-      "pushed_at": "2026-12-07T03:45:29Z",
-      "stars": 0,
-      "author": "jofforka",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "kenya-notify",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/villefridus-ii-gitau/kenya-notify",
-      "updated_at": "2026-12-03T11:15:46Z",
-      "pushed_at": "2026-12-07T03:44:07Z",
-      "stars": 0,
-      "author": "villefridus-ii-gitau",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Public-apis",
-      "description": "Mirror of public-apis/public-apis (2000+ free APIs + MCP servers), synced 2026-11-02",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/QAQMMMMMAAAAA/Public-apis",
-      "updated_at": "2026-11-09T04:02:53Z",
-      "pushed_at": "2026-12-07T03:38:59Z",
-      "stars": 0,
-      "author": "QAQMMMMMAAAAA",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Payruxa",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/world-inc-dev/Payruxa",
-      "updated_at": "2026-12-06T23:39:10Z",
-      "pushed_at": "2026-12-07T03:38:04Z",
-      "stars": 0,
-      "author": "world-inc-dev",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "felipealfonsog",
-      "description": "Journey through the cryptic corridors of code. Unravel the secrets encoded in the shadows. Welcome to the realm where algorithms whisper in binary tongues. Dare to explore, for within lies the essence of innovation.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/felipealfonsog/felipealfonsog",
-      "updated_at": "2026-11-12T15:14:39Z",
-      "pushed_at": "2026-12-07T03:36:13Z",
-      "stars": 4,
-      "author": "felipealfonsog",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "milu",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/drmilli/milu",
-      "updated_at": "2026-11-07T22:42:41Z",
-      "pushed_at": "2026-12-07T03:32:12Z",
-      "stars": 0,
-      "author": "drmilli",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "AI-Governance-Map",
-      "description": "Research-grade map of how frontier AI is governed: 192 countries, 13 labs, 37 instruments, 75+ national rules, 99 dependency edges, 38 litigation records, EU AI Act obligations, AI Atlas indicators, evidence dossiers & policy briefs — six lenses (workbench, geography, layers, network, timeline, table) + public JSON endpoints. Not legal advice.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Bekhzod-Alikhanov/AI-Governance-Map",
-      "updated_at": "2026-11-07T20:26:47Z",
-      "pushed_at": "2026-12-07T03:32:07Z",
-      "stars": 1,
-      "author": "Bekhzod-Alikhanov",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "CollectionViewClassifyMenu",
-      "description": "CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ChenYilong/CollectionViewClassifyMenu",
-      "updated_at": "2026-12-06T01:27:05Z",
-      "pushed_at": "2026-12-07T03:30:39Z",
-      "stars": 1529,
-      "author": "ChenYilong",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "freshman-cs-jobs",
-      "description": "Software engineering, data, AI/ML and quant internships open to freshmen. Regenerated daily from live company career pages by Trakker.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TrakkerHQ/freshman-cs-jobs",
-      "updated_at": "2026-11-12T04:01:13Z",
-      "pushed_at": "2026-12-07T03:30:38Z",
-      "stars": 0,
-      "author": "TrakkerHQ",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "sophomore-cs-jobs",
-      "description": " Software engineering, data, AI/ML and quant internships open to sophomores. Regenerated daily from live company career pages by Trakker.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TrakkerHQ/sophomore-cs-jobs",
-      "updated_at": "2026-11-12T03:58:42Z",
-      "pushed_at": "2026-12-07T03:29:59Z",
-      "stars": 0,
-      "author": "TrakkerHQ",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "LetsCheckChoc",
-      "description": "Wanna check it?",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TheKeeks/LetsCheckChoc",
-      "updated_at": "2026-11-12T10:50:32Z",
-      "pushed_at": "2026-12-07T03:29:56Z",
-      "stars": 0,
-      "author": "TheKeeks",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "lebanon-daily",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/netmarketingom-ux/lebanon-daily",
-      "updated_at": "2026-11-03T11:27:57Z",
-      "pushed_at": "2026-12-07T03:28:58Z",
-      "stars": 0,
-      "author": "netmarketingom-ux",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "swe-jobs",
-      "description": "Software engineering internships and new grad jobs. Regenerated daily from live company career pages by Trakker.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TrakkerHQ/swe-jobs",
-      "updated_at": "2026-11-17T16:33:05Z",
-      "pushed_at": "2026-12-07T03:28:32Z",
-      "stars": 3,
-      "author": "TrakkerHQ",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "RVRevival",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/0xDrMoe/RVRevival",
-      "updated_at": "2026-11-12T07:15:44Z",
-      "pushed_at": "2026-12-07T03:28:29Z",
-      "stars": 1,
-      "author": "0xDrMoe",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "s2_event_horizon_live",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/dream-framework/s2_event_horizon_live",
-      "updated_at": "2026-11-12T12:03:32Z",
-      "pushed_at": "2026-12-07T03:28:26Z",
-      "stars": 1,
-      "author": "dream-framework",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "data-ai-jobs",
-      "description": "Data science, machine learning and AI research internships and new grad jobs. Regenerated daily from live company career pages by Trakker.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TrakkerHQ/data-ai-jobs",
-      "updated_at": "2026-11-12T03:56:11Z",
-      "pushed_at": "2026-12-07T03:24:21Z",
-      "stars": 1,
-      "author": "TrakkerHQ",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "aughtone-format",
-      "description": "A library for formatting datetime values",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/aughtone/aughtone-format",
-      "updated_at": "2026-11-10T01:46:50Z",
-      "pushed_at": "2026-12-07T03:23:45Z",
-      "stars": 0,
-      "author": "aughtone",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "agent-gitu",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/cmgzone/agent-gitu",
-      "updated_at": "2026-11-10T07:52:08Z",
-      "pushed_at": "2026-12-07T03:22:24Z",
-      "stars": 1,
-      "author": "cmgzone",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "pac-acars",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/joemcf09/pac-acars",
-      "updated_at": "2026-11-19T18:18:43Z",
-      "pushed_at": "2026-12-07T03:21:59Z",
-      "stars": 0,
-      "author": "joemcf09",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Planner",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Claude20022002/Planner",
-      "updated_at": "2026-12-05T10:35:40Z",
-      "pushed_at": "2026-12-07T03:21:58Z",
-      "stars": 3,
-      "author": "Claude20022002",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "public-apis",
-      "description": "A collaborative list of public APIs for developers",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/marcelscruz/public-apis",
-      "updated_at": "2026-12-06T23:28:38Z",
-      "pushed_at": "2026-12-07T03:21:06Z",
-      "stars": 9811,
-      "author": "marcelscruz",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "worldsitrep-cache",
-      "description": "Public normalized market + hazard snapshots for World SITREP (hourly GitHub Actions, static JSON)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/StefanIsMe/worldsitrep-cache",
-      "updated_at": "2026-11-12T14:11:01Z",
-      "pushed_at": "2026-12-07T03:18:02Z",
-      "stars": 0,
-      "author": "StefanIsMe",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "canvasxpress-mcp",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/neuhausi/canvasxpress-mcp",
-      "updated_at": "2026-11-10T02:58:27Z",
-      "pushed_at": "2026-12-07T03:15:53Z",
-      "stars": 1,
-      "author": "neuhausi",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "awesome-shadcn-ui",
-      "description": "A curated list of awesome things related to shadcn/ui.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/birobirobiro/awesome-shadcn-ui",
-      "updated_at": "2026-12-06T23:58:27Z",
-      "pushed_at": "2026-12-07T03:15:01Z",
-      "stars": 20909,
-      "author": "birobirobiro",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "Airlift",
-      "description": "Upload & Merge Data with Attachments to Airtable",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TheAcharya/Airlift",
-      "updated_at": "2026-11-05T02:39:25Z",
-      "pushed_at": "2026-12-07T03:12:24Z",
-      "stars": 33,
-      "author": "TheAcharya",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "awesome-geofm-papers",
-      "description": "geofundamental paper",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/LENS-AI4S/awesome-geofm-papers",
-      "updated_at": "2026-11-12T03:46:34Z",
-      "pushed_at": "2026-12-07T03:11:17Z",
-      "stars": 1,
-      "author": "LENS-AI4S",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "edictumgame",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/simmeh024/edictumgame",
-      "updated_at": "2026-11-12T16:34:53Z",
-      "pushed_at": "2026-12-07T03:11:15Z",
-      "stars": 0,
-      "author": "simmeh024",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "ThesisWeb",
-      "description": "A free web app that helps thesis students find related literature (RRL), keep it organised, and cite it correctly.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Lianhahaha/ThesisWeb",
-      "updated_at": "2026-12-06T12:57:57Z",
-      "pushed_at": "2026-12-07T03:09:33Z",
-      "stars": 0,
-      "author": "Lianhahaha",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "csv2notion-neo",
-      "description": "Upload & Merge CSV or JSON Data with Images to Notion Database",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TheAcharya/csv2notion-neo",
-      "updated_at": "2026-11-24T23:41:11Z",
-      "pushed_at": "2026-12-07T03:09:32Z",
-      "stars": 42,
-      "author": "TheAcharya",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "MAATS",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/PastFumbler/MAATS",
-      "updated_at": "2026-12-04T14:33:55Z",
-      "pushed_at": "2026-12-07T03:09:18Z",
-      "stars": 0,
-      "author": "PastFumbler",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "rss-archive",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/chemodakov/rss-archive",
-      "updated_at": "2026-11-12T13:22:53Z",
-      "pushed_at": "2026-12-07T03:07:56Z",
-      "stars": 0,
-      "author": "chemodakov",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "autoSpectra",
-      "description": "Soil spectral modelling, visualization and prediction · soilVAE + OSSL v1.2 · VisNIR & MIR",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/HugoMachadoRodrigues/autoSpectra",
-      "updated_at": "2026-11-06T20:07:43Z",
-      "pushed_at": "2026-12-07T03:06:39Z",
-      "stars": 0,
-      "author": "HugoMachadoRodrigues",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "MNH-Smart-Calendar-v13",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/majaliwamin/MNH-Smart-Calendar-v13",
-      "updated_at": "2026-11-29T16:01:50Z",
-      "pushed_at": "2026-12-07T03:05:17Z",
-      "stars": 0,
-      "author": "majaliwamin",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "arabic-ai-atlas",
-      "description": "The Arabic AI ecosystem as a map, a list, and a skill your agent can install.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/h9-tec/arabic-ai-atlas",
-      "updated_at": "2026-11-27T13:05:53Z",
-      "pushed_at": "2026-12-07T03:04:45Z",
+      "github_url": "https://github.com/ILyasZobair/ILyasZobair",
+      "updated_at": "2026-11-10T07:30:25Z",
+      "pushed_at": "2026-12-07T06:09:17Z",
       "stars": 52,
-      "author": "h9-tec",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
+      "author": "ILyasZobair",
+      "q?": "location:morocco (users)"
     },
     {
-      "title": "awesome-gpt-image-2.5-prompts",
-      "description": "Prompts for GPT Image 2.5, written against the capability areas in OpenAI's announcement — each shipped with the image it actually produced.",
+      "title": "ProgrammerDATCH",
+      "description": null,
       "type": "SDK / Package",
-      "github_url": "https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts",
-      "updated_at": "2026-12-06T21:35:01Z",
-      "pushed_at": "2026-12-07T03:04:08Z",
-      "stars": 36,
-      "author": "AtlasCloudAI",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "fisco",
-      "description": "FiSco (Financial Scope) uses AI and Agentic RAG to turn SEC filings into verifiable financial insights. From Filings to Insights.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/NamTV2712/fisco",
-      "updated_at": "2026-11-29T03:48:14Z",
-      "pushed_at": "2026-12-07T03:03:48Z",
-      "stars": 1,
-      "author": "NamTV2712",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "open-forex-broker-benchmark",
-      "description": "Open-Formula 2026 Forex & CFD Broker License Verification, Live Equinix XAUUSD Spreads & Post-Rebate Net Cost Benchmark — https://www.fxpulsex.com/",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/guangtouniuge/open-forex-broker-benchmark",
-      "updated_at": "2026-12-02T02:23:10Z",
-      "pushed_at": "2026-12-07T03:03:40Z",
-      "stars": 0,
-      "author": "guangtouniuge",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "rang-core",
-      "description": "Agentic radio astronomy",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gijzelaerr/rang-core",
-      "updated_at": "2026-12-06T12:43:58Z",
-      "pushed_at": "2026-12-07T03:03:16Z",
-      "stars": 0,
-      "author": "gijzelaerr",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "awesome-seedance-2-prompts",
-      "description": "awesome-seedance-2-prompt",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/AtlasCloudAI/awesome-seedance-2-prompts",
-      "updated_at": "2026-11-12T04:03:20Z",
-      "pushed_at": "2026-12-07T03:03:15Z",
-      "stars": 11,
-      "author": "AtlasCloudAI",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "kasturi-design-system",
-      "description": "A design system for software that moves money: core banking, lending, deposits and teller screens. An Astryx theme plus a financial layer, built first for Mifos X. Money as a component, ledgers that foot, one tenant setting per country.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Nayan/kasturi-design-system",
-      "updated_at": "2026-12-06T07:09:11Z",
-      "pushed_at": "2026-12-07T03:03:09Z",
-      "stars": 0,
-      "author": "Nayan",
-      "q?": "africa in:readme package pushed:>=2025-01-01"
-    },
-    {
-      "title": "1989SHACK-GAIH",
-      "description": "WWI Network — Web Wide International Network — Global Architecture Infrastructure Hosting Platform — For Liberia, Africa & World — For Future — With Love — Geo Space Station, Full Package 12 In 1, NASA Letter, Meta Letter",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/1989shack/1989SHACK-GAIH",
-      "updated_at": "2026-11-12T00:51:18Z",
-      "pushed_at": "2026-12-07T02:21:38Z",
-      "stars": 0,
-      "author": "1989shack",
-      "q?": "africa package pushed:>=2024-01-01"
+      "github_url": "https://github.com/ProgrammerDATCH/ProgrammerDATCH",
+      "updated_at": "2025-12-15T18:26:36Z",
+      "pushed_at": "2026-12-07T04:56:56Z",
+      "stars": 16,
+      "author": "ProgrammerDATCH",
+      "q?": "location:rwanda (users)"
     },
     {
       "title": "code_copilot",
@@ -1146,39 +112,6 @@
       "q?": "location:rwanda (users)"
     },
     {
-      "title": "MrMDrX",
-      "description": "Profile Readme File",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/MrMDrX/MrMDrX",
-      "updated_at": "2026-07-24T16:40:18Z",
-      "pushed_at": "2026-12-06T20:06:31Z",
-      "stars": 12,
-      "author": "MrMDrX",
-      "q?": "location:morocco (users)"
-    },
-    {
-      "title": "atom-i18n",
-      "description": ":atom: One Atom i18n Package for Any Locale :earth_asia: :earth_americas: :earth_africa:",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/liuderchi/atom-i18n",
-      "updated_at": "2026-03-24T08:30:19Z",
-      "pushed_at": "2026-12-06T17:58:11Z",
-      "stars": 74,
-      "author": "liuderchi",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "cafriplotsR",
-      "description": "R package for managing cafriplots network (and other inventories from Central Africa)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/umr-amap/cafriplotsR",
-      "updated_at": "2026-11-11T16:52:55Z",
-      "pushed_at": "2026-12-06T16:50:04Z",
-      "stars": 5,
-      "author": "umr-amap",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "vphone-installer",
       "description": "Installe un iPhone virtuel (iOS 27, vphone-windows) sur Windows depuis une seule fenêtre, sans commande.",
       "type": "SDK / Package",
@@ -1190,17 +123,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "leetsolutions",
-      "description": "A collection of LeetCode questions Solved.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Edouard144/leetsolutions",
-      "updated_at": "2026-11-07T19:50:12Z",
-      "pushed_at": "2026-12-06T12:25:01Z",
-      "stars": 4,
-      "author": "Edouard144",
-      "q?": "location:rwanda (users)"
-    },
-    {
       "title": "AIRECRUIT",
       "description": null,
       "type": "SDK / Package",
@@ -1210,28 +132,6 @@
       "stars": 6,
       "author": "Edouard144",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "moasko",
-      "description": "my personal repository",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/moasko/moasko",
-      "updated_at": "2026-07-12T05:02:29Z",
-      "pushed_at": "2026-12-06T05:47:31Z",
-      "stars": 2,
-      "author": "moasko",
-      "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "ILyasZobair",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ILyasZobair/ILyasZobair",
-      "updated_at": "2026-11-10T07:30:25Z",
-      "pushed_at": "2026-12-06T05:46:32Z",
-      "stars": 52,
-      "author": "ILyasZobair",
-      "q?": "location:morocco (users)"
     },
     {
       "title": "alaesic",
@@ -1253,17 +153,6 @@
       "pushed_at": "2026-12-06T05:33:47Z",
       "stars": 1,
       "author": "Nsoro-Allan",
-      "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "ProgrammerDATCH",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ProgrammerDATCH/ProgrammerDATCH",
-      "updated_at": "2025-12-15T18:26:36Z",
-      "pushed_at": "2026-12-06T04:38:53Z",
-      "stars": 16,
-      "author": "ProgrammerDATCH",
       "q?": "location:rwanda (users)"
     },
     {
@@ -1289,28 +178,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "nyuchi-docs",
-      "description": "Nyuchi Docs — engineering + product documentation for Nyuchi Africa (docs.nyuchi.com). Astro 6 + Starlight with a Pagefind/Ask-AI search package + Cloudflare Worker MCP.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/nyuchi/nyuchi-docs",
-      "updated_at": "2026-11-07T13:23:22Z",
-      "pushed_at": "2026-12-05T01:48:07Z",
-      "stars": 0,
-      "author": "nyuchi",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "ME2A-NX",
-      "description": "Unofficial native Nintendo Switch port of Madagascar: Escape 2 Africa (Xbox 360), featuring stable 60 FPS at 720p handheld and 1080p docked, local multiplayer, native Switch controls, and an automated Windows asset packager.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/JohnJames29/ME2A-NX",
-      "updated_at": "2026-12-05T17:55:18Z",
-      "pushed_at": "2026-12-04T21:40:51Z",
-      "stars": 4,
-      "author": "JohnJames29",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "pandas-roadmap",
       "description": "All about pandas [data analysis, cleaning, copying, filtering, grouping and Joining] all in here.",
       "type": "SDK / Package",
@@ -1322,61 +189,6 @@
       "q?": "location:rwanda (users)"
     },
     {
-      "title": "smile-identity-core-python",
-      "description": "The Official Smile Identity Python 3 package",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/smileidentity/smile-identity-core-python",
-      "updated_at": "2026-11-06T12:54:40Z",
-      "pushed_at": "2026-12-04T14:47:54Z",
-      "stars": 2,
-      "author": "smileidentity",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "wnpp.debian.net",
-      "description": ":earth_africa: Code powering website \"Debian Packages that Need Lovin'\" created in 2009",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/hartwork/wnpp.debian.net",
-      "updated_at": "2026-11-11T11:07:14Z",
-      "pushed_at": "2026-12-04T11:11:00Z",
-      "stars": 69,
-      "author": "hartwork",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "zakarialaoui10",
-      "description": "Config files for my GitHub profile.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/zakarialaoui10/zakarialaoui10",
-      "updated_at": "2026-11-23T04:11:24Z",
-      "pushed_at": "2026-12-03T22:36:29Z",
-      "stars": 43,
-      "author": "zakarialaoui10",
-      "q?": "location:morocco (users)"
-    },
-    {
-      "title": "africatourismgate",
-      "description": "Africa Tourism Gate is a travel booking platform that includes:  REST API (NestJS) for users, bookings, accommodations, flights, car rentals, cruises, activities, packages, payments, reviews, promotions, and support.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/thecarinsiwa/africatourismgate",
-      "updated_at": "2026-11-01T18:39:08Z",
-      "pushed_at": "2026-12-03T21:11:50Z",
-      "stars": 1,
-      "author": "thecarinsiwa",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "africa-safari-horizon",
-      "description": "A modern safari travel platform showcasing African wildlife adventures, tour packages, destinations, and luxury safari experiences.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Jagannath-Pradhan/africa-safari-horizon",
-      "updated_at": "2026-08-17T18:28:12Z",
-      "pushed_at": "2026-12-03T18:30:02Z",
-      "stars": 0,
-      "author": "Jagannath-Pradhan",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "AI-ML-Trainings-2026",
       "description": "03_Practical_Lab_Project",
       "type": "SDK / Package",
@@ -1386,17 +198,6 @@
       "stars": 0,
       "author": "habibundayishimiye",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "SALTshaker",
-      "description": "A python package for planning astronomical observations with the Southern African Large Telescope.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/enzoperesafonso/SALTshaker",
-      "updated_at": "2026-11-02T07:58:31Z",
-      "pushed_at": "2026-12-03T08:06:42Z",
-      "stars": 0,
-      "author": "enzoperesafonso",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "Back-End-AI-CRM-Dashboardv",
@@ -1421,17 +222,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "ratelimit-sdk",
-      "description": "Generic Ratelimiter for Typescript/Javascript",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ikuzweelisa/ratelimit-sdk",
-      "updated_at": "2026-10-21T20:55:37Z",
-      "pushed_at": "2026-12-02T09:53:44Z",
-      "stars": 4,
-      "author": "ikuzweelisa",
-      "q?": "location:rwanda (users)"
-    },
-    {
       "title": "Richmondms",
       "description": null,
       "type": "SDK / Package",
@@ -1441,72 +231,6 @@
       "stars": 0,
       "author": "Richmondms",
       "q?": "location:ivory coast (users)"
-    },
-    {
-      "title": "africa-climate-finance-translation-gap",
-      "description": "Reproducibility package for the climate finance and technological readiness paper",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/BacemDataScience/africa-climate-finance-translation-gap",
-      "updated_at": "2026-05-12T03:18:01Z",
-      "pushed_at": "2026-12-02T04:05:46Z",
-      "stars": 0,
-      "author": "BacemDataScience",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "zindi-package",
-      "description": "Join Zindi competitions, download data, submit and climb the leaderboard from Python, the CLI, notebooks, R, JavaScript or Rust.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/eaedk/zindi-package",
-      "updated_at": "2026-12-03T05:13:30Z",
-      "pushed_at": "2026-12-01T17:25:40Z",
-      "stars": 2,
-      "author": "eaedk",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "earthsign-travel-website",
-      "description": "Earthsign Travel: Your premier South African Travel Experts. Discover custom safari, city, and coastal trips with personalized packages that take you from the rugged bushveld to the pristine coastlines. Book your unforgettable Big 5 adventure or luxury villa getaway today.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Glamour95/earthsign-travel-website",
-      "updated_at": "2026-08-10T09:24:39Z",
-      "pushed_at": "2026-12-01T08:46:14Z",
-      "stars": 0,
-      "author": "Glamour95",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Partner-Abuse-Prevention-Evidence-Companion",
-      "description": "Companion evidence package for the critical narrative review of couple-based partner-abuse prevention programs in sub-Saharan Africa. Includes the trial ledger, published estimates, search audit, and code that reproduces Figure 1 from the extracted values.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/chrisgilbertp/Partner-Abuse-Prevention-Evidence-Companion",
-      "updated_at": "2026-11-12T00:59:12Z",
-      "pushed_at": "2026-11-30T17:34:19Z",
-      "stars": 0,
-      "author": "chrisgilbertp",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "atlas_sao",
-      "description": "Package with utilities to make the lists of targets for the south african observatory",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/HeloiseS/atlas_sao",
-      "updated_at": "2026-09-02T12:59:29Z",
-      "pushed_at": "2026-11-30T14:21:24Z",
-      "stars": 0,
-      "author": "HeloiseS",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "SouthAfricanIDValidator",
-      "description": "A sophisticated PHP package designed to validate South African ID numbers by checking both structural and contextual rules",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/MarjovanLier/SouthAfricanIDValidator",
-      "updated_at": "2026-06-28T07:39:52Z",
-      "pushed_at": "2026-11-29T22:37:49Z",
-      "stars": 1,
-      "author": "MarjovanLier",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "LLamaDesk",
@@ -1531,17 +255,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "afrogeo",
-      "description": "Afrogeo is an offline-first Python package for validating African location data during user registration. It verifies country, state/province, city, district (e.g. LGA), and optionally confirms coordinates using hybrid geolocation checks.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/404codess/afrogeo",
-      "updated_at": "2026-11-04T06:08:46Z",
-      "pushed_at": "2026-11-27T19:57:09Z",
-      "stars": 1,
-      "author": "404codess",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "expo-react-native",
       "description": "A comprehensive collection of React Native exercises utilizing the Expo framework. This repository demonstrates core mobile app development concepts, including cross-platform UI components, state management, navigation, and form handling, progressing from basic layouts to complex functional applications.",
       "type": "SDK / Package",
@@ -1551,61 +264,6 @@
       "stars": 0,
       "author": "Edouard144",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "SafariDesk",
-      "description": "small tour operators and lodges in Kenya run on WhatsApp and Excel. SafariDesk gives them quoting, M-Pesa deposits, driver dispatch, safety alerts and analytics through USSD, SMS and Voice, packaged as a one-click plugin on the Africa's Talking Marketplace.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Mihon-Community/SafariDesk",
-      "updated_at": "2026-11-24T08:44:48Z",
-      "pushed_at": "2026-11-26T14:07:57Z",
-      "stars": 0,
-      "author": "Mihon-Community",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "roadDB",
-      "description": ":exclamation: This is a read-only mirror of the CRAN R package repository.  roadDB — Access Data from the ROCEEH Out of Africa Database (ROAD)  ",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/cran/roadDB",
-      "updated_at": "2026-11-26T01:52:37Z",
-      "pushed_at": "2026-11-26T01:52:37Z",
-      "stars": 0,
-      "author": "cran",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "flutterwave-php",
-      "description": "Modern Laravel package for Flutterwave v4 API integration",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gowelle/flutterwave-php",
-      "updated_at": "2026-07-18T03:12:51Z",
-      "pushed_at": "2026-11-26T01:39:13Z",
-      "stars": 1,
-      "author": "gowelle",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Masena-Ventures",
-      "description": "A tour operating company dedicated to creating memorable travel experiences through expertly planned tours, safaris, transfers, and tailor-made travel packages. It connects travellers with the beauty, culture, wildlife, and adventure of Africa, delivering seamless, reliable, and personalised journeys from start to finish.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/codewithdaviess/Masena-Ventures",
-      "updated_at": "2026-11-25T09:09:05Z",
-      "pushed_at": "2026-11-25T09:09:05Z",
-      "stars": 0,
-      "author": "codewithdaviess",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Seed-Shield-Africa",
-      "description": "SeedShield Africa: An Integrated Agri-Biotech & Eco-Tourism Engine Unifying Indigenous Crop Safeguarding, Intercropping Packages, Post harvest technology, Medicinal Agroforestry, and Culinary Heritage Hospitality",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Abarindadominicsavio/Seed-Shield-Africa",
-      "updated_at": "2026-11-10T13:00:16Z",
-      "pushed_at": "2026-11-22T23:21:29Z",
-      "stars": 0,
-      "author": "Abarindadominicsavio",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "TypeForge",
@@ -1630,28 +288,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "beem",
-      "description": "Laravel package for the Beem Africa SMS, Two-Way SMS, OTP and Multicountry SMS APIs",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/wao1ook/beem",
-      "updated_at": "2026-11-21T16:26:19Z",
-      "pushed_at": "2026-11-21T16:26:42Z",
-      "stars": 6,
-      "author": "wao1ook",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "dukeai-nexus",
-      "description": "C++ energy-based learning research and offline English–Kiswahili knowledge retrieval.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/molich023/dukeai-nexus",
-      "updated_at": "2026-11-18T23:15:48Z",
-      "pushed_at": "2026-11-20T23:32:06Z",
-      "stars": 1,
-      "author": "molich023",
-      "q?": "africa african open-source-africa in:readme package pushed:>=2025-01-01"
-    },
-    {
       "title": "Atmos",
       "description": "Atmos. is an Interactive Modern Weather Forecast web app.",
       "type": "SDK / Package",
@@ -1661,17 +297,6 @@
       "stars": 2,
       "author": "Nsoro-Allan",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "TBCFinall-",
-      "description": "Booking platform for a collection of African safari lodges and beach properties, lets guests browse properties, book rooms and packages, and pay online, while staff manage listings, rates, and reservations from an admin dashboard.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/timsheldon1/TBCFinall-",
-      "updated_at": "2026-10-06T10:02:55Z",
-      "pushed_at": "2026-11-20T19:03:09Z",
-      "stars": 0,
-      "author": "timsheldon1",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "AppForgerStudio",
@@ -1696,35 +321,13 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "fibre-connect-sa",
-      "description": "The trusted platform for South African households and businesses to search for coverage, compare fibre and broadband packages, and secure the best internet connectivity.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Phathu87/fibre-connect-sa",
-      "updated_at": "2026-10-08T13:19:18Z",
-      "pushed_at": "2026-11-18T10:59:23Z",
-      "stars": 0,
-      "author": "Phathu87",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "package.json.",
-      "description": "NaijaClips – A Nigerian video-sharing and streaming platform for discovering, watching, uploading, and sharing African entertainment, music, movies, comedy, and trending videos.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/samuelsabastine48-hub/package.json.",
-      "updated_at": "2026-11-26T09:08:22Z",
-      "pushed_at": "2026-11-18T09:45:03Z",
-      "stars": 0,
-      "author": "samuelsabastine48-hub",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "RendererEngine",
       "description": "Zodiac Engine (ZEngine) — open-source 3D rendering engine in C++20 with Vulkan",
       "type": "SDK / Package",
       "github_url": "https://github.com/JeanPhilippeKernel/RendererEngine",
-      "updated_at": "2026-12-07T01:11:34Z",
+      "updated_at": "2026-12-07T05:02:58Z",
       "pushed_at": "2026-11-18T02:40:09Z",
-      "stars": 491,
+      "stars": 492,
       "author": "JeanPhilippeKernel",
       "q?": "location:ivory coast (users)"
     },
@@ -1738,17 +341,6 @@
       "stars": 1,
       "author": "Nsoro-Allan",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "guzo",
-      "description": "Guzo is an open-source African tourism platform where travellers explore countries, discover tours, compare travel packages, and book trips directly while travel agencies manage tours and bookings.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/YabseraDCodes/guzo",
-      "updated_at": "2026-11-10T21:22:18Z",
-      "pushed_at": "2026-11-17T20:56:13Z",
-      "stars": 1,
-      "author": "YabseraDCodes",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "oop_assignment1_28938",
@@ -1784,28 +376,6 @@
       "q?": "location:ivory coast (users)"
     },
     {
-      "title": "GlitzEvents",
-      "description": "Glitz Event is a South African platform that simplifies event planning by offering customizable packages for occasions like weddings, birthdays, and graduations. It includes services such as décor, catering, seating, and sound, allowing users to easily browse, book, and manage events.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Zaneradebe6/GlitzEvents",
-      "updated_at": "2026-07-14T13:37:57Z",
-      "pushed_at": "2026-11-15T10:17:48Z",
-      "stars": 0,
-      "author": "Zaneradebe6",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "UniMatch-University-Application-System",
-      "description": "🎓UniMatch is a centralized decision-support and application coordination platform for South African high schools. It connects learners, school staff, parents/guardians, university admissions offices, and Department of Education stakeholders to manage programme information, eligibility guidance, secure fee payments, application packages",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Mabotse-Mosima/UniMatch-University-Application-System",
-      "updated_at": "2026-11-07T19:10:33Z",
-      "pushed_at": "2026-11-14T14:17:37Z",
-      "stars": 15,
-      "author": "Mabotse-Mosima",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "companyOS",
       "description": "CompanyOS",
       "type": "SDK / Package",
@@ -1815,39 +385,6 @@
       "stars": 1,
       "author": "moasko",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "healthsim",
-      "description": "Simulate synthetic South African health insurance portfolios and panels with a known data-generating process (R package)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Sbusiso-Mdingi/healthsim",
-      "updated_at": "2026-11-05T00:18:01Z",
-      "pushed_at": "2026-11-13T18:08:36Z",
-      "stars": 0,
-      "author": "Sbusiso-Mdingi",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "nigeria-resilience-mdn",
-      "description": "Replication package: Predicting Poverty-Resilient Households using Machine Learning in Sub-Saharan Africa (Sayouti & Mensah, Oxford Bulletin of Economics and Statistics)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/noureini/nigeria-resilience-mdn",
-      "updated_at": "2026-11-12T15:02:19Z",
-      "pushed_at": "2026-11-13T15:19:44Z",
-      "stars": 0,
-      "author": "noureini",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "NutriAfrica",
-      "description": "NutriAfrica is a food-data infrastructure project exploring permissioned, evidence-backed documentation of packaged foods sold in Nigeria.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/hassanismailtech/NutriAfrica",
-      "updated_at": "2026-11-13T06:11:26Z",
-      "pushed_at": "2026-11-13T06:05:49Z",
-      "stars": 1,
-      "author": "hassanismailtech",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "28938_busTicketing",
@@ -1872,17 +409,6 @@
       "q?": "location:ivory coast (users)"
     },
     {
-      "title": "lead-collective-violence",
-      "description": "Replication package: Lead Exposure and Collective Violence: Evidence from Informal Battery Recycling in Africa (Crawfurd)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/lcrawfurd/lead-collective-violence",
-      "updated_at": "2026-11-11T13:02:23Z",
-      "pushed_at": "2026-11-11T12:02:20Z",
-      "stars": 0,
-      "author": "lcrawfurd",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "skills-introduction-to-github",
       "description": "Exercise: Introduction to GitHub",
       "type": "SDK / Package",
@@ -1892,17 +418,6 @@
       "stars": 0,
       "author": "boyeClaude",
       "q?": "location:ivory coast (users)"
-    },
-    {
-      "title": "ugpayments",
-      "description": "ugpayments is a Flutter package that simplifies payment integrations for Uganda-based applications. It provides a unified API for Mobile Money, card payments via PesaPal, and bank transfers — supporting Android, iOS, and macOS out of the box. Built specifically for the East African fintech ecosystem, where payment fragmentation is a real problem ",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/nicowalter256/ugpayments",
-      "updated_at": "2026-11-11T08:25:48Z",
-      "pushed_at": "2026-11-11T07:27:32Z",
-      "stars": 30,
-      "author": "nicowalter256",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "ziko-atropos",
@@ -1936,17 +451,6 @@
       "stars": 1,
       "author": "codeWithEdison",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "laravel-notify-africa",
-      "description": "Laravel Notify Africa is a lightweight Laravel package for sending SMS via the Notify Africa API. It provides a clean, expressive interface for single and bulk messaging, integrates with Laravel Notifications, and simplifies SMS delivery without dealing with raw HTTP requests.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/mg-techlegend/laravel-notify-africa",
-      "updated_at": "2026-11-08T16:07:13Z",
-      "pushed_at": "2026-11-08T16:07:10Z",
-      "stars": 1,
-      "author": "mg-techlegend",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "localvox",
@@ -2103,17 +607,6 @@
       "q?": "location:ivory coast (users)"
     },
     {
-      "title": "PyBVMAC",
-      "description": "a python package that combines tools to perform data analysis on the Central African Stock Exchange(BVMAC)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Rizinkovic/PyBVMAC",
-      "updated_at": "2026-10-27T10:28:57Z",
-      "pushed_at": "2026-10-28T13:29:17Z",
-      "stars": 0,
-      "author": "Rizinkovic",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "erbits",
       "description": "brings React Bits components to every frontend ecosystem.",
       "type": "SDK / Package",
@@ -2123,17 +616,6 @@
       "stars": 8,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "YabseraDCodes",
-      "description": null,
-      "type": "SDK / Package",
-      "github_url": "https://github.com/YabseraDCodes/YabseraDCodes",
-      "updated_at": "2026-10-27T09:42:29Z",
-      "pushed_at": "2026-10-27T09:42:25Z",
-      "stars": 0,
-      "author": "YabseraDCodes",
-      "q?": "africa african open-source-africa in:readme package pushed:>=2025-01-01"
     },
     {
       "title": "nestjs-paginate-mongo",
@@ -2156,50 +638,6 @@
       "stars": 0,
       "author": "karimalik",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "azampay",
-      "description": "The Azampay PHP Integration Package is a robust solution that simplifies payment processing in Tanzania and East Africa by providing seamless integration with mobile money, bank payments, and merchant services through a single, developer-friendly interface.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/tairocruiz/azampay",
-      "updated_at": "2026-10-23T06:37:02Z",
-      "pushed_at": "2026-10-23T06:37:02Z",
-      "stars": 2,
-      "author": "tairocruiz",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Eqeus-Platform",
-      "description": "South African built courier service for managing travel of packages from one place to another",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/rightalign-io/Eqeus-Platform",
-      "updated_at": "2026-10-22T21:07:47Z",
-      "pushed_at": "2026-10-22T21:07:42Z",
-      "stars": 0,
-      "author": "rightalign-io",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "momokit-core",
-      "description": "Read-only split of packages/core — unified West African mobile money payments for PHP",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/aspic36/momokit-core",
-      "updated_at": "2026-10-22T16:46:50Z",
-      "pushed_at": "2026-10-22T17:06:45Z",
-      "stars": 0,
-      "author": "aspic36",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "WAYA",
-      "description": "Waya is an African-inspired mobile logistics and delivery tracking app built with React Native and Expo. Featuring expressive African art, fluid animations, real-time rider tracking, package delivery management, and a seamless customer experience.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gifted-g1/WAYA",
-      "updated_at": "2026-10-22T16:21:39Z",
-      "pushed_at": "2026-10-22T16:21:31Z",
-      "stars": 0,
-      "author": "gifted-g1",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "vehicle_ml_dashboard",
@@ -2233,17 +671,6 @@
       "stars": 3,
       "author": "ILyasZobair",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "Africantrust-Safari-showcase",
-      "description": "A showcase of the Africantrust Safari tourism website, featuring Tanzania safari packages, destinations, and travel experiences.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/reggiemsofe23/Africantrust-Safari-showcase",
-      "updated_at": "2026-10-21T07:41:08Z",
-      "pushed_at": "2026-10-21T07:41:03Z",
-      "stars": 0,
-      "author": "reggiemsofe23",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "netscope-360",
@@ -2323,17 +750,6 @@
       "q?": "location:rwanda (users)"
     },
     {
-      "title": "aicore-customs-ai",
-      "description": "AI-powered customs anomaly detection pilot package for West Africa - AICore Digital LLC",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/elycheikhmourid1-hash/aicore-customs-ai",
-      "updated_at": "2026-10-18T21:58:38Z",
-      "pushed_at": "2026-10-18T21:58:33Z",
-      "stars": 0,
-      "author": "elycheikhmourid1-hash",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "karimalik",
       "description": "about myself",
       "type": "SDK / Package",
@@ -2356,17 +772,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "bbcm-agents",
-      "description": "WhatsApp AI agents for small South African law firms — install-ready n8n package",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Chedevs1111/bbcm-agents",
-      "updated_at": "2026-10-16T16:39:16Z",
-      "pushed_at": "2026-10-16T16:39:12Z",
-      "stars": 0,
-      "author": "Chedevs1111",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "coiflink",
       "description": "Plateforme digitale de gestion pour salons de coiffure. Marché cible: Afrique de l'Ouest, priorité Côte d'Ivoire. Produit SaaS métier. Plateformes: application mobile client · interface web salon · interface admin.",
       "type": "SDK / Package",
@@ -2376,28 +781,6 @@
       "stars": 1,
       "author": "flavien-hugs",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "South-African-Cargo-Management-system",
-      "description": "South African cargo management businesses struggle with capturing proof of how package conditions are transported from area to area so this system helps them easy identify on whether the package was transported already damaged or did it get damaged during transit, by allowing workers and clients to upload the picture of the package.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Divine66-geek/South-African-Cargo-Management-system",
-      "updated_at": "2026-10-14T06:40:00Z",
-      "pushed_at": "2026-10-14T06:39:56Z",
-      "stars": 0,
-      "author": "Divine66-geek",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "AidaGateway",
-      "description": "💳 Simplify payment integration in Laravel with AidaGateway, a straightforward and efficient package for seamless transactions.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Alfan129/AidaGateway",
-      "updated_at": "2026-10-12T04:29:45Z",
-      "pushed_at": "2026-10-12T04:29:42Z",
-      "stars": 0,
-      "author": "Alfan129",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "ccna-full-course-study",
@@ -2420,17 +803,6 @@
       "stars": 0,
       "author": "Sedrickgael",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "replication_package_news_based_multidimensional_political_instability",
-      "description": "This repository is a replication package for the paper \"News-Based Multidimensional Political Instability in West and Central Africa\"",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/PhilippKronenberg/replication_package_news_based_multidimensional_political_instability",
-      "updated_at": "2026-10-11T14:55:14Z",
-      "pushed_at": "2026-10-11T14:55:11Z",
-      "stars": 0,
-      "author": "PhilippKronenberg",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "BACKEND-with-node-ETP-20226",
@@ -2697,28 +1069,6 @@
       "q?": "location:ivory coast (users)"
     },
     {
-      "title": "MedVerify",
-      "description": "A counterfeit-medicine verification service where a pharmacist or patient scans a code on a package to confirm the drug is genuine, addressing the circulation of fake malaria and antibiotic drugs in East Africa. ",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Daniel-Obuya/MedVerify",
-      "updated_at": "2026-10-01T08:57:14Z",
-      "pushed_at": "2026-10-01T08:40:03Z",
-      "stars": 1,
-      "author": "Daniel-Obuya",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Lenasola-Tours",
-      "description": "Lenasola Tours is a Nairobi-based luxury safari company crafting deeply personal East African experiences. We believe every journey should feel handcrafted — not packaged.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Naneu-j/Lenasola-Tours",
-      "updated_at": "2026-09-30T15:34:36Z",
-      "pushed_at": "2026-09-30T15:34:31Z",
-      "stars": 0,
-      "author": "Naneu-j",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "tic-tac-toe",
       "description": null,
       "type": "SDK / Package",
@@ -2761,50 +1111,6 @@
       "stars": 34,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "opensms-swift",
-      "description": "Official Swift client for opensms: prepaid SMS for Africa. Mirror of packages/swift in opensms-io/opensms-sdks.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/opensms-io/opensms-swift",
-      "updated_at": "2026-09-24T16:13:48Z",
-      "pushed_at": "2026-09-24T16:14:34Z",
-      "stars": 0,
-      "author": "opensms-io",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "opensms-php",
-      "description": "Official PHP client for opensms: prepaid SMS for Africa. Mirror of packages/php in opensms-io/opensms-sdks.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/opensms-io/opensms-php",
-      "updated_at": "2026-09-24T16:13:55Z",
-      "pushed_at": "2026-09-24T16:14:25Z",
-      "stars": 1,
-      "author": "opensms-io",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "opensms-go",
-      "description": "Official Go client for opensms: prepaid SMS for Africa. Mirror of packages/go in opensms-io/opensms-sdks.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/opensms-io/opensms-go",
-      "updated_at": "2026-09-24T16:13:34Z",
-      "pushed_at": "2026-09-24T16:14:15Z",
-      "stars": 0,
-      "author": "opensms-io",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "statAfrikR",
-      "description": ":exclamation: This is a read-only mirror of the CRAN R package repository.  statAfrikR — Statistical Tools for African National Statistics Institutes. Homepage: https://statafrikr.org/, https://github.com/damoko2004/statAfrikR, https://damoko2004.github.io/statAfrikR/  Report bugs for this package: https://github.com/d ...",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/cran/statAfrikR",
-      "updated_at": "2026-09-24T15:19:26Z",
-      "pushed_at": "2026-09-24T15:19:21Z",
-      "stars": 0,
-      "author": "cran",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "FaceLocking",
@@ -2851,17 +1157,6 @@
       "q?": "location:rwanda (users)"
     },
     {
-      "title": "Coffee_Shop_Website",
-      "description": "A premium specialty coffee storefront and analytics dashboard, built as a portfolio project. The look is black, white and gold, inspired by upscale roasters, with real branded packaging photography and prices in South African rand (ZAR).",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Bile23/Coffee_Shop_Website",
-      "updated_at": "2026-09-21T12:42:47Z",
-      "pushed_at": "2026-09-21T12:42:43Z",
-      "stars": 0,
-      "author": "Bile23",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "pdf-to-mind-map",
       "description": null,
       "type": "SDK / Package",
@@ -2906,17 +1201,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "qb-toolkit",
-      "description": "QuickBooks Desktop toolkit for South African businesses — TypeScript monorepo with UI and integration packages",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/pensefact/qb-toolkit",
-      "updated_at": "2026-09-18T08:40:47Z",
-      "pushed_at": "2026-09-18T08:40:42Z",
-      "stars": 0,
-      "author": "pensefact",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "passportjs-auth-system",
       "description": null,
       "type": "SDK / Package",
@@ -2937,17 +1221,6 @@
       "stars": 27,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "travel-agent-website",
-      "description": "A simple travel agent website showcasing African safari destinations with services for air ticketing, hotel booking, visa processing, car transfers, and tour packages.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/erizach29-collab/travel-agent-website",
-      "updated_at": "2026-09-16T08:00:25Z",
-      "pushed_at": "2026-09-16T08:00:21Z",
-      "stars": 0,
-      "author": "erizach29-collab",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "face-recognition-arcface-onnx",
@@ -2981,17 +1254,6 @@
       "stars": 5,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "explore-SA",
-      "description": "explore south africa is a project i did in my first year. it shows different packages of hotel tour guide you can book prior to going to the place.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/deborahineza252/explore-SA",
-      "updated_at": "2026-09-11T22:44:59Z",
-      "pushed_at": "2026-09-11T22:44:55Z",
-      "stars": 0,
-      "author": "deborahineza252",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "cpp_projects",
@@ -3038,28 +1300,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "kenyacensus",
-      "description": "R package providing tidy access to Kenya Population & Housing Census data (1948–2019) — 13 datasets, 47 counties, 8 census years, with built-in visualization. Data sourced from KNBS.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/musanyaks/kenyacensus",
-      "updated_at": "2026-09-24T20:46:06Z",
-      "pushed_at": "2026-09-07T14:03:28Z",
-      "stars": 0,
-      "author": "musanyaks",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "exploreafrica",
-      "description": "a curated collection of Africa travel guides, tour packages destinations, and travel tips to help plan trips across the continent",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Olamilekan-001/exploreafrica",
-      "updated_at": "2026-09-07T13:03:11Z",
-      "pushed_at": "2026-09-07T13:02:18Z",
-      "stars": 0,
-      "author": "Olamilekan-001",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "User-Onboarding-Guided-Tour",
       "description": "These prompts are used to analyze and implement the new-user guided tour for the system.",
       "type": "SDK / Package",
@@ -3069,17 +1309,6 @@
       "stars": 0,
       "author": "codeWithEdison",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "openafrik",
-      "description": "Agent-operated studio for long-form African-storytelling narration videos (idea to fully-prompted YouTube package)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/leksautomate/openafrik",
-      "updated_at": "2026-09-06T09:39:37Z",
-      "pushed_at": "2026-09-06T09:39:31Z",
-      "stars": 0,
-      "author": "leksautomate",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "p5.wrapper",
@@ -3126,94 +1355,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "ecocycle",
-      "description": "Eco-Cycle Wastewater Solutions - GFRP package treatment plants, Lebanon & Africa. Static one-pager, built as a single offline file.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/digitaldotdeveloper/ecocycle",
-      "updated_at": "2026-09-02T13:46:55Z",
-      "pushed_at": "2026-09-02T13:41:34Z",
-      "stars": 0,
-      "author": "digitaldotdeveloper",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "beyond-retaliation",
-      "description": "Replication package for \"Beyond Retaliation: How South Africa Can Effectively Counter the USA's Tariff Wars\" (GDyn v3.6, GTAP 11)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Riaan-Rossouw/beyond-retaliation",
-      "updated_at": "2026-09-02T08:21:16Z",
-      "pushed_at": "2026-09-02T08:20:56Z",
-      "stars": 0,
-      "author": "Riaan-Rossouw",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Supermarket-Dataset-main",
-      "description": "Axia Africa Data Science Supermarket Sales dataset package.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/DGideonTech/Supermarket-Dataset-main",
-      "updated_at": "2026-08-30T19:22:23Z",
-      "pushed_at": "2026-08-30T19:22:09Z",
-      "stars": 0,
-      "author": "DGideonTech",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Supermarket-Dataset",
-      "description": "Axia Africa Data Science Supermarket Sales dataset package.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/DGideonTech/Supermarket-Dataset",
-      "updated_at": "2026-08-30T18:28:37Z",
-      "pushed_at": "2026-08-30T18:28:37Z",
-      "stars": 0,
-      "author": "DGideonTech",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "mahogany-travel-expeditions",
-      "description": "A responsive travel and tourism website for Mahogany Travel Expeditions, showcasing tour packages, destinations, activities, and travel experiences across Uganda and East Africa.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/peacemasika8-design/mahogany-travel-expeditions",
-      "updated_at": "2026-08-30T15:21:00Z",
-      "pushed_at": "2026-08-30T15:21:00Z",
-      "stars": 0,
-      "author": "peacemasika8-design",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "0823197431.github.io",
-      "description": "SKUBU is a South African retailer offering everyday essentials in refill quantities, helping customers save up to 60% by cutting packaging costs. With stores at Chuma Mall and Bambanani Mall, shoppers use a low‑cost SKUBU card, bring their own containers or free bags, and enjoy affordable, eco‑friendly shopping.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/0823197431/0823197431.github.io",
-      "updated_at": "2026-08-29T15:02:16Z",
-      "pushed_at": "2026-08-29T15:01:23Z",
-      "stars": 0,
-      "author": "0823197431",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "AfriMarkets",
-      "description": "AfriMarkets is a Python package dedicated to African financial market data analysis and visualization. The project aims to provide an easy-to-use and extensible toolkit for retrieving, cleaning, analyzing, and visualizing market data from African stock exchanges and regional financial markets.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/XGEOSOFT-CORPORATION/AfriMarkets",
-      "updated_at": "2026-09-09T17:41:04Z",
-      "pushed_at": "2026-08-28T15:33:32Z",
-      "stars": 3,
-      "author": "XGEOSOFT-CORPORATION",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "safaris-adventure--website-",
-      "description": "A modern Next.js safari website that helps travelers explore African destinations, discover tour packages, and make booking inquiries.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Briankiboi/safaris-adventure--website-",
-      "updated_at": "2026-08-28T08:44:35Z",
-      "pushed_at": "2026-08-28T08:42:06Z",
-      "stars": 0,
-      "author": "Briankiboi",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "Edouard144",
       "description": "This is all in my blood and my FOCUS🗿",
       "type": "SDK / Package",
@@ -3258,39 +1399,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "Mediadiva_SaaS",
-      "description": "Modern Arabic RTL freelance marketplace interface for North Africa featuring multi-step project creation wizard, gig details with tiered packages, escrow contract approval, and chat workspace.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/medissaoui711/Mediadiva_SaaS",
-      "updated_at": "2026-08-20T16:29:44Z",
-      "pushed_at": "2026-08-20T16:27:55Z",
-      "stars": 0,
-      "author": "medissaoui711",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Centric-frontend",
-      "description": "Centric is a peer-to-peer logistics marketplace designed for African cities. Instead of building and maintaining a dedicated fleet, Centric coordinates verified people, existing journeys, package demand, trust, payments and evidence to move goods more efficiently.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/muhsar27/Centric-frontend",
-      "updated_at": "2026-08-19T01:14:46Z",
-      "pushed_at": "2026-08-19T14:45:32Z",
-      "stars": 0,
-      "author": "muhsar27",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "DC-TOURS-SAFARIS",
-      "description": "Explore Africa with **DC Tours & Safaris**! Enjoy unforgettable safaris, wildlife tours, city adventures, cultural experiences & affordable travel packages. Discover amazing destinations with trusted service. Every Journey Tells a Story.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/cjonathantaban-gif/DC-TOURS-SAFARIS",
-      "updated_at": "2026-08-17T17:06:36Z",
-      "pushed_at": "2026-08-17T17:03:37Z",
-      "stars": 0,
-      "author": "cjonathantaban-gif",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "ziko-tgl",
       "description": "Three.js wrapper for ZikoJS that simplifies 3D scene creation, animation, and camera control with a more declarative and component-friendly API.",
       "type": "SDK / Package",
@@ -3300,17 +1408,6 @@
       "stars": 53,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "alltow-digital-site",
-      "description": "\"AllTow Digital is a South African digital agency that builds fast, modern, mobile-first websites and runs SEO and digital marketing that turn visitors into paying customers — in clear, affordable packages.\"",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/NikitaGoncalves/alltow-digital-site",
-      "updated_at": "2026-08-15T21:31:45Z",
-      "pushed_at": "2026-08-15T21:31:20Z",
-      "stars": 0,
-      "author": "NikitaGoncalves",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "starlight-sidebar",
@@ -3357,17 +1454,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "Hatua",
-      "description": "Hatua - A conversational AI agent built to help East African digital freelancers translate freelance careers into a formal remote employment package — a polished CV and an interview-prep document — tailored specifically to the user.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Gitush-prmt/Hatua",
-      "updated_at": "2026-08-10T14:57:20Z",
-      "pushed_at": "2026-08-10T13:48:28Z",
-      "stars": 0,
-      "author": "Gitush-prmt",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "UnionBanque",
       "description": "Modern Banking Management System built with Next.js, NestJS, Prisma, PostgreSQL and Docker.",
       "type": "SDK / Package",
@@ -3377,17 +1463,6 @@
       "stars": 1,
       "author": "Langageneo",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "Kv2-Safari",
-      "description": "KV2 Safari offers unforgettable African safari experiences with expertly crafted tours, wildlife adventures, and cultural encounters. Explore breathtaking landscapes, witness the Big Five, and enjoy personalized travel packages designed for comfort, adventure, and lasting memories.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/keisha-star/Kv2-Safari",
-      "updated_at": "2026-08-06T09:13:45Z",
-      "pushed_at": "2026-08-06T09:11:48Z",
-      "stars": 0,
-      "author": "keisha-star",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "ZikoMatrix",
@@ -3434,17 +1509,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "ctextcore",
-      "description": "An open-source Python package for existing NCHLT core technologies for ten South African languages.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ctextdev/ctextcore",
-      "updated_at": "2026-08-04T07:09:10Z",
-      "pushed_at": "2026-08-04T07:17:08Z",
-      "stars": 0,
-      "author": "ctextdev",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "SUSHIMAN-Landing-Page-HTML-CSS",
       "description": "Responsive SUSHIMAN restaurant landing page built with HTML, modular CSS, and Vite (TypeScript).",
       "type": "SDK / Package",
@@ -3465,17 +1529,6 @@
       "stars": 0,
       "author": "aymanemehdi",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "somalia-dev-pipeline",
-      "description": "A production-grade enterprise pipeline library tailored for the East African tech ecosystem (specifically Somalia). This package delivers high-performance data normalizers, API wrappers, transaction parsers for local telecom mobile money systems (EVC Plus, Zaad, Sahal), and a regional ISO mapping engine.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/yousumohamed/somalia-dev-pipeline",
-      "updated_at": "2026-08-01T12:51:56Z",
-      "pushed_at": "2026-08-01T12:51:02Z",
-      "stars": 0,
-      "author": "yousumohamed",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "XORA-Landing-Paged",
@@ -3544,50 +1597,6 @@
       "q?": "location:ivory coast (users)"
     },
     {
-      "title": "ugcensus",
-      "description": "R package providing tidy access to Uganda Population & Housing Census data (1991–2024) — 4 census years, 17 sub-regions, demographic analysis, population pyramids, choropleth maps, trend comparisons, and projections. Data sourced from UBOS.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/musanyaks/ugcensus",
-      "updated_at": "2026-09-25T07:08:52Z",
-      "pushed_at": "2026-07-26T18:55:47Z",
-      "stars": 0,
-      "author": "musanyaks",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "sacensus",
-      "description": "R package providing tidy access to South Africa Population & Housing Census data (1996–2022) — 4 census years, 9 provinces, demographic analysis, population pyramids, choropleth maps, trend comparisons, and projections. Data sourced from Stats SA.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/musanyaks/sacensus",
-      "updated_at": "2026-09-25T07:10:00Z",
-      "pushed_at": "2026-07-26T17:38:09Z",
-      "stars": 0,
-      "author": "musanyaks",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Etude-Filiere-Mali",
-      "description": "Analyse de la filière mil au Mali à partir de l'EHCVM-2 2021/2022. Pipeline R reproductible, package dédié et dashboard Shiny.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/SMS-LH/Etude-Filiere-Mali",
-      "updated_at": "2026-07-24T21:46:37Z",
-      "pushed_at": "2026-07-24T21:45:05Z",
-      "stars": 0,
-      "author": "SMS-LH",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "African_Pool_Pros-UI-",
-      "description": "Full UI/UX visual design package for mobile 8-ball pool game built by Unity.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Chungharon/African_Pool_Pros-UI-",
-      "updated_at": "2026-08-25T20:24:50Z",
-      "pushed_at": "2026-07-24T12:29:59Z",
-      "stars": 1,
-      "author": "Chungharon",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "backend-QR-validator",
       "description": null,
       "type": "SDK / Package",
@@ -3619,17 +1628,6 @@
       "stars": 17,
       "author": "codeWithEdison",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "sars-tax-records-preparation-system",
-      "description": "A free, offline, evidence-based SARS Tax Records Preparation System for South African taxpayers. Designed to reduce the administrative burden of annual tax preparation through mathematical integrity, evidence management, provenance, and accountant-ready handoff packages.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/HalieusMinistries/sars-tax-records-preparation-system",
-      "updated_at": "2026-11-22T20:41:17Z",
-      "pushed_at": "2026-07-20T19:31:08Z",
-      "stars": 1,
-      "author": "HalieusMinistries",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "cinetpay-seamless",
@@ -3687,39 +1685,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "com.therealsouthafrica-booking-agent",
-      "description": "The Real South Africa Travel and Tourism website for travel to South Africa to include Cape Town and Johannesburg and Durban to include Kruger National Park via travel packages on our website ",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/TheRealSouthAfrica/com.therealsouthafrica-booking-agent",
-      "updated_at": "2026-07-15T20:12:08Z",
-      "pushed_at": "2026-07-15T20:12:08Z",
-      "stars": 0,
-      "author": "TheRealSouthAfrica",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "NECKGOD-traveler-tourism-website-",
-      "description": "“Neckgod Tourism website project showcasing tourism packages and services, focused on promoting travel destinations across East Africa with emphasis on Tanzania.”",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/godsonmkonyi101-cell/NECKGOD-traveler-tourism-website-",
-      "updated_at": "2026-07-10T08:57:18Z",
-      "pushed_at": "2026-07-14T22:27:38Z",
-      "stars": 0,
-      "author": "godsonmkonyi101-cell",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "c003-lex-website",
-      "description": "LabelEx - South Africa's Leading Adhesive Label Manufacturer | Packaging | Labeling | Shrink Sleeve",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/wrkflowsolutions/c003-lex-website",
-      "updated_at": "2026-07-14T15:23:16Z",
-      "pushed_at": "2026-07-14T15:20:36Z",
-      "stars": 0,
-      "author": "wrkflowsolutions",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "Stunning-Portfolio-With-Next.js",
       "description": null,
       "type": "SDK / Package",
@@ -3740,28 +1705,6 @@
       "stars": 40,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "enviGS",
-      "description": "Enviromic genomic selection for West African cereals (R package)",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/K-nie/enviGS",
-      "updated_at": "2026-07-12T18:30:30Z",
-      "pushed_at": "2026-07-12T18:30:15Z",
-      "stars": 0,
-      "author": "K-nie",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "novatra",
-      "description": "Novatra is a cross-border remittance platform for emerging markets (starting in Africa), delivering fast, low-cost transfers with a fintech-first UX powered by Stellar settlement in the background. This monorepo contains the Next.js web app, NestJS API, Expo mobile app, and shared/settlement packages.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/NovatraHQ7/novatra",
-      "updated_at": "2026-07-12T16:24:54Z",
-      "pushed_at": "2026-07-12T16:14:21Z",
-      "stars": 0,
-      "author": "NovatraHQ7",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "Mustandat",
@@ -3863,17 +1806,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "rsa-id-parser",
-      "description": "npm package that parses South African ID numbers",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/CBYMachumbe/rsa-id-parser",
-      "updated_at": "2026-07-09T16:41:06Z",
-      "pushed_at": "2026-07-09T16:40:56Z",
-      "stars": 0,
-      "author": "CBYMachumbe",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "habibundayishimiye",
       "description": "My ReadMe",
       "type": "SDK / Package",
@@ -3883,17 +1815,6 @@
       "stars": 1,
       "author": "habibundayishimiye",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "rnaturalearth",
-      "description": "An R package to hold and facilitate interaction with natural earth map data :earth_africa:",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/ropensci/rnaturalearth",
-      "updated_at": "2026-11-25T08:09:10Z",
-      "pushed_at": "2026-07-09T13:13:05Z",
-      "stars": 269,
-      "author": "ropensci",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "mips-101",
@@ -4094,17 +2015,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "laravel-beem-africa",
-      "description": "A Laravel package to send SMS via Beem Africa using Laravel Notifications.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/mg-techlegend/laravel-beem-africa",
-      "updated_at": "2026-07-27T18:22:14Z",
-      "pushed_at": "2026-06-22T22:53:38Z",
-      "stars": 2,
-      "author": "mg-techlegend",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "eduvoice-fr",
       "description": "Donner à chaque francophone la possibilité d'apprendre directement auprès des meilleurs experts du monde en écoutant naturellement leurs enseignements en français",
       "type": "SDK / Package",
@@ -4138,28 +2048,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "travelitinerary",
-      "description": "travel website features which will include internary for particular places ,like kerala , thailand ,phillipines,singapore , south africa ,south korea etc , it will have a feature to share itineary by pdf with website logo , a feature which will have comparison with other websites with same itineary packages like veena world and makemytrip,",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/sahilkargutkar/travelitinerary",
-      "updated_at": "2026-06-17T12:26:44Z",
-      "pushed_at": "2026-06-17T12:00:17Z",
-      "stars": 0,
-      "author": "sahilkargutkar",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "data-era",
-      "description": "R package wrapping the ERA agricultural evidence base",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gaia-africa-project/data-era",
-      "updated_at": "2026-06-16T18:22:09Z",
-      "pushed_at": "2026-06-16T15:08:05Z",
-      "stars": 0,
-      "author": "gaia-africa-project",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "temperature-monitoring",
       "description": null,
       "type": "SDK / Package",
@@ -4182,28 +2070,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "africa-rct-e156-portfolio",
-      "description": "Umbrella portfolio linking the four Africa-site RCT E156 topic packages",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/mahmood726-cyber/africa-rct-e156-portfolio",
-      "updated_at": "2026-06-13T17:06:57Z",
-      "pushed_at": "2026-06-13T17:06:53Z",
-      "stars": 0,
-      "author": "mahmood726-cyber",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "laravel-beem-africa",
-      "description": "A comprehensive Laravel package for integrating with Beem's APIs. This package provides a unified interface for SMS, Airtime, OTP, Payment Checkout, Disbursements, Collections, USSD, Contacts, Moja (multi-channel messaging), and International SMS services.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/gowelle/laravel-beem-africa",
-      "updated_at": "2026-09-29T18:45:44Z",
-      "pushed_at": "2026-06-07T20:27:15Z",
-      "stars": 4,
-      "author": "gowelle",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "secure-static-site-iac",
       "description": "Creation d'un site web static avec bucket s3 en utilisant cloudformation for IAC",
       "type": "SDK / Package",
@@ -4224,17 +2090,6 @@
       "stars": 9,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "maproutine",
-      "description": "An R package for standardizing, harmonizing, validating, and      preparing routine malaria surveillance data from DHIS2 systems for      geospatial risk modelling and epidemiological analysis across      sub-Saharan Africa.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Kokoda95/maproutine",
-      "updated_at": "2026-06-15T11:22:56Z",
-      "pushed_at": "2026-06-05T18:19:37Z",
-      "stars": 0,
-      "author": "Kokoda95",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "provisto-frontend",
@@ -4290,17 +2145,6 @@
       "stars": 0,
       "author": "flavien-hugs",
       "q?": "location:côte d'ivoire (users)"
-    },
-    {
-      "title": "conflict-digital-access",
-      "description": "Replication package for MSc thesis: how armed conflict shapes women's information and digital access across Nigeria, DRC, Ethiopia, Jordan, and Tajikistan using 18 DHS survey waves (2007–2024).",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Airahb/conflict-digital-access",
-      "updated_at": "2026-05-30T03:13:43Z",
-      "pushed_at": "2026-05-30T03:13:39Z",
-      "stars": 0,
-      "author": "Airahb",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "wildcard-resolver",
@@ -4378,39 +2222,6 @@
       "stars": 8,
       "author": "zakarialaoui10",
       "q?": "location:morocco (users)"
-    },
-    {
-      "title": "africabridge_mobile.bis",
-      "description": "complet package of the app. vers.2.0",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/sokuro-land/africabridge_mobile.bis",
-      "updated_at": "2026-05-25T00:00:01Z",
-      "pushed_at": "2026-05-24T23:59:57Z",
-      "stars": 0,
-      "author": "sokuro-land",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "Stonebridge---website",
-      "description": "StoneBridge is a trusted South African supply and logistics company dedicated to delivering reliable service, quality products, and efficient nationwide solutions. We specialize in packaging, bulk supply, and dependable delivery tailored to businesses of all sizes",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/workwolf52-maker/Stonebridge---website",
-      "updated_at": "2026-05-24T19:46:41Z",
-      "pushed_at": "2026-05-24T19:46:41Z",
-      "stars": 0,
-      "author": "workwolf52-maker",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
-      "title": "LaChick-Premium-Dating-Platform",
-      "description": "LaChick is a LinkedIn-meets-Tinder dating platform built for the African market. Men create rich profiles; women browse and initiate contact. Monetisation is driven by tiered M-Pesa subscription packages that unlock visibility, chat, photo sharing, and posting privileges.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/steve-ongera/LaChick-Premium-Dating-Platform",
-      "updated_at": "2026-05-23T08:47:02Z",
-      "pushed_at": "2026-05-23T08:46:58Z",
-      "stars": 0,
-      "author": "steve-ongera",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "secure-static-website-aws",
@@ -4611,17 +2422,6 @@
       "q?": "location:côte d'ivoire (users)"
     },
     {
-      "title": "gisu-safaris",
-      "description": "Gisu Safaris offers unforgettable adventures across Uganda, Tanzania, Rwanda, and Kenya. Discover breathtaking wildlife, culture, and landscapes with expertly crafted safari packages. Book your dream East African journey today and experience nature at its finest.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Francishager/gisu-safaris",
-      "updated_at": "2026-05-05T14:15:37Z",
-      "pushed_at": "2026-05-05T14:13:06Z",
-      "stars": 0,
-      "author": "Francishager",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "timely-school-frontend",
       "description": "Plateforme intelligente de génération d’emplois du temps pour collèges et lycées",
       "type": "SDK / Package",
@@ -4710,17 +2510,6 @@
       "q?": "location:morocco (users)"
     },
     {
-      "title": "rsa_id_number",
-      "description": "A Dart package for validating and generating South African ID numbers.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/makhosi6/rsa_id_number",
-      "updated_at": "2026-04-30T20:54:17Z",
-      "pushed_at": "2026-04-30T20:54:11Z",
-      "stars": 5,
-      "author": "makhosi6",
-      "q?": "africa package pushed:>=2024-01-01"
-    },
-    {
       "title": "Voice-to-text-translation-application-using-AI",
       "description": null,
       "type": "SDK / Package",
@@ -4785,17 +2574,6 @@
       "stars": 0,
       "author": "codeWithEdison",
       "q?": "location:rwanda (users)"
-    },
-    {
-      "title": "ShipSync-Africa",
-      "description": "A complete logistics management system for tracking packages across countries with partial payments, receipts, and admin dashboards.",
-      "type": "SDK / Package",
-      "github_url": "https://github.com/Jo-Dev28/ShipSync-Africa",
-      "updated_at": "2026-04-28T13:46:47Z",
-      "pushed_at": "2026-04-28T13:42:37Z",
-      "stars": 0,
-      "author": "Jo-Dev28",
-      "q?": "africa package pushed:>=2024-01-01"
     },
     {
       "title": "lang_graph",
