@@ -20670,6 +20670,816 @@
         "tech"
       ],
       "id": 823
+    },
+    {
+      "title": "Empower Your AI Enterprise",
+      "slug": "empower-your-ai-enterprise",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Chennai, India",
+      "event_date": "2026-12-19",
+      "location": "Chennai",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/empower-your-ai-enterprise-317203637",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Empower%2520Your%2520AI%2520Enterprise,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252019%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Chennai%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-19",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 824
+    },
+    {
+      "title": "Southern & London Microsoft Users December Meet Up - In Person & Virtual",
+      "slug": "southern-london-microsoft-users-december-meet-up-in-person-virtual",
+      "is_active": false,
+      "description": "Microsoft meetup in London, United Kingdom",
+      "event_date": "2026-12-09",
+      "location": "London",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/southern-and-london-microsoft-users-december-meet-up-in-person-and-virtual-317058077",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Southern%2520%2526%2520London%2520Microsoft%2520Users%2520December%2520Meet%2520Up%2520-%2520In%2520Person%2520%2526%2520Virtual,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:London%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 825
+    },
+    {
+      "title": "Meetup SecAtScale - @leboncoin (09/12/2026)",
+      "slug": "meetup-secatscale-leboncoin-09-12-2026",
+      "is_active": false,
+      "description": "Tech meetup in Paris, France",
+      "event_date": "2026-12-09",
+      "location": "Paris",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/meetup-sec-at-scale-leboncoin-09-12-2026-317689755",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Meetup%2520SecAtScale%2520-%2520%2540leboncoin%2520(09%252F12%252F2026),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Paris%252C%2520France,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 826
+    },
+    {
+      "title": "Utrecht JUG, Dec 9: Db2 Performance, Framework-Agnostic Java & Capability Mesh",
+      "slug": "utrecht-jug-dec-9-db2-performance-framework-agnostic-java-capability-mesh",
+      "is_active": false,
+      "description": "Java meetup in Utrecht, Netherlands",
+      "event_date": "2026-12-09",
+      "location": "Utrecht",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/utrecht-jug-dec-9-db2-performance-framework-agnostic-java-and-capability-mesh-317596057",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Utrecht%2520JUG%252C%2520Dec%25209%253A%2520Db2%2520Performance%252C%2520Framework-Agnostic%2520Java%2520%2526%2520Capability%2520Mesh,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Utrecht%252C%2520Netherlands,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 827
+    },
+    {
+      "title": "December 2026 Laravel Switzerland Meetup",
+      "slug": "december-2026-laravel-switzerland-meetup",
+      "is_active": false,
+      "description": "Laravel meetup in Zurich, Switzerland",
+      "event_date": "2026-12-09",
+      "location": "Zurich",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/december-2026-laravel-switzerland-meetup-317673034",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:December%25202026%2520Laravel%2520Switzerland%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Zurich%252C%2520Switzerland,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 828
+    },
+    {
+      "title": "PHPSW December Social 2026",
+      "slug": "phpsw-december-social-2026",
+      "is_active": false,
+      "description": "PHP meetup in Bristol, United Kingdom",
+      "event_date": "2026-12-09",
+      "location": "Bristol",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/phpsw-december-social-2026-317593128",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PHPSW%2520December%2520Social%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bristol%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 829
+    },
+    {
+      "title": "Garry Whittaker - Coding Dojo!",
+      "slug": "garry-whittaker-coding-dojo",
+      "is_active": false,
+      "description": ".NET meetup in Birmingham, United Kingdom",
+      "event_date": "2026-12-09",
+      "location": "Birmingham",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/garry-whittaker-coding-dojo-316071407",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Garry%2520Whittaker%2520-%2520Coding%2520Dojo!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Birmingham%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 830
+    },
+    {
+      "title": "Lightning Talks",
+      "slug": "lightning-talks",
+      "is_active": false,
+      "description": "Agile meetup in Norwich, United Kingdom",
+      "event_date": "2026-12-09",
+      "location": "Norwich",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lightning-talks-317271415",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Lightning%2520Talks,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Norwich%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 831
+    },
+    {
+      "title": "Manchester (Evening) D365PPUG - December 2026",
+      "slug": "manchester-evening-d365ppug-december-2026",
+      "is_active": false,
+      "description": "Tech meetup in Greater Manchester, United Kingdom",
+      "event_date": "2026-12-09",
+      "location": "Greater Manchester",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/manchester-evening-d365-ppug-december-2026-310795576",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Manchester%2520(Evening)%2520D365PPUG%2520-%2520December%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Greater%2520Manchester%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 832
+    },
+    {
+      "title": "Gamespace: AI & Game Development",
+      "slug": "gamespace-ai-game-development",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Zurich, Switzerland",
+      "event_date": "2026-12-10",
+      "location": "Zurich",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/gamespace-ai-and-game-development-317536433",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Gamespace%253A%2520AI%2520%2526%2520Game%2520Development,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Zurich%252C%2520Switzerland,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 833
+    },
+    {
+      "title": "Silicon Brighton Big Festive Meetup",
+      "slug": "silicon-brighton-big-festive-meetup",
+      "is_active": false,
+      "description": "Game dev meetup in Brighton and Hove, United Kingdom",
+      "event_date": "2026-12-10",
+      "location": "Brighton and Hove",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-brighton-big-festive-meetup-317640565",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Brighton%2520Big%2520Festive%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Brighton%2520and%2520Hove%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 834
+    },
+    {
+      "title": "Frankfurt Weihnachtsmarkt w/ Devs",
+      "slug": "frankfurt-weihnachtsmarkt-w-devs",
+      "is_active": false,
+      "description": "Game dev meetup in Frankfurt am Main, Germany",
+      "event_date": "2026-12-10",
+      "location": "Frankfurt am Main",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/frankfurt-weihnachtsmarkt-w-devs-317311735",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Frankfurt%2520Weihnachtsmarkt%2520w%252F%2520Devs,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Frankfurt%2520am%2520Main%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 835
+    },
+    {
+      "title": "Godot Engine Community Meetup @ c-base",
+      "slug": "godot-engine-community-meetup-c-base",
+      "is_active": false,
+      "description": "Game dev meetup in Berlin, Germany",
+      "event_date": "2026-12-10",
+      "location": "Berlin",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/godot-engine-community-meetup-c-base-316440694",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Godot%2520Engine%2520Community%2520Meetup%2520%2540%2520c-base,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Berlin%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 836
+    },
+    {
+      "title": "OpenHubDay",
+      "slug": "openhubday",
+      "is_active": false,
+      "description": "Game dev meetup in Karlsruhe, Germany",
+      "event_date": "2026-12-10",
+      "location": "Karlsruhe",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/open-hub-day-317515712",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:OpenHubDay,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Karlsruhe%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 837
+    },
+    {
+      "title": "Videogames Glasgow Pub Night",
+      "slug": "videogames-glasgow-pub-night",
+      "is_active": false,
+      "description": "Game dev meetup in Glasgow, United Kingdom",
+      "event_date": "2026-12-10",
+      "location": "Glasgow",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/videogames-glasgow-pub-night-316994372",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Videogames%2520Glasgow%2520Pub%2520Night,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Glasgow%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 838
+    },
+    {
+      "title": "Ask Female Founders: Tell us your idea!",
+      "slug": "ask-female-founders-tell-us-your-idea",
+      "is_active": false,
+      "description": "Tech meetup in Berlin, Germany",
+      "event_date": "2026-12-10",
+      "location": "Berlin",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ask-female-founders-tell-us-your-idea-317591635",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Ask%2520Female%2520Founders%253A%2520Tell%2520us%2520your%2520idea!%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Berlin%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 839
+    },
+    {
+      "title": "RSVP to the next MN RHUG! SELinux, Edge, OpenShift 5 with Lightspeed & MCP",
+      "slug": "rsvp-to-the-next-mn-rhug-selinux-edge-openshift-5-with-lightspeed-mcp",
+      "is_active": false,
+      "description": "Cloud meetup in Minneapolis, United States",
+      "event_date": "2026-12-09",
+      "location": "Minneapolis",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/rsvp-to-the-next-mn-rhug-se-linux-edge-open-shift-5-with-lightspeed-and-mcp-317314257",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:RSVP%2520to%2520the%2520next%2520MN%2520RHUG!%2520%2520SELinux%252C%2520Edge%252C%2520OpenShift%25205%2520with%2520Lightspeed%2520%2526%2520MCP%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Minneapolis%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "cloud"
+      ],
+      "id": 840
+    },
+    {
+      "title": "Deschutes Tech Guild - December Meetup",
+      "slug": "deschutes-tech-guild-december-meetup",
+      "is_active": false,
+      "description": "Tech meetup in Bend, United States",
+      "event_date": "2026-12-09",
+      "location": "Bend",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/deschutes-tech-guild-december-meetup-316189238",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Deschutes%2520Tech%2520Guild%2520-%2520December%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bend%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 841
+    },
+    {
+      "title": "Closing Out 2026: AI with Power BI Unplugged",
+      "slug": "closing-out-2026-ai-with-power-bi-unplugged",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Houston, United States",
+      "event_date": "2026-12-09",
+      "location": "Houston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/closing-out-2026-ai-with-power-bi-unplugged-317660892",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Closing%2520Out%25202026%253A%2520AI%2520with%2520Power%2520BI%2520Unplugged%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209-10%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Houston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 842
+    },
+    {
+      "title": "[SF] AI Builder Tour with Bluehost",
+      "slug": "sf-ai-builder-tour-with-bluehost",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2026-12-09",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sf-ai-builder-tour-with-bluehost-317572865",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BSF%255D%2520AI%2520Builder%2520Tour%2520with%2520Bluehost,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 843
+    },
+    {
+      "title": "PLUG North - Discussion and informative talks.",
+      "slug": "plug-north-discussion-and-informative-talks",
+      "is_active": false,
+      "description": "Linux / OS meetup in Bluebell, United States",
+      "event_date": "2026-12-09",
+      "location": "Bluebell",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/plug-north-discussion-and-informative-talks-317490137",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PLUG%2520North%2520-%2520Discussion%2520and%2520informative%2520talks.,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bluebell%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 844
+    },
+    {
+      "title": "Hang out and talk code [Alfred's]",
+      "slug": "hang-out-and-talk-code-alfred-s",
+      "is_active": false,
+      "description": "Tech meetup in St. Augustine, United States",
+      "event_date": "2026-12-09",
+      "location": "St. Augustine",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/hang-out-and-talk-code-alfred-s-317490113",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Hang%2520out%2520and%2520talk%2520code%2520%255BAlfred's%255D,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Augustine%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 845
+    },
+    {
+      "title": "Portland Geek Dinner - Tigard!",
+      "slug": "portland-geek-dinner-tigard",
+      "is_active": false,
+      "description": ".NET meetup in Tigard, United States",
+      "event_date": "2026-12-09",
+      "location": "Tigard",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/portland-geek-dinner-tigard-316114638",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Portland%2520Geek%2520Dinner%2520-%2520Tigard!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Tigard%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 846
+    },
+    {
+      "title": "MI.NET - Holiday Party & Board Games",
+      "slug": "mi-net-holiday-party-board-games",
+      "is_active": false,
+      "description": ".NET meetup in Southfield, United States",
+      "event_date": "2026-12-09",
+      "location": "Southfield",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mi-net-holiday-party-and-board-games-316102702",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MI.NET%2520-%2520Holiday%2520Party%2520%2526%2520Board%2520Games,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209-10%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Southfield%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 847
+    },
+    {
+      "title": "Ai Learning Circle/Workshop: Build your first App!",
+      "slug": "ai-learning-circle-workshop-build-your-first-app",
+      "is_active": false,
+      "description": "Agile meetup in Columbus, United States",
+      "event_date": "2026-12-09",
+      "location": "Columbus",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-learning-circle-workshop-build-your-first-app-316687647",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Ai%2520Learning%2520Circle%252FWorkshop%253A%2520Build%2520your%2520first%2520App!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209-10%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Columbus%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "workshop",
+        "ai"
+      ],
+      "id": 848
+    },
+    {
+      "title": "2026 Celebrate our Agile Community Event – Informal Meetup Night!",
+      "slug": "2026-celebrate-our-agile-community-event-informal-meetup-night",
+      "is_active": false,
+      "description": "Agile meetup in Atlanta, United States",
+      "event_date": "2026-12-09",
+      "location": "Atlanta",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/2026-celebrate-our-agile-community-event-informal-meetup-night-317518565",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%25202026%2520Celebrate%2520our%2520Agile%2520Community%2520Event%2520%25E2%2580%2593%2520Informal%2520Meetup%2520Night!%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209-10%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Atlanta%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 849
+    },
+    {
+      "title": "SF Game Dev Holiday Party + Indie Arcade Expo with Unity",
+      "slug": "sf-game-dev-holiday-party-indie-arcade-expo-with-unity",
+      "is_active": false,
+      "description": "Game dev meetup in San Francisco, United States",
+      "event_date": "2026-12-10",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sf-game-dev-holiday-party-indie-arcade-expo-with-unity-317376300",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:SF%2520Game%2520Dev%2520Holiday%2520Party%2520%252B%2520Indie%2520Arcade%2520Expo%2520with%2520Unity,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "expo"
+      ],
+      "id": 850
+    },
+    {
+      "title": "Game Awards 2026 Watch Party",
+      "slug": "game-awards-2026-watch-party",
+      "is_active": false,
+      "description": "Tech meetup in Montreal, Canada",
+      "event_date": "2026-12-10",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-awards-2026-watch-party-317519743",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Awards%25202026%2520Watch%2520Party,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010-11%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 851
+    },
+    {
+      "title": "BGD Unreal 005: Demystifying the Clouds of Borderlands 4",
+      "slug": "bgd-unreal-005-demystifying-the-clouds-of-borderlands-4",
+      "is_active": false,
+      "description": "Game dev meetup in Boston, United States",
+      "event_date": "2026-12-10",
+      "location": "Boston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/bgd-unreal-005-demystifying-the-clouds-of-borderlands-4-317651298",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:BGD%2520Unreal%2520005%253A%2520Demystifying%2520the%2520Clouds%2520of%2520Borderlands%25204,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Boston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 852
+    },
+    {
+      "title": "Friends of BGD Event: Game Dev Demo & Afterwork Hangout Nights",
+      "slug": "friends-of-bgd-event-game-dev-demo-afterwork-hangout-nights",
+      "is_active": false,
+      "description": "Game dev meetup in Boston, United States",
+      "event_date": "2026-12-10",
+      "location": "Boston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/friends-of-bgd-event-game-dev-demo-and-afterwork-hangout-nights-317088688",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Friends%2520of%2520BGD%2520Event%253A%2520Game%2520Dev%2520Demo%2520%2526%2520Afterwork%2520Hangout%2520Nights,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010-11%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Boston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 853
+    },
+    {
+      "title": "Elixir Melbourne meetup",
+      "slug": "elixir-melbourne-meetup-2",
+      "is_active": false,
+      "description": "Elixir meetup in Melbourne, Australia",
+      "event_date": "2027-03-04",
+      "location": "Melbourne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/elixir-melbourne-meetup-317566583",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Elixir%2520Melbourne%2520meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Melbourne%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2027-03-04",
+      "q": [
+        "meetup"
+      ],
+      "id": 854
+    },
+    {
+      "title": "Ruby Sydney Meetup",
+      "slug": "ruby-sydney-meetup-4",
+      "is_active": false,
+      "description": "Ruby meetup in Sydney, Australia",
+      "event_date": "2027-03-09",
+      "location": "Sydney",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ruby-sydney-meetup-qfkhwtykcfbmb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Ruby%2520Sydney%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sydney%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2027-03-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 855
+    },
+    {
+      "title": "Sydney CocoaHeads Monthly Meetup",
+      "slug": "sydney-cocoaheads-monthly-meetup-3",
+      "is_active": false,
+      "description": "iOS / Swift meetup in Sydney, Australia",
+      "event_date": "2027-03-18",
+      "location": "Sydney",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sydney-cocoa-heads-monthly-meetup-nzmwxtykcfbxb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Sydney%2520CocoaHeads%2520Monthly%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%252018%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sydney%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T01:29:49+00:00",
+      "updated_at": "2026-12-09T01:29:49+00:00",
+      "eventDate": "2027-03-18",
+      "q": [
+        "meetup"
+      ],
+      "id": 856
     }
   ]
 }
