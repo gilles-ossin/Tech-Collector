@@ -21480,6 +21480,131 @@
         "meetup"
       ],
       "id": 856
+    },
+    {
+      "title": "Deploy Your First Containerized Application on AWS",
+      "slug": "deploy-your-first-containerized-application-on-aws",
+      "is_active": false,
+      "description": "AWS meetup in Addis Ababa, Ethiopia",
+      "event_date": "2026-12-09",
+      "location": "Addis Ababa",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/deploy-your-first-containerized-application-on-aws-317751000",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Deploy%2520Your%2520First%2520Containerized%2520Application%2520on%2520AWS,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25209%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Addis%2520Ababa%252C%2520Ethiopia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T19:26:10+00:00",
+      "updated_at": "2026-12-09T19:26:10+00:00",
+      "eventDate": "2026-12-09",
+      "q": [
+        "meetup",
+        "ethiopia",
+        "addis ababa"
+      ],
+      "id": 857
+    },
+    {
+      "title": "In-Person Writer's Group at Hugo House",
+      "slug": "in-person-writer-s-group-at-hugo-house",
+      "is_active": false,
+      "description": "Game dev meetup in Seattle, United States",
+      "event_date": "2026-12-10",
+      "location": "Seattle",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/in-person-writer-s-group-at-hugo-house-317337886",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:In-Person%2520Writer's%2520Group%2520at%2520Hugo%2520House,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252010%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Seattle%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T19:26:10+00:00",
+      "updated_at": "2026-12-09T19:26:10+00:00",
+      "eventDate": "2026-12-10",
+      "q": [
+        "meetup"
+      ],
+      "id": 858
+    },
+    {
+      "title": "Meetup Presencial Diciembre",
+      "slug": "meetup-presencial-diciembre",
+      "is_active": false,
+      "description": "Tech meetup in Magdalena del Mar, Peru",
+      "event_date": "2026-12-19",
+      "location": "Magdalena del Mar",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/meetup-presencial-diciembre-317743960",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Meetup%2520Presencial%2520Diciembre,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252019%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Magdalena%2520del%2520Mar%252C%2520Peru,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T19:26:10+00:00",
+      "updated_at": "2026-12-09T19:26:10+00:00",
+      "eventDate": "2026-12-19",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 859
+    },
+    {
+      "title": "The Tuesday Arcade Social Co-working",
+      "slug": "the-tuesday-arcade-social-co-working-3",
+      "is_active": false,
+      "description": "Tech meetup in Auckland, New Zealand",
+      "event_date": "2027-01-05",
+      "location": "Auckland",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/the-tuesday-arcade-social-co-working-qwsfcvykccbhb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:The%2520Tuesday%2520Arcade%2520Social%2520Co-working,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Auckland%252C%2520New%2520Zealand,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T19:26:10+00:00",
+      "updated_at": "2026-12-09T19:26:10+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 860
+    },
+    {
+      "title": "Beer and Pixels - Monthly",
+      "slug": "beer-and-pixels-monthly-3",
+      "is_active": false,
+      "description": "Tech meetup in Sydney, Australia",
+      "event_date": "2027-02-09",
+      "location": "Sydney",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/beer-and-pixels-monthly-vfpbbvykcdbmb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Beer%2520and%2520Pixels%2520-%2520Monthly,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sydney%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-09T19:26:10+00:00",
+      "updated_at": "2026-12-09T19:26:10+00:00",
+      "eventDate": "2027-02-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 861
     }
   ]
 }
