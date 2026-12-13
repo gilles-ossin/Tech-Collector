@@ -43522,6 +43522,35 @@
       "created_at": "2026-12-11T23:02:12Z",
       "updated_at": "2026-12-12T14:21:02+00:00",
       "id": 1389
+    },
+    {
+      "title": "Festival Zamane: Bassekou Kouyaté fait du ngoni un passeport pour la paix",
+      "slug": "festival-zamane-bassekou-kouyate-fait-du-ngoni-un-passeport-pour-la-paix",
+      "is_active": false,
+      "summary": "Ce dimanche 13 décembre, nous prenons la direction des dunes du sud du Maroc, dans la commune de M'Hamid El Ghizlane, où se tenait début décembre le festival Zamane. Un événement qui défend et célèbre les traditions des oasis, qui réunit des artistes réputés de toute la sous-région, notamment lors de cette 5e édition le Malien Bassekou Kouyaté, virtuose du ngoni.",
+      "content": {
+        "title": "Festival Zamane: Bassekou Kouyaté fait du ngoni un passeport pour la paix",
+        "subtitle": "",
+        "desc": "Ce dimanche 13 décembre, nous prenons la direction des dunes du sud du Maroc, dans la commune de M'Hamid El Ghizlane, où se tenait début décembre le festival Zamane. Un événement qui défend et célèbre les traditions des oasis, qui réunit des artistes réputés de toute la sous-région, notamment lors de cette 5e édition le Malien Bassekou Kouyaté, virtuose du ngoni.",
+        "sections": []
+      },
+      "author_name": "Guillaume Thibault",
+      "author_username": null,
+      "tags": [
+        "Les pépites musicales de RFI",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/les-p%C3%A9pites-musicales-de-rfi/20261212-festival-zamane-bassekou-kouyat%C3%A9-fait-du-ngoni-un-passeport-pour-la-paix",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/9468842c-f636-11f1-8133-250d84a13695/w:1024/p:16x9/IMG-0757.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-12T23:02:12Z",
+      "updated_at": "2026-12-13T05:53:15+00:00",
+      "id": 1390
     }
   ]
 }
