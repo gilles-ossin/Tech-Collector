@@ -29923,6 +29923,255 @@
         "artificial intelligence"
       ],
       "id": 1196
+    },
+    {
+      "title": "[Online] Microsoft Ignite 2026: principais novidades - Azure, IA, Dados... | pt4",
+      "slug": "online-microsoft-ignite-2026-principais-novidades-azure-ia-dados-pt4-2",
+      "is_active": false,
+      "description": "Microsoft meetup Online",
+      "event_date": "2026-12-15",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-microsoft-ignite-2026-principais-novidades-azure-ia-dados-pt4-317812714",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BOnline%255D%2520Microsoft%2520Ignite%25202026%253A%2520principais%2520novidades%2520-%2520Azure%252C%2520IA%252C%2520Dados...%2520%257C%2520pt4,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup"
+      ],
+      "id": 1197
+    },
+    {
+      "title": "SF SIGGRAPH: Aaron Hertzmann: Perspective, Human Vision, Drawing, and Creativity",
+      "slug": "sf-siggraph-aaron-hertzmann-perspective-human-vision-drawing-and-creativity",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2026-12-17",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sf-siggraph-aaron-hertzmann-perspective-human-vision-drawing-and-creativity-317804013",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:SF%2520SIGGRAPH%253A%2520Aaron%2520Hertzmann%253A%2520Perspective%252C%2520Human%2520Vision%252C%2520Drawing%252C%2520and%2520Creativity,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252017%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-17",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1198
+    },
+    {
+      "title": "The best way to learn and Implement AI",
+      "slug": "the-best-way-to-learn-and-implement-ai-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/the-best-way-to-learn-and-implement-ai-317524758",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:The%2520best%2520way%2520to%2520learn%2520and%2520Implement%2520AI,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252027%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-27",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1199
+    },
+    {
+      "title": "Doomsday Buildathon: DevFest Nepal 2026",
+      "slug": "doomsday-buildathon-devfest-nepal-2026",
+      "is_active": false,
+      "description": "Tech meetup in Kathmandu, Nepal",
+      "event_date": "2026-12-18",
+      "location": "Kathmandu",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/doomsday-buildathon-dev-fest-nepal-2026-317808726",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Doomsday%2520Buildathon%253A%2520DevFest%2520Nepal%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252018%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Kathmandu%252C%2520Nepal,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-18",
+      "q": [
+        "meetup",
+        "devfest",
+        "tech"
+      ],
+      "id": 1200
+    },
+    {
+      "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left",
+      "slug": "browserstack-qa-meetup-bengaluru-beyond-shift-left",
+      "is_active": false,
+      "description": "Testing / QA meetup in Bangalore, India",
+      "event_date": "2026-12-19",
+      "location": "Bangalore",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/browser-stack-qa-meetup-bengaluru-beyond-shift-left-317791798",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:BrowserStack%2520QA%2520Meetup%2520Bengaluru%253A%2520Beyond%2520Shift-Left,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252019%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bangalore%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-19",
+      "q": [
+        "meetup"
+      ],
+      "id": 1201
+    },
+    {
+      "title": "Build: Year-End Meetup AWS UG Surabaya",
+      "slug": "build-year-end-meetup-aws-ug-surabaya",
+      "is_active": false,
+      "description": "AWS meetup in Kecamatan Sukolilo, Indonesia",
+      "event_date": "2026-12-19",
+      "location": "Kecamatan Sukolilo",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/build-year-end-meetup-aws-ug-surabaya-317790446",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Build%253A%2520Year-End%2520Meetup%2520AWS%2520UG%2520Surabaya,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252019%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Kecamatan%2520Sukolilo%252C%2520Indonesia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-19",
+      "q": [
+        "meetup"
+      ],
+      "id": 1202
+    },
+    {
+      "title": "The Builders' Day Out",
+      "slug": "the-builders-day-out",
+      "is_active": false,
+      "description": "Tech meetup in Bengaluru, India",
+      "event_date": "2026-12-26",
+      "location": "Bengaluru",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/the-builders-day-out-317809375",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:The%2520Builders'%2520Day%2520Out%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bengaluru%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1203
+    },
+    {
+      "title": "Grok Bot Hackathon",
+      "slug": "grok-bot-hackathon",
+      "is_active": false,
+      "description": "Tech meetup in Christchurch, New Zealand",
+      "event_date": "2027-01-14",
+      "location": "Christchurch",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/grok-bot-hackathon-317444522",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Grok%2520Bot%2520Hackathon,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252014%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Christchurch%252C%2520New%2520Zealand,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2027-01-14",
+      "q": [
+        "hackathon",
+        "meetup",
+        "tech"
+      ],
+      "id": 1204
+    },
+    {
+      "title": "Ruby Meetup Special Edition: Christmas Market",
+      "slug": "ruby-meetup-special-edition-christmas-market",
+      "is_active": false,
+      "description": "Ruby meetup in Munchen, Germany",
+      "event_date": "2026-12-17",
+      "location": "Munchen",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ruby-meetup-special-edition-christmas-market-317810372",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Ruby%2520Meetup%2520Special%2520Edition%253A%2520Christmas%2520Market,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252017%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Munchen%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-17",
+      "q": [
+        "meetup"
+      ],
+      "id": 1205
+    },
+    {
+      "title": "Cloud Native Meetup Ulm – Dezember 2026 @ AltaSigma",
+      "slug": "cloud-native-meetup-ulm-dezember-2026-altasigma",
+      "is_active": false,
+      "description": "Cloud meetup in Ulm, Germany",
+      "event_date": "2026-12-21",
+      "location": "Ulm",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/cloud-native-meetup-ulm-dezember-2026-alta-sigma-317803480",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Cloud%2520Native%2520Meetup%2520Ulm%2520%25E2%2580%2593%2520Dezember%25202026%2520%2540%2520AltaSigma,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252021%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Ulm%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T23:24:03+00:00",
+      "updated_at": "2026-12-14T23:24:03+00:00",
+      "eventDate": "2026-12-21",
+      "q": [
+        "meetup",
+        "cloud"
+      ],
+      "id": 1206
     }
   ]
 }
