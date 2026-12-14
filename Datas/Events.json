@@ -29695,6 +29695,234 @@
         "meetup"
       ],
       "id": 1187
+    },
+    {
+      "title": "Volunteer for a Free Medical Camps 2026",
+      "slug": "volunteer-for-a-free-medical-camps-2026",
+      "is_active": false,
+      "description": "Open Source meetup in Hyderabad, India",
+      "event_date": "2027-01-03",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/volunteer-for-a-free-medical-camps-2026-316557044",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Volunteer%2520for%2520a%2520Free%2520Medical%2520Camps%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "open source"
+      ],
+      "id": 1188
+    },
+    {
+      "title": "Tis the Season for Elastic: AI/ML in Production & Holiday Cheer",
+      "slug": "tis-the-season-for-elastic-ai-ml-in-production-holiday-cheer",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Plano, United States",
+      "event_date": "2026-12-15",
+      "location": "Plano",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/tis-the-season-for-elastic-ai-ml-in-production-and-holiday-cheer-317208617",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Tis%2520the%2520Season%2520for%2520Elastic%253A%2520AI%252FML%2520in%2520Production%2520%2526%2520Holiday%2520Cheer,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Plano%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1189
+    },
+    {
+      "title": "Northeast Meetup",
+      "slug": "northeast-meetup",
+      "is_active": false,
+      "description": "Tech meetup in Los Angeles, United States",
+      "event_date": "2026-12-15",
+      "location": "Los Angeles",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/northeast-meetup-317743921",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Northeast%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Los%2520Angeles%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1190
+    },
+    {
+      "title": "MCP en C# : le langage naturel pour votre application",
+      "slug": "mcp-en-c-le-langage-naturel-pour-votre-application",
+      "is_active": false,
+      "description": ".NET meetup in Montreal, Canada",
+      "event_date": "2026-12-15",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-en-c-le-langage-naturel-pour-votre-application-317742920",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%2520en%2520C%2523%2520%253A%2520le%2520langage%2520naturel%2520pour%2520votre%2520application,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup"
+      ],
+      "id": 1191
+    },
+    {
+      "title": "Agentic AI Hackathon 2.0 - SF",
+      "slug": "agentic-ai-hackathon-2-0-sf",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2026-12-15",
+      "location": "San Francisco",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agentic-ai-hackathon-2-0-sf-317746292",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agentic%2520AI%2520Hackathon%25202.0%2520-%2520SF,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "hackathon",
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1192
+    },
+    {
+      "title": "Baymeadows Code and Coffee",
+      "slug": "baymeadows-code-and-coffee-2",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2026-12-15",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/baymeadows-code-and-coffee-317349486",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Baymeadows%2520Code%2520and%2520Coffee,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1193
+    },
+    {
+      "title": "Code and Coffee Evenings (Open Hax)",
+      "slug": "code-and-coffee-evenings-open-hax-2",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2026-12-15",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-evenings-open-hax-317349495",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee%2520Evenings%2520(Open%2520Hax),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1194
+    },
+    {
+      "title": "Lockfiles in Java + Rolling Out an AI Coding Agent to a Company with OpenCode",
+      "slug": "lockfiles-in-java-rolling-out-an-ai-coding-agent-to-a-company-with-opencode",
+      "is_active": false,
+      "description": "Java meetup in Montreal, Canada",
+      "event_date": "2026-12-15",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lockfiles-in-java-rolling-out-an-ai-coding-agent-to-a-company-with-open-code-317757575",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Lockfiles%2520in%2520Java%2520%252B%2520Rolling%2520Out%2520an%2520AI%2520Coding%2520Agent%2520to%2520a%2520Company%2520with%2520OpenCode,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "ai"
+      ],
+      "id": 1195
+    },
+    {
+      "title": "AI Agent Security by Design: Securing Autonomous Intelligence in the Enterprise",
+      "slug": "ai-agent-security-by-design-securing-autonomous-intelligence-in-the-enterprise",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Woodbridge Township, United States",
+      "event_date": "2026-12-15",
+      "location": "Woodbridge Township",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-agent-security-by-design-securing-autonomous-intelligence-in-the-enterprise-317793329",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Agent%2520Security%2520by%2520Design%253A%2520Securing%2520Autonomous%2520Intelligence%2520in%2520the%2520Enterprise,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252015-16%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Woodbridge%2520Township%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T02:14:06+00:00",
+      "updated_at": "2026-12-14T02:14:06+00:00",
+      "eventDate": "2026-12-15",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1196
     }
   ]
 }
