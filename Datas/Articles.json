@@ -45023,6 +45023,1643 @@
       "created_at": "2026-12-14T08:00:12Z",
       "updated_at": "2026-12-14T13:25:28+00:00",
       "id": 1438
+    },
+    {
+      "title": "South Africa’s AI policy ambitions face a funding question",
+      "slug": "south-africas-ai-policy-ambitions-face-a-funding-question",
+      "is_active": false,
+      "summary": "South Africa’s revised National AI Policy is heading to Cabinet in March 2027, with funding, implementation costs and institutional responsibilities still to be spelled out. The government wants to back local AI startups and build the country’s AI capacity, but how much will it cost to turn that ambition into reality?",
+      "content": {
+        "title": "South Africa’s AI policy ambitions face a funding question",
+        "subtitle": "",
+        "desc": "South Africa’s revised National AI Policy is heading to Cabinet in March 2027, with funding, implementation costs and institutional responsibilities still to be spelled out. The government wants to back local AI startups and build the country’s AI capacity, but how much will it cost to turn that ambition into reality?",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "Artificial Intelligence",
+        "- National AI Policy",
+        "AI",
+        "Solly Malatsi",
+        "South Africa",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline",
+      "q": [
+        "africa",
+        "south africa",
+        "ai"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T08:20:21Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1439
+    },
+    {
+      "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+      "slug": "southern-africas-digital-expansion-collides-with-high-mobile-data-costs",
+      "is_active": false,
+      "summary": "Zimbabwe’s mobile data costs $5.10 per GB, compared with $0.99 in Africa’s 10 cheapest markets. As governments and telecoms operators pour money into network infrastructure, the region faces a bigger test: making internet access affordable for households and businesses.",
+      "content": {
+        "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+        "subtitle": "",
+        "desc": "Zimbabwe’s mobile data costs $5.10 per GB, compared with $0.99 in Africa’s 10 cheapest markets. As governments and telecoms operators pour money into network infrastructure, the region faces a bigger test: making internet access affordable for households and businesses.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "5g",
+        "data costs",
+        "mobile data",
+        "zimbabwe",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap",
+      "q": [
+        "africa",
+        "data",
+        "digital",
+        "mobile",
+        "internet"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T08:16:46Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1440
+    },
+    {
+      "title": "Africa is building data centres faster than it can staff them",
+      "slug": "africa-is-building-data-centres-faster-than-it-can-staff-them",
+      "is_active": false,
+      "summary": "Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres, and IBTC unpack the operational talent bottleneck threatening Africa’s infrastructure boom ahead of Nigeria’s January 2027 data localisation deadline.",
+      "content": {
+        "title": "Africa is building data centres faster than it can staff them",
+        "subtitle": "",
+        "desc": "Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres, and IBTC unpack the operational talent bottleneck threatening Africa’s infrastructure boom ahead of Nigeria’s January 2027 data localisation deadline.",
+        "sections": []
+      },
+      "author_name": "Frank Eleanya",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "Telecoms",
+        "Africa",
+        "artificial intelligence",
+        "Data Centres",
+        "Infragora",
+        "Rack Centre",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap",
+      "q": [
+        "africa",
+        "nigeria",
+        "kenya",
+        "south africa",
+        "egypt",
+        "ai",
+        "cloud",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T08:15:33Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1441
+    },
+    {
+      "title": "👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List",
+      "slug": "techcabal-daily-a-second-opinion-on-builders-list",
+      "is_active": false,
+      "summary": "In today's edition: Uber launches hotel bookings in South Africa || Egypt unveils quantum technology strategy || Kenya places ABC Bank under receivership || Nigeria’s Central Bank opens crypto regulatory office",
+      "content": {
+        "title": "👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List",
+        "subtitle": "",
+        "desc": "In today's edition: Uber launches hotel bookings in South Africa || Egypt unveils quantum technology strategy || Kenya places ABC Bank under receivership || Nigeria’s Central Bank opens crypto regulatory office",
+        "sections": []
+      },
+      "author_name": "Emmanuel Nwosu",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "TC Daily",
+        "ABC Bank",
+        "Quantum",
+        "Uber",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list",
+      "q": [
+        "africa",
+        "nigeria",
+        "kenya",
+        "south africa",
+        "egypt",
+        "technology"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553969"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T06:19:02Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1442
+    },
+    {
+      "title": "At Moonshot, climate founders say collateral rules block cheaper debt",
+      "slug": "at-moonshot-climate-founders-say-collateral-rules-block-cheaper-debt",
+      "is_active": false,
+      "summary": "On Day 1 of Moonshot by TechCabal, climate tech founders shared how difficult it is to raise debt funding because of a lack of collateral.",
+      "content": {
+        "title": "At Moonshot, climate founders say collateral rules block cheaper debt",
+        "subtitle": "",
+        "desc": "On Day 1 of Moonshot by TechCabal, climate tech founders shared how difficult it is to raise debt funding because of a lack of collateral.",
+        "sections": []
+      },
+      "author_name": "Muktar Oladunmade",
+      "author_username": null,
+      "tags": [
+        "Moonshot",
+        "moonshot",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/14/moonshot-climate-tech-stage",
+      "q": [
+        "tech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T16:44:46Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1443
+    },
+    {
+      "title": "How Accion Ventures thinks about African fintech after 14 years",
+      "slug": "how-accion-ventures-thinks-about-african-fintech-after-14-years",
+      "is_active": false,
+      "summary": "Accion Ventures' Amee Parbhoo explains how the firm invests in African fintechs and how its thesis has shifted from lenders to infrastructure providers.",
+      "content": {
+        "title": "How Accion Ventures thinks about African fintech after 14 years",
+        "subtitle": "",
+        "desc": "Accion Ventures' Amee Parbhoo explains how the firm invests in African fintechs and how its thesis has shifted from lenders to infrastructure providers.",
+        "sections": []
+      },
+      "author_name": "Muktar Oladunmade",
+      "author_username": null,
+      "tags": [
+        "Ask An Investor",
+        "Accion Ventures",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/14/how-accion-ventures-thinks-about-africa-i",
+      "q": [
+        "african",
+        "fintech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:40Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1444
+    },
+    {
+      "title": "👨🏿‍🚀TechCabal Daily – The good, the bold, and the Builders",
+      "slug": "techcabal-daily-the-good-the-bold-and-the-builders",
+      "is_active": false,
+      "summary": "Morocco's Attijariwafa Bank to enter Ghana || Pick n Pay suffers cyberattack || Bamboo discloses account breach || Absa and TerraPay expand cross-border payments",
+      "content": {
+        "title": "👨🏿‍🚀TechCabal Daily – The good, the bold, and the Builders",
+        "subtitle": "",
+        "desc": "Morocco's Attijariwafa Bank to enter Ghana || Pick n Pay suffers cyberattack || Bamboo discloses account breach || Absa and TerraPay expand cross-border payments",
+        "sections": []
+      },
+      "author_name": "Emmanuel Nwosu",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "TC Daily",
+        "absa",
+        "Attijariwafa Bank",
+        "Bamboo",
+        "Pick n Pay",
+        "TerraPay",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/14/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-the-good-the-bold-and-the-builders",
+      "q": [
+        "ghana",
+        "morocco"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553969"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T13:47:28Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1445
+    },
+    {
+      "title": "The Next Wave: Nigeria’s fintechs are getting hacked",
+      "slug": "the-next-wave-nigerias-fintechs-are-getting-hacked",
+      "is_active": false,
+      "summary": "Nigeria’s fintechs share much of the technology that powers their businesses, but rarely share what they learn when hackers strike. Their silence leaves competitors exposed to the same attacks.",
+      "content": {
+        "title": "The Next Wave: Nigeria’s fintechs are getting hacked",
+        "subtitle": "",
+        "desc": "Nigeria’s fintechs share much of the technology that powers their businesses, but rarely share what they learn when hackers strike. Their silence leaves competitors exposed to the same attacks.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "The Next Wave",
+        "Bamboo",
+        "Lendsqr",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked",
+      "q": [
+        "nigeria",
+        "technology"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/034d7178-06aa-4b9f-b51c-2d334dc7e1f0/Next_Wave_Hero_image_%2B__updated___latest__sponsor_asset___3_.png?t=1795962557"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T13:40:40Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1446
+    },
+    {
+      "title": "MTN has towering ambitions",
+      "slug": "mtn-has-towering-ambitions",
+      "is_active": false,
+      "summary": "SARS wants your crypto receipts, Amazon finds another way into South Africa, and Soweto’s children dream of space.",
+      "content": {
+        "title": "MTN has towering ambitions",
+        "subtitle": "",
+        "desc": "SARS wants your crypto receipts, Amazon finds another way into South Africa, and Soweto’s children dream of space.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "TC Mzansi",
+        "Newsletters",
+        "22 On Sloane",
+        "IHS Towers",
+        "MTN",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/14/tc-mzansi-mtn-has-towering-ambitions",
+      "q": [
+        "africa",
+        "south africa"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/c6d76f82-cf4c-4858-95e0-a62a4de17f22/Tc_Mzansi_Hero__no_sponsor_.png?t=1795003735"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T13:26:22Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1447
+    },
+    {
+      "title": "Kenya : le PDG de Circle « ne serait pas surpris » que les grandes fintechs, dont M-Pesa, lancent des stablecoins en shillings",
+      "slug": "kenya-le-pdg-de-circle-ne-serait-pas-surpris-que-les-grandes-fintechs-dont-m-pesa-lancent-des-stablecoins-en-shillings",
+      "is_active": false,
+      "summary": "Jeremy Allaire, cofondateur et PDG de Circle, l’émetteur du stablecoin USDC, estime que les grandes fintechs kényanes pourraient émettre des stablecoins en shillings et qu’il « ne serait pas surpris » qu’elles le fassent, a-t-il déclaré à TechTrends Media à Nairobi, quelques heures après l’annonce d’un protocole d’accord avec la Bourse de Nairobi (NSE). Il cite M-Pesa comme exemple d’acteur qui pourrait saisir l’occasion, à la faveur de la nouvelle réglementation sur les actifs virtuels. L’accor",
+      "content": {
+        "title": "Kenya : le PDG de Circle « ne serait pas surpris » que les grandes fintechs, dont M-Pesa, lancent des stablecoins en shillings",
+        "subtitle": "",
+        "desc": "Jeremy Allaire, cofondateur et PDG de Circle, l’émetteur du stablecoin USDC, estime que les grandes fintechs kényanes pourraient émettre des stablecoins en shillings et qu’il « ne serait pas surpris » qu’elles le fassent, a-t-il déclaré à TechTrends Media à Nairobi, quelques heures après l’annonce d’un protocole d’accord avec la Bourse de Nairobi (NSE). Il cite M-Pesa comme exemple d’acteur qui pourrait saisir l’occasion, à la faveur de la nouvelle réglementation sur les actifs virtuels. L’accord du 3 décembre doit seulement explorer l’usage de l’USDC et de la blockchain Arc pour les flux d’investissement transfrontaliers : aucun produit ni calendrier n’est fixé, et aucun projet d’émetteur n’a été annoncé. « Je ne serais pas surpris » : Jeremy Allaire et l’hypothèse du shilling sur la blockchain TechTrends Media a publié le 14 décembre 2026 un entretien avec Jeremy Allaire, réalisé « récemment » à Nairobi, quelques heures après l’annonce du 3 décembre, au cours de ce qu’il présente com",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Kenya-le-PDG-de-Circle-ne-serait-pas-surpris-que-les-grandes-fintechs-dont-M-Pesa-lancent-des-stablecoins-en-shillings_a2630.html",
+      "q": [
+        "afrique",
+        "nigeria",
+        "kenya",
+        "nairobi",
+        "fintech",
+        "blockchain",
+        "api",
+        "mobile",
+        "internet"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99014589-69210774.jpg?v=1797321949"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T11:55:00Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1448
+    },
+    {
+      "title": "Ghana : après la panne du 9 décembre, la NCA ordonne à MTN d’indemniser 2,8 millions de clients, mais aucun plan n’est publié",
+      "slug": "ghana-apres-la-panne-du-9-decembre-la-nca-ordonne-a-mtn-dindemniser-2-8-millions-de-clients-mais-aucun-plan-nest-publie",
+      "is_active": false,
+      "summary": "Le 9 décembre 2026, la surchauffe d’un site de commutation de MTN Ghana à Accra, attribuée à la défaillance de sa climatisation, a coupé la voix et les données de nombreux abonnés pendant plusieurs heures ; selon le ministre Samuel Nartey George, environ 2,8 millions de clients ont été touchés. Le rétablissement complet n’a été annoncé qu’à 0 h 47 le 10 décembre. Le 11 décembre, le régulateur, la NCA, a ordonné une compensation automatique, avec au moins un jour de validité en plus sur les forfa",
+      "content": {
+        "title": "Ghana : après la panne du 9 décembre, la NCA ordonne à MTN d’indemniser 2,8 millions de clients, mais aucun plan n’est publié",
+        "subtitle": "",
+        "desc": "Le 9 décembre 2026, la surchauffe d’un site de commutation de MTN Ghana à Accra, attribuée à la défaillance de sa climatisation, a coupé la voix et les données de nombreux abonnés pendant plusieurs heures ; selon le ministre Samuel Nartey George, environ 2,8 millions de clients ont été touchés. Le rétablissement complet n’a été annoncé qu’à 0 h 47 le 10 décembre. Le 11 décembre, le régulateur, la NCA, a ordonné une compensation automatique, avec au moins un jour de validité en plus sur les forfaits et des crédits valables au moins 30 jours, et ouvert une enquête qui pourrait aboutir à des sanctions. Au 14 décembre, le plan de MTN, attendu avant le 11 décembre à 17 h, n’était toujours pas public. Une surchauffe dans un site de commutation d’Accra, signalée à la NCA à 17 h 47 Selon la National Communications Authority (NCA), MTN Ghana l’a avertie à 17 h 47 le mercredi 9 décembre 2026 d’une température trop élevée dans l’un de ses sites de commutation d’Accra, constatée à 16 h 50. L’opéra",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Ghana-apres-la-panne-du-9-decembre-la-NCA-ordonne-a-MTN-d-indemniser-28-millions-de-clients-mais-aucun-plan-n-est_a2629.html",
+      "q": [
+        "nigeria",
+        "ghana",
+        "accra"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99014585-69210761.jpg?v=1797321864"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T11:10:00Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1449
+    },
+    {
+      "title": "Tanzanie/Royaume-Uni : NALA rachète Mon Remit, un établissement de paiement agréé par la FCA, pour détenir sa propre licence à Londres",
+      "slug": "tanzanie-royaume-uni-nala-rachete-mon-remit-un-etablissement-de-paiement-agree-par-la-fca-pour-detenir-sa-propre-licence-a-londres",
+      "is_active": false,
+      "summary": "NALA, la fintech de transferts d’argent fondée par le Tanzanien Benjamin Fernandes, a annoncé le 14 décembre 2026 le rachat de Mon Remit Limited, un établissement de paiement londonien agréé par la Financial Conduct Authority (FCA) et connu pour ses envois du Royaume-Uni vers l’Asie. Le régulateur britannique avait approuvé le changement de contrôle en octobre. NALA, qui dit détenir des licences ou agréments de 17 banques centrales et régulateurs, compte ainsi lancer plus vite de nouveaux produi",
+      "content": {
+        "title": "Tanzanie/Royaume-Uni : NALA rachète Mon Remit, un établissement de paiement agréé par la FCA, pour détenir sa propre licence à Londres",
+        "subtitle": "",
+        "desc": "NALA, la fintech de transferts d’argent fondée par le Tanzanien Benjamin Fernandes, a annoncé le 14 décembre 2026 le rachat de Mon Remit Limited, un établissement de paiement londonien agréé par la Financial Conduct Authority (FCA) et connu pour ses envois du Royaume-Uni vers l’Asie. Le régulateur britannique avait approuvé le changement de contrôle en octobre. NALA, qui dit détenir des licences ou agréments de 17 banques centrales et régulateurs, compte ainsi lancer plus vite de nouveaux produits pour ses clients britanniques ; selon Disrupt Africa, son fondateur relie l’opération à la future régulation des stablecoins au Royaume-Uni. Le prix de la transaction n’a pas été communiqué. Mon Remit, un établissement de paiement londonien déjà utilisé par NALA Le 14 décembre 2026, NALA a publié sur son blog un billet intitulé « We’ve acquired Mon Remit » : la société y annonce avoir racheté Mon Remit Limited, « un établissement de paiement agréé par la Financial Conduct Authority », et préc",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Tanzanie-Royaume-Uni-NALA-rachete-Mon-Remit-un-etablissement-de-paiement-agree-par-la-FCA-pour-detenir-sa-propre_a2628.html",
+      "q": [
+        "africa",
+        "afrique",
+        "nigeria",
+        "nairobi",
+        "dakar",
+        "fintech",
+        "api"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99014578-69210743.jpg?v=1797321763"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T10:25:00Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1450
+    },
+    {
+      "title": "Nigeria : adopté par le Sénat et la Chambre, le projet de loi SB 959 permettrait à la CBN de désigner des fintechs « d’importance systémique »",
+      "slug": "nigeria-adopte-par-le-senat-et-la-chambre-le-projet-de-loi-sb-959-permettrait-a-la-cbn-de-designer-des-fintechs-dimportance-systemique",
+      "is_active": false,
+      "summary": "Le Sénat nigérian a adopté le 10 novembre 2026, en troisième lecture, le projet de loi SB 959 modifiant la loi bancaire BOFIA de 2020, et la Chambre des représentants a voté à son tour un texte similaire le 18 novembre. Selon Fintech Magazine Africa le 13 décembre, il n’attend plus que la signature du président Bola Tinubu. Il permettrait à la Banque centrale du Nigeria (CBN) de désigner des fintechs et d’autres institutions non bancaires comme « d’importance systémique », de tenir un registre p",
+      "content": {
+        "title": "Nigeria : adopté par le Sénat et la Chambre, le projet de loi SB 959 permettrait à la CBN de désigner des fintechs « d’importance systémique »",
+        "subtitle": "",
+        "desc": "Le Sénat nigérian a adopté le 10 novembre 2026, en troisième lecture, le projet de loi SB 959 modifiant la loi bancaire BOFIA de 2020, et la Chambre des représentants a voté à son tour un texte similaire le 18 novembre. Selon Fintech Magazine Africa le 13 décembre, il n’attend plus que la signature du président Bola Tinubu. Il permettrait à la Banque centrale du Nigeria (CBN) de désigner des fintechs et d’autres institutions non bancaires comme « d’importance systémique », de tenir un registre public de ces institutions et de leur imposer des tests de résistance. Le texte ne nomme aucune entreprise, et la CBN devrait publier après la promulgation des lignes directrices sur les critères de désignation. Une modification de la loi bancaire de 2020, votée par le Sénat le 10 novembre Intitulé « projet de loi modifiant la loi sur les banques et autres institutions financières de 2020 pour prévoir la désignation, l’enregistrement et la supervision renforcée des institutions d’importance systé",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-adopte-par-le-Senat-et-la-Chambre-le-projet-de-loi-SB-959-permettrait-a-la-CBN-de-designer-des-fintechs-d_a2627.html",
+      "q": [
+        "africa",
+        "nigeria",
+        "lagos",
+        "fintech"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99014564-69210715.jpg?v=1797321653"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T09:40:00Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1451
+    },
+    {
+      "title": "Nigeria : SmartCash (Airtel) double ses clients à 4,2 millions, MoMo PSB (MTN) compte 3,2 millions d’actifs mensuels",
+      "slug": "nigeria-smartcash-airtel-double-ses-clients-a-4-2-millions-momo-psb-mtn-compte-3-2-millions-dactifs-mensuels",
+      "is_active": false,
+      "summary": "Dans ses résultats du semestre clos le 30 septembre 2026, Airtel Africa indique que le chiffre d’affaires du mobile money au Nigeria, porté par SmartCash PSB, est passé de 4 à 10 millions de dollars (+176,4 % en devises courantes, +141,7 % à taux constants) et que sa clientèle a progressé de 110,9 %, à 4,2 millions. Chez MTN Nigeria, MoMo PSB revendique 3,2 millions d’utilisateurs actifs mensuels fin septembre (+11,6 % sur un an) et 43,8 milliards de nairas de soldes clients, tandis que les reve",
+      "content": {
+        "title": "Nigeria : SmartCash (Airtel) double ses clients à 4,2 millions, MoMo PSB (MTN) compte 3,2 millions d’actifs mensuels",
+        "subtitle": "",
+        "desc": "Dans ses résultats du semestre clos le 30 septembre 2026, Airtel Africa indique que le chiffre d’affaires du mobile money au Nigeria, porté par SmartCash PSB, est passé de 4 à 10 millions de dollars (+176,4 % en devises courantes, +141,7 % à taux constants) et que sa clientèle a progressé de 110,9 %, à 4,2 millions. Chez MTN Nigeria, MoMo PSB revendique 3,2 millions d’utilisateurs actifs mensuels fin septembre (+11,6 % sur un an) et 43,8 milliards de nairas de soldes clients, tandis que les revenus fintech du groupe ont reculé de 25,9 % sur neuf mois. Les deux banques de services de paiement restent très loin d’OPay, de Moniepoint et de PalmPay. SmartCash : 10 millions de dollars de revenus et 4,2 millions de clients sur le semestre Dans ses résultats du semestre clos le 30 septembre 2026, publiés le 30 octobre, Airtel Africa indique que le chiffre d’affaires du mobile money au Nigeria est passé de 4 à 10 millions de dollars. La presse nigériane rattache cette ligne à SmartCash Payment",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-SmartCash-Airtel-double-ses-clients-a-42-millions-MoMo-PSB-MTN-compte-32-millions-d-actifs-mensuels_a2626.html",
+      "q": [
+        "africa",
+        "nigeria",
+        "fintech",
+        "data",
+        "digital",
+        "mobile"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99014542-69210626.jpg?v=1797321496"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T08:55:00Z",
+      "updated_at": "2026-12-15T11:55:14+00:00",
+      "id": 1452
+    },
+    {
+      "title": "Côte d’Ivoire : Meta ouvre de nouvelles perspectives aux créateurs de contenus",
+      "slug": "cote-divoire-meta-ouvre-de-nouvelles-perspectives-aux-createurs-de-contenus",
+      "is_active": false,
+      "summary": "Written by: Samira Njoya L’économie africaine de la création numérique était estimée à 5,1 milliards de dollars en 2025 selon les projections du cabinet d’analyse Coherent Market Insights. L’ouverture des outils de rémunération de Meta pourrait permettre aux producteurs ivoiriens de mieux tirer profit de leurs audiences. La Côte d’Ivoire cherche à mieux rémunérer les producteurs de contenus qui alimentent les plateformes numériques. L’accord en préparation avec Meta, attendu au début de 2027, do",
+      "content": {
+        "title": "Côte d’Ivoire : Meta ouvre de nouvelles perspectives aux créateurs de contenus",
+        "subtitle": "",
+        "desc": "Written by: Samira Njoya L’économie africaine de la création numérique était estimée à 5,1 milliards de dollars en 2025 selon les projections du cabinet d’analyse Coherent Market Insights. L’ouverture des outils de rémunération de Meta pourrait permettre aux producteurs ivoiriens de mieux tirer profit de leurs audiences. La Côte d’Ivoire cherche à mieux rémunérer les producteurs de contenus qui alimentent les plateformes numériques. L’accord en préparation avec Meta, attendu au début de 2027, doit leur ouvrir l’accès aux revenus générés par leurs publications sur Facebook et Instagram. Pour les autorités, il s’agit aussi de structurer une activité qui gagne en visibilité, mais dont le poids économique reste encore difficile à mesurer. La convention avec Meta est en cours de finalisation, a annoncé le mercredi 9 décembre la ministre de la Culture et de la Francophonie, Françoise Remarck, devant les sénateurs à Yamoussoukro. Le projet est le résultat de démarches engagées depuis plusieur",
+        "sections": []
+      },
+      "author_name": "Samira Njoya",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "EADMIN",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-meta-ouvre-de-nouvelles-perspectives-aux-createurs-de-contenus",
+      "q": [
+        "africa",
+        "afrique",
+        "abidjan"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/ee9cf426f3a66d073836f01605d97213_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T10:00:24Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1453
+    },
+    {
+      "title": "RDC : fibre optique, 5G, IA… Félix Tshisekedi précise ses ambitions numériques",
+      "slug": "rdc-fibre-optique-5g-ia-felix-tshisekedi-precise-ses-ambitions-numeriques",
+      "is_active": false,
+      "summary": "Written by: Samira Njoya Malgré une progression de la téléphonie mobile, l’accès à Internet reste limité en RDC. Kinshasa mise entre autres sur l’extension du réseau de fibre optique et le développement de nouveaux services numériques pour élargir les usages dans le pays. Le président de la République démocratique du Congo (RDC), Félix Tshisekedi (photo), a présenté le lundi 14 décembre plusieurs orientations pour accélérer la transformation numérique du pays, avec des annonces sur la fibre opti",
+      "content": {
+        "title": "RDC : fibre optique, 5G, IA… Félix Tshisekedi précise ses ambitions numériques",
+        "subtitle": "",
+        "desc": "Written by: Samira Njoya Malgré une progression de la téléphonie mobile, l’accès à Internet reste limité en RDC. Kinshasa mise entre autres sur l’extension du réseau de fibre optique et le développement de nouveaux services numériques pour élargir les usages dans le pays. Le président de la République démocratique du Congo (RDC), Félix Tshisekedi (photo), a présenté le lundi 14 décembre plusieurs orientations pour accélérer la transformation numérique du pays, avec des annonces sur la fibre optique, la 5G et l’intelligence artificielle. Devant les deux chambres du Parlement réunies en Congrès, il a notamment évoqué le déploiement de plus de 11 000 km de fibre, la préparation de l’introduction commerciale de la 5G et le développement d’applications d’IA adaptées aux besoins de la population. La fibre optique pour élargir l’accès aux services numériques Le déploiement annoncé s’appuie sur le Projet de transformation numérique, soutenu par la Banque mondiale et l’Agence française de dével",
+        "sections": []
+      },
+      "author_name": "Samira Njoya",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "EADMIN",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/tech/rdc-fibre-optique-5g-ia-felix-tshisekedi-precise-ses-ambitions-numeriques",
+      "q": [
+        "mobile",
+        "internet"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/2efa661eef1c23fda1fed22b9eaf2add_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T07:43:29Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1454
+    },
+    {
+      "title": "Google et le Nigeria lancent 100 000 bourses tech via le programme 3MTT",
+      "slug": "google-et-le-nigeria-lancent-100-000-bourses-tech-via-le-programme-3mtt",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Le gouvernement nigérian et Google annoncent 100 000 bourses de certificats professionnels sur Coursera intégrées au programme 3MTT dès janvier 2027, à l'approche de la cinquième cohorte. Ouverte dans les 36 États et à Abuja sans prérequis technique ni diplôme, l'initiative inclut aussi des formations IA pour les formateurs via Google for Education. Lire aussi: TEDx Cotonou 2026 réunira les acteurs de la tech et de l'innovation au Bénin ce samedi 19 décembre",
+      "content": {
+        "title": "Google et le Nigeria lancent 100 000 bourses tech via le programme 3MTT",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Le gouvernement nigérian et Google annoncent 100 000 bourses de certificats professionnels sur Coursera intégrées au programme 3MTT dès janvier 2027, à l'approche de la cinquième cohorte. Ouverte dans les 36 États et à Abuja sans prérequis technique ni diplôme, l'initiative inclut aussi des formations IA pour les formateurs via Google for Education. Lire aussi: TEDx Cotonou 2026 réunira les acteurs de la tech et de l'innovation au Bénin ce samedi 19 décembre",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/google-et-le-nigeria-lancent-100-000-bourses-tech-via-le-programme-3mtt",
+      "q": [
+        "nigeria",
+        "tech",
+        "innovation"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/a37ec280234debd6ac1f1855121caf51_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T07:40:54Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1455
+    },
+    {
+      "title": "Le nigérian HoganHost rachète l'hébergeur TellerHost après ZuumHost",
+      "slug": "le-nigerian-hoganhost-rachete-l-hebergeur-tellerhost-apres-zuumhost",
+      "is_active": false,
+      "summary": "Written by: La Rédaction L'hébergeur web nigérian HoganHost acquiert TellerHost (Telerra Cloud Services), début décembre, pour renforcer ses services d'hébergement et de noms de domaine, après le rachat de ZuumHost en avril 2026. TellerHost conserve sa marque et opère de façon autonome avec le soutien technique de HoganHost, Joseph Hogan devenant président du conseil et Atim Hogan vice-présidente. Lire aussi: Le cabinet nigérian WYZE lance la plateforme RH intégrée WYZE HR",
+      "content": {
+        "title": "Le nigérian HoganHost rachète l'hébergeur TellerHost après ZuumHost",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction L'hébergeur web nigérian HoganHost acquiert TellerHost (Telerra Cloud Services), début décembre, pour renforcer ses services d'hébergement et de noms de domaine, après le rachat de ZuumHost en avril 2026. TellerHost conserve sa marque et opère de façon autonome avec le soutien technique de HoganHost, Joseph Hogan devenant président du conseil et Atim Hogan vice-présidente. Lire aussi: Le cabinet nigérian WYZE lance la plateforme RH intégrée WYZE HR",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/le-nigerian-hoganhost-rachete-lhebergeur-tellerhost-apres-zuumhost",
+      "q": [
+        "cloud"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/a7ca7f74c49b4ef9a36611d0a7a9ccda_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T07:39:44Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1456
+    },
+    {
+      "title": "L'éthiopienne Yasu Express lève 1,2 million $ pour la logistique urbaine",
+      "slug": "l-ethiopienne-yasu-express-leve-1-2-million-pour-la-logistique-urbaine",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La start-up éthiopienne Yasu Express lève 1,2 million de dollars pour développer la logistique du dernier kilomètre dédiée aux vendeurs en ligne, notamment sur TikTok et Telegram, à commencer par Addis-Abeba. Opérant exclusivement avec des motos électriques et le paiement mobile telebirr à la livraison, l'entreprise vise 3 000 commandes quotidiennes et 300 livreurs partenaires d'ici 18 mois. Lire aussi: Le sud-africain MoneyBadger lance un service de règlement en bitcoin",
+      "content": {
+        "title": "L'éthiopienne Yasu Express lève 1,2 million $ pour la logistique urbaine",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La start-up éthiopienne Yasu Express lève 1,2 million de dollars pour développer la logistique du dernier kilomètre dédiée aux vendeurs en ligne, notamment sur TikTok et Telegram, à commencer par Addis-Abeba. Opérant exclusivement avec des motos électriques et le paiement mobile telebirr à la livraison, l'entreprise vise 3 000 commandes quotidiennes et 300 livreurs partenaires d'ici 18 mois. Lire aussi: Le sud-africain MoneyBadger lance un service de règlement en bitcoin",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/lethiopienne-yasu-express-leve-1-2-million-pour-la-logistique-urbaine",
+      "q": [
+        "mobile"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/ed5c2b77580da0e69c46fcdf04c82840_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T07:27:51Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1457
+    },
+    {
+      "title": "NALA rachète l'établissement britannique Mon Remit pour ses paiements",
+      "slug": "nala-rachete-l-etablissement-britannique-mon-remit-pour-ses-paiements",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La fintech NALA, fondée en Tanzanie, annonce l'acquisition de Mon Remit Limited, établissement de paiement agréé par la FCA britannique, après validation du changement de contrôle en octobre 2026. Cette opération porte à 17 le nombre de régulateurs et banques centrales ayant accordé licences ou agréments à NALA, renforçant sa base réglementaire au Royaume-Uni et ses corridors vers l'Asie. Lire aussi: Threads permet aux utilisateurs de créer une liste d'amis proches limit",
+      "content": {
+        "title": "NALA rachète l'établissement britannique Mon Remit pour ses paiements",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La fintech NALA, fondée en Tanzanie, annonce l'acquisition de Mon Remit Limited, établissement de paiement agréé par la FCA britannique, après validation du changement de contrôle en octobre 2026. Cette opération porte à 17 le nombre de régulateurs et banques centrales ayant accordé licences ou agréments à NALA, renforçant sa base réglementaire au Royaume-Uni et ses corridors vers l'Asie. Lire aussi: Threads permet aux utilisateurs de créer une liste d'amis proches limitée à 50 personnes",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/nala-rachete-letablissement-britannique-mon-remit-pour-ses-paiements",
+      "q": [
+        "fintech"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/5673f5003ee9a2f39e5c46286dca8a4d_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T07:26:15Z",
+      "updated_at": "2026-12-15T11:55:15+00:00",
+      "id": 1458
+    },
+    {
+      "title": "Why hurdle rates, European waterfalls are “albatrosses” for African VC",
+      "slug": "why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc",
+      "is_active": false,
+      "summary": "The fund structures used by African VC investors are misaligning incentives between fund managers and their backers, and need an overhaul, according to Launch Africa Ventures founder and managing director Zachariah George. Speaking at the Africa Early Stage Investor Summit (AESIS) in Cape Town last month, George said the standard model used by VC funds [...] The post Why hurdle rates, European waterfalls are “albatrosses” for African VC appeared first on Disrupt Africa .",
+      "content": {
+        "title": "Why hurdle rates, European waterfalls are “albatrosses” for African VC",
+        "subtitle": "",
+        "desc": "The fund structures used by African VC investors are misaligning incentives between fund managers and their backers, and need an overhaul, according to Launch Africa Ventures founder and managing director Zachariah George. Speaking at the Africa Early Stage Investor Summit (AESIS) in Cape Town last month, George said the standard model used by VC funds [...] The post Why hurdle rates, European waterfalls are “albatrosses” for African VC appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "Events",
+        "Features",
+        "North Africa",
+        "Southern Africa",
+        "West Africa",
+        "AESIS",
+        "African VC",
+        "featured",
+        "Launch Africa",
+        "Zach George",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/15/why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc",
+      "q": [
+        "africa",
+        "african"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T09:00:40Z",
+      "updated_at": "2026-12-15T11:55:16+00:00",
+      "id": 1459
+    },
+    {
+      "title": "SA’s Mama Money, Capitec cross-border payments partnership tops 100k transactions",
+      "slug": "sas-mama-money-capitec-cross-border-payments-partnership-tops-100k-transactions",
+      "is_active": false,
+      "summary": "South African bank Capitec and remittance fintech Mama Money have processed more than 100,000 transactions through a partnership that lets Capitec clients send money across borders from within the bank’s app. Mama Money is a South African fintech that helps migrant and low-income workers send money home, and save and spend safely, through a single [...] The post SA’s Mama Money, Capitec cross-border payments partnership tops 100k transactions appeared first on Disrupt Africa .",
+      "content": {
+        "title": "SA’s Mama Money, Capitec cross-border payments partnership tops 100k transactions",
+        "subtitle": "",
+        "desc": "South African bank Capitec and remittance fintech Mama Money have processed more than 100,000 transactions through a partnership that lets Capitec clients send money across borders from within the bank’s app. Mama Money is a South African fintech that helps migrant and low-income workers send money home, and save and spend safely, through a single [...] The post SA’s Mama Money, Capitec cross-border payments partnership tops 100k transactions appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "Southern Africa",
+        "Startups",
+        "Capitec",
+        "featured",
+        "Mama Money",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/15/sas-mama-money-capitec-cross-border-payments-partnership-tops-100k-transactions",
+      "q": [
+        "africa",
+        "african",
+        "fintech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T08:00:29Z",
+      "updated_at": "2026-12-15T11:55:16+00:00",
+      "id": 1460
+    },
+    {
+      "title": "Early-stage VCs must “pass the baton” or lose the race",
+      "slug": "early-stage-vcs-must-pass-the-baton-or-lose-the-race",
+      "is_active": false,
+      "summary": "African early-stage VC funds need to generate liquidity at every stage of a startup’s journey rather than waiting 15 years for an IPO or trade sale, according to Launch Africa Ventures co-founder and managing partner Zachariah George. Speaking at SuperReturn Africa 2026 in Cape Town recently, George was responding to moderator Payel Farasat, who argued [...] The post Early-stage VCs must “pass the baton” or lose the race appeared first on Disrupt Africa .",
+      "content": {
+        "title": "Early-stage VCs must “pass the baton” or lose the race",
+        "subtitle": "",
+        "desc": "African early-stage VC funds need to generate liquidity at every stage of a startup’s journey rather than waiting 15 years for an IPO or trade sale, according to Launch Africa Ventures co-founder and managing partner Zachariah George. Speaking at SuperReturn Africa 2026 in Cape Town recently, George was responding to moderator Payel Farasat, who argued [...] The post Early-stage VCs must “pass the baton” or lose the race appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "Events",
+        "Features",
+        "North Africa",
+        "Southern Africa",
+        "West Africa",
+        "featured",
+        "Launch Africa Ventures",
+        "SuperReturn",
+        "Zachariah George",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/15/early-stage-vcs-must-pass-the-baton-or-lose-the-race",
+      "q": [
+        "africa",
+        "african",
+        "startup"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T06:00:04Z",
+      "updated_at": "2026-12-15T11:55:16+00:00",
+      "id": 1461
+    },
+    {
+      "title": "How Opeyemi Kayode moved from Building Construction to KPMG Nigeria and the NHS to AWS data centre finance",
+      "slug": "how-opeyemi-kayode-moved-from-building-construction-to-kpmg-nigeria-and-the-nhs-to-aws-data-centre-finance",
+      "is_active": false,
+      "summary": "Opeyemi Kayode studied building, practised construction for about two years and knew nothing about audit, finance or risk…",
+      "content": {
+        "title": "How Opeyemi Kayode moved from Building Construction to KPMG Nigeria and the NHS to AWS data centre finance",
+        "subtitle": "",
+        "desc": "Opeyemi Kayode studied building, practised construction for about two years and knew nothing about audit, finance or risk…",
+        "sections": []
+      },
+      "author_name": "Blessed Frank",
+      "author_username": null,
+      "tags": [
+        "Interview",
+        "Technext"
+      ],
+      "link": "https://technext24.com/interview/opeyemi-kayode-construction-kpmg-nhs-aws",
+      "q": [
+        "nigeria",
+        "data"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Gemini_Generated_Image_hajmr9hajmr9hajm.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T09:09:15Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1462
+    },
+    {
+      "title": "The cost of keeping Nigeria connected",
+      "slug": "the-cost-of-keeping-nigeria-connected",
+      "is_active": false,
+      "summary": "",
+      "content": {
+        "title": "The cost of keeping Nigeria connected",
+        "subtitle": "",
+        "desc": "",
+        "sections": []
+      },
+      "author_name": "Arinola Moses",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "Technext"
+      ],
+      "link": "https://technext24.com/newsletters/the-cost-of-keeping-nigeria-connected",
+      "q": [
+        "nigeria"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T08:10:22Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1463
+    },
+    {
+      "title": "FG, Google offer 100,000 fully funded tech training scholarships to Nigerians through 3MTT",
+      "slug": "fg-google-offer-100-000-fully-funded-tech-training-scholarships-to-nigerians-through-3mtt",
+      "is_active": false,
+      "summary": "The Federal Government has teamed up with Google to provide 100,000 fully funded career certificate scholarships to Nigerians…",
+      "content": {
+        "title": "FG, Google offer 100,000 fully funded tech training scholarships to Nigerians through 3MTT",
+        "subtitle": "",
+        "desc": "The Federal Government has teamed up with Google to provide 100,000 fully funded career certificate scholarships to Nigerians…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/fg-google-offer-free-tech-training",
+      "q": [
+        "tech"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/09/Untitled-design-79.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T19:05:12Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1464
+    },
+    {
+      "title": "Bank of Uganda says ABC Bank Kenya’s receivership does not affect its Ugandan subsidiary",
+      "slug": "bank-of-uganda-says-abc-bank-kenyas-receivership-does-not-affect-its-ugandan-subsidiary",
+      "is_active": false,
+      "summary": "The Bank of Uganda has assured customers of ABC Capital Bank (U) Limited that its operations remain unaffected…",
+      "content": {
+        "title": "Bank of Uganda says ABC Bank Kenya’s receivership does not affect its Ugandan subsidiary",
+        "subtitle": "",
+        "desc": "The Bank of Uganda has assured customers of ABC Capital Bank (U) Limited that its operations remain unaffected…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/abc-bank-uganda-operations-remain-normal",
+      "q": [
+        "kenya",
+        "uganda"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-39.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T16:03:12Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1465
+    },
+    {
+      "title": "Gridless, Btrust, 256 Foundation & Block to Establish an Open-Source Bitcoin Mining Lab in Nairobi",
+      "slug": "gridless-btrust-256-foundation-block-to-establish-an-open-source-bitcoin-mining-lab-in-nairobi",
+      "is_active": false,
+      "summary": "Gridless, the renewable-energy and Bitcoin mining firm, is joining Btrust, the 256 Foundation and Block’s Proto team to establish an open-source Bitcoin mining laboratory in Nairobi, targeting one of the industry’s most closely guarded areas: the hardware and software used to mine Bitcoin. The NODE Open Bitcoin Mining Lab will operate from Node NBO, a […] The post Gridless, Btrust, 256 Foundation & Block to Establish an Open-Source Bitcoin Mining Lab in Nairobi appeared first on TechMoran .",
+      "content": {
+        "title": "Gridless, Btrust, 256 Foundation & Block to Establish an Open-Source Bitcoin Mining Lab in Nairobi",
+        "subtitle": "",
+        "desc": "Gridless, the renewable-energy and Bitcoin mining firm, is joining Btrust, the 256 Foundation and Block’s Proto team to establish an open-source Bitcoin mining laboratory in Nairobi, targeting one of the industry’s most closely guarded areas: the hardware and software used to mine Bitcoin. The NODE Open Bitcoin Mining Lab will operate from Node NBO, a […] The post Gridless, Btrust, 256 Foundation & Block to Establish an Open-Source Bitcoin Mining Lab in Nairobi appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "Erik Hersman",
+        "Kenya",
+        "Nairobi",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/gridless-btrust-256-foundation-block-to-establish-an-open-source-bitcoin-mining-lab-in-nairobi",
+      "q": [
+        "nairobi",
+        "software"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T11:46:22Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1466
+    },
+    {
+      "title": "Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft",
+      "slug": "kenya-airways-investigates-cyber-incident-after-ransomware-group-claims-244gb-data-theft",
+      "is_active": false,
+      "summary": "Kenya Airways is investigating unauthorised activity on one of its internal technology platforms after the ransomware group Everest claimed to have accessed and stolen more than 244GB of data from the national carrier, raising concerns about the security of sensitive operational and corporate information. The group claims the alleged breach involved 244.33GB of data comprising […] The post Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft appeared first on ",
+      "content": {
+        "title": "Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft",
+        "subtitle": "",
+        "desc": "Kenya Airways is investigating unauthorised activity on one of its internal technology platforms after the ransomware group Everest claimed to have accessed and stolen more than 244GB of data from the national carrier, raising concerns about the security of sensitive operational and corporate information. The group claims the alleged breach involved 244.33GB of data comprising […] The post Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/kenya-airways-investigates-cyber-incident-after-ransomware-group-claims-244gb-data-theft",
+      "q": [
+        "kenya",
+        "technology",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T11:39:38Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1467
+    },
+    {
+      "title": "Nigeria, Google Launch 100,000 Digital Skills Scholarships Under 3MTT Programme",
+      "slug": "nigeria-google-launch-100-000-digital-skills-scholarships-under-3mtt-programme",
+      "is_active": false,
+      "summary": "Nigeria’s Federal Government and Google are offering 100,000 fully funded digital skills scholarships to Nigerians, expanding a national technology training programme aimed at preparing young people for jobs in the digital economy. The scholarships will be delivered under the government’s 3 Million Technical Talent (3MTT) programme, which is entering its fifth cohort, through a partnership […] The post Nigeria, Google Launch 100,000 Digital Skills Scholarships Under 3MTT Programme appeared first",
+      "content": {
+        "title": "Nigeria, Google Launch 100,000 Digital Skills Scholarships Under 3MTT Programme",
+        "subtitle": "",
+        "desc": "Nigeria’s Federal Government and Google are offering 100,000 fully funded digital skills scholarships to Nigerians, expanding a national technology training programme aimed at preparing young people for jobs in the digital economy. The scholarships will be delivered under the government’s 3 Million Technical Talent (3MTT) programme, which is entering its fifth cohort, through a partnership […] The post Nigeria, Google Launch 100,000 Digital Skills Scholarships Under 3MTT Programme appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/nigeria-google-launch-100000-digital-skills-scholarships-under-3mtt-programme",
+      "q": [
+        "nigeria",
+        "technology",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T11:32:55Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1468
+    },
+    {
+      "title": "The age of the “Gentlemen” attacker: Why countering ransomware demands a new defence playbook",
+      "slug": "the-age-of-the-gentlemen-attacker-why-countering-ransomware-demands-a-new-defence-playbook",
+      "is_active": false,
+      "summary": "Ransomware is a constant threat in today’s landscape. According to the Kaspersky Security Network, in 2025 Latin America had the highest share of organisations with ransomware attacks detected (8.13%), followed by the Asia-Pacific region (7.89%), Africa (7.62%), the Middle East (7.27%), the Commonwealth of Independent States (CIS, 5.91%) and Europe (3.82%). However, the statistics on […] The post The age of the “Gentlemen” attacker: Why countering ransomware demands a new defence playbook appear",
+      "content": {
+        "title": "The age of the “Gentlemen” attacker: Why countering ransomware demands a new defence playbook",
+        "subtitle": "",
+        "desc": "Ransomware is a constant threat in today’s landscape. According to the Kaspersky Security Network, in 2025 Latin America had the highest share of organisations with ransomware attacks detected (8.13%), followed by the Asia-Pacific region (7.89%), Africa (7.62%), the Middle East (7.27%), the Commonwealth of Independent States (CIS, 5.91%) and Europe (3.82%). However, the statistics on […] The post The age of the “Gentlemen” attacker: Why countering ransomware demands a new defence playbook appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Brand Voice",
+      "author_username": null,
+      "tags": [
+        "Brand Voice",
+        "Kaspersky",
+        "Ransomware",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/the-age-of-the-gentlemen-attacker-why-countering-ransomware-demands-a-new-defence-playbook",
+      "q": [
+        "africa"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T11:25:10Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1469
+    },
+    {
+      "title": "Nigeria Opens Virtual Asset Office as CBN Tightens Oversight of Digital Assets",
+      "slug": "nigeria-opens-virtual-asset-office-as-cbn-tightens-oversight-of-digital-assets",
+      "is_active": false,
+      "summary": "Nigeria has opened a dedicated office to coordinate oversight of virtual assets, strengthening cooperation among financial regulators as the country moves to establish a more structured framework for cryptocurrency and other digital financial services. Central Bank of Nigeria Governor Olayemi Cardoso inaugurated the Nigeria Virtual Asset Office (VAO) on December 11, establishing the facility as […] The post Nigeria Opens Virtual Asset Office as CBN Tightens Oversight of Digital Assets appeared f",
+      "content": {
+        "title": "Nigeria Opens Virtual Asset Office as CBN Tightens Oversight of Digital Assets",
+        "subtitle": "",
+        "desc": "Nigeria has opened a dedicated office to coordinate oversight of virtual assets, strengthening cooperation among financial regulators as the country moves to establish a more structured framework for cryptocurrency and other digital financial services. Central Bank of Nigeria Governor Olayemi Cardoso inaugurated the Nigeria Virtual Asset Office (VAO) on December 11, establishing the facility as […] The post Nigeria Opens Virtual Asset Office as CBN Tightens Oversight of Digital Assets appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/nigeria-opens-virtual-asset-office-as-cbn-tightens-oversight-of-digital-assets",
+      "q": [
+        "nigeria",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T10:23:44Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1470
+    },
+    {
+      "title": "Shekel Mobility Secures $40 Million to Expand Car Dealer Financing in Kenya and Nigeria",
+      "slug": "shekel-mobility-secures-40-million-to-expand-car-dealer-financing-in-kenya-and-nigeria",
+      "is_active": false,
+      "summary": "Shekel Mobility has secured $40 million in financing facilities to expand working capital for automotive dealerships in Kenya and Nigeria, as the Y Combinator-backed startup seeks to address one of the used-car industry’s biggest constraints: access to capital for vehicle inventory. The financing package combines a $20 million forward-flow receivables purchase facility from US-based private […] The post Shekel Mobility Secures $40 Million to Expand Car Dealer Financing in Kenya and Nigeria appea",
+      "content": {
+        "title": "Shekel Mobility Secures $40 Million to Expand Car Dealer Financing in Kenya and Nigeria",
+        "subtitle": "",
+        "desc": "Shekel Mobility has secured $40 million in financing facilities to expand working capital for automotive dealerships in Kenya and Nigeria, as the Y Combinator-backed startup seeks to address one of the used-car industry’s biggest constraints: access to capital for vehicle inventory. The financing package combines a $20 million forward-flow receivables purchase facility from US-based private […] The post Shekel Mobility Secures $40 Million to Expand Car Dealer Financing in Kenya and Nigeria appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Sam Wakoba",
+      "author_username": null,
+      "tags": [
+        "Startups",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/shekel-mobility-secures-40-million-to-expand-car-dealer-financing-in-kenya-and-nigeria",
+      "q": [
+        "nigeria",
+        "kenya",
+        "startup"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T09:51:53Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1471
+    },
+    {
+      "title": "Strive Masiyiwa Turns Yamurai AI Into Free Maths and Science Tutor for Seven African Languages",
+      "slug": "strive-masiyiwa-turns-yamurai-ai-into-free-maths-and-science-tutor-for-seven-african-languages",
+      "is_active": false,
+      "summary": "Zimbabwean billionaire Strive Masiyiwa is backing the development of an artificial intelligence-powered education platform that will teach mathematics and science in African languages, starting with Shona and Ndebele in Zimbabwe, as his Cassava AI business looks to expand access to digital learning across the continent. The platform, called Yamurai, is being developed by a team […] The post Strive Masiyiwa Turns Yamurai AI Into Free Maths and Science Tutor for Seven African Languages appeared fi",
+      "content": {
+        "title": "Strive Masiyiwa Turns Yamurai AI Into Free Maths and Science Tutor for Seven African Languages",
+        "subtitle": "",
+        "desc": "Zimbabwean billionaire Strive Masiyiwa is backing the development of an artificial intelligence-powered education platform that will teach mathematics and science in African languages, starting with Shona and Ndebele in Zimbabwe, as his Cassava AI business looks to expand access to digital learning across the continent. The platform, called Yamurai, is being developed by a team […] The post Strive Masiyiwa Turns Yamurai AI Into Free Maths and Science Tutor for Seven African Languages appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Sam Wakoba",
+      "author_username": null,
+      "tags": [
+        "AI",
+        "Tech",
+        "Strive Masiyiwa",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/strive-masiyiwa-turns-yamurai-ai-into-free-maths-and-science-tutor-for-seven-african-languages",
+      "q": [
+        "african",
+        "development",
+        "artificial intelligence",
+        "ai",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T09:35:46Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1472
+    },
+    {
+      "title": "MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort",
+      "slug": "mest-africa-invests-300-000-in-three-ai-startups-after-first-accelerator-cohort",
+      "is_active": false,
+      "summary": "MEST Africa has awarded $300,000 in pre-seed funding to three startups developing artificial intelligence solutions for healthcare, developer infrastructure and African-language technology, marking the completion of its inaugural AI Startup Program. The Meltwater Entrepreneurial School of Technology (MEST) selected Omaya Care, Rodium AI and Afriklang from seven ventures that advanced to the incubation stage of […] The post MEST Africa Invests $300,000 in Three AI Startups After First Accelerator",
+      "content": {
+        "title": "MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort",
+        "subtitle": "",
+        "desc": "MEST Africa has awarded $300,000 in pre-seed funding to three startups developing artificial intelligence solutions for healthcare, developer infrastructure and African-language technology, marking the completion of its inaugural AI Startup Program. The Meltwater Entrepreneurial School of Technology (MEST) selected Omaya Care, Rodium AI and Afriklang from seven ventures that advanced to the incubation stage of […] The post MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Startups",
+        "Tech",
+        "AI",
+        "MEST Africa",
+        "startups",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/15/mest-africa-invests-300000-in-three-ai-startups-after-first-accelerator-cohort",
+      "q": [
+        "africa",
+        "african",
+        "technology",
+        "startup",
+        "developer",
+        "artificial intelligence",
+        "ai"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-15T09:25:53Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1473
+    },
+    {
+      "title": "A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN",
+      "slug": "a-cameroonian-claims-he-trademarked-mobile-money-and-now-wants-4-billion-from-mtn",
+      "is_active": false,
+      "summary": "A Cameroonian entrepreneur running a little-known Irish-registered consultancy is seeking more than €4 billion from MTN Group, claiming that the telco giant has infringed his company’s trademark. Cédric Atangana, chairman of AC Shining Stars Management Ltd (ACS), says the company owns the registered MOBILE MONEY trademark and exclusive rights to the words “MOBILE MONEY” across […] The post A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN appeared first on Tech",
+      "content": {
+        "title": "A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN",
+        "subtitle": "",
+        "desc": "A Cameroonian entrepreneur running a little-known Irish-registered consultancy is seeking more than €4 billion from MTN Group, claiming that the telco giant has infringed his company’s trademark. Cédric Atangana, chairman of AC Shining Stars Management Ltd (ACS), says the company owns the registered MOBILE MONEY trademark and exclusive rights to the words “MOBILE MONEY” across […] The post A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "James Musoba",
+      "author_username": null,
+      "tags": [
+        "Business",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/14/a-cameroonian-claims-he-trademarked-mobile-money-and-now-wants-e4-billion-from-mtn",
+      "q": [
+        "mobile"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T15:46:49Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1474
+    },
+    {
+      "title": "Kenya Places ABC Bank Under Receivership After Liquidity Crisis",
+      "slug": "kenya-places-abc-bank-under-receivership-after-liquidity-crisis",
+      "is_active": false,
+      "summary": "Kenya’s central bank has appointed the Kenya Deposit Insurance Corporation as receiver for African Banking Corporation Limited (ABC Bank) for an initial 12 months after sustained deposit withdrawals and rising bad loans left the lender unable to meet its financial obligations. The Central Bank of Kenya (CBK) has placed African Banking Corporation Limited (ABC Bank) […] The post Kenya Places ABC Bank Under Receivership After Liquidity Crisis appeared first on TechMoran .",
+      "content": {
+        "title": "Kenya Places ABC Bank Under Receivership After Liquidity Crisis",
+        "subtitle": "",
+        "desc": "Kenya’s central bank has appointed the Kenya Deposit Insurance Corporation as receiver for African Banking Corporation Limited (ABC Bank) for an initial 12 months after sustained deposit withdrawals and rising bad loans left the lender unable to meet its financial obligations. The Central Bank of Kenya (CBK) has placed African Banking Corporation Limited (ABC Bank) […] The post Kenya Places ABC Bank Under Receivership After Liquidity Crisis appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "James Musoba",
+      "author_username": null,
+      "tags": [
+        "Business",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/14/kenya-places-abc-bank-under-receivership-after-liquidity-crisis",
+      "q": [
+        "african",
+        "kenya"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T15:18:52Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1475
+    },
+    {
+      "title": "KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS",
+      "slug": "kra-in-talks-with-safaricom-airtel-and-banks-to-link-m-pesa-payments-to-etims",
+      "is_active": false,
+      "summary": "Kenya Revenue Authority is negotiating with telecommunications companies and banks to integrate merchant payment platforms with its electronic invoicing system, as it reviews KSh1.6 trillion in business expense claims submitted without eTIMS invoices. The Kenya Revenue Authority (KRA) is in advanced discussions with Safaricom, Airtel and commercial banks to connect its electronic Tax Invoice Management […] The post KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS ap",
+      "content": {
+        "title": "KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS",
+        "subtitle": "",
+        "desc": "Kenya Revenue Authority is negotiating with telecommunications companies and banks to integrate merchant payment platforms with its electronic invoicing system, as it reviews KSh1.6 trillion in business expense claims submitted without eTIMS invoices. The Kenya Revenue Authority (KRA) is in advanced discussions with Safaricom, Airtel and commercial banks to connect its electronic Tax Invoice Management […] The post KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "James Musoba",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/14/kra-in-talks-with-safaricom-airtel-and-banks-to-link-m-pesa-payments-to-etims",
+      "q": [
+        "kenya"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T15:09:55Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1476
+    },
+    {
+      "title": "Samsung, Watu Expand TV Financing in Kenya With Mini LED Models",
+      "slug": "samsung-watu-expand-tv-financing-in-kenya-with-mini-led-models",
+      "is_active": false,
+      "summary": "Samsung Electronics East Africa and asset financing company Watu have expanded their television financing partnership in Kenya with the introduction of Samsung Mini LED models, giving consumers access to larger screens through daily instalment payments. The expanded offering adds Samsung’s Mini LED televisions to the existing range of Smart LED and Crystal UHD models available […] The post Samsung, Watu Expand TV Financing in Kenya With Mini LED Models appeared first on TechMoran .",
+      "content": {
+        "title": "Samsung, Watu Expand TV Financing in Kenya With Mini LED Models",
+        "subtitle": "",
+        "desc": "Samsung Electronics East Africa and asset financing company Watu have expanded their television financing partnership in Kenya with the introduction of Samsung Mini LED models, giving consumers access to larger screens through daily instalment payments. The expanded offering adds Samsung’s Mini LED televisions to the existing range of Smart LED and Crystal UHD models available […] The post Samsung, Watu Expand TV Financing in Kenya With Mini LED Models appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Ronald Bwire",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/14/samsung-watu-expand-tv-financing-in-kenya-with-mini-led-models",
+      "q": [
+        "africa",
+        "kenya"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-14T14:50:51Z",
+      "updated_at": "2026-12-15T11:55:17+00:00",
+      "id": 1477
+    },
+    {
+      "title": "Afrique du Sud : trois personnes tentent de faire libérer Kemi Seba par corruption",
+      "slug": "afrique-du-sud-trois-personnes-tentent-de-faire-liberer-kemi-seba-par-corruption",
+      "is_active": false,
+      "summary": "Trois personnes, dont deux avocats, ont été arrêtées en Afrique du Sud pour avoir tenté de faire libérer Kemi Seba et son fils, en recourant à de la corruption. Les individus auraient proposé jusqu'à 50.000 dollars américains.",
+      "content": {
+        "title": "Afrique du Sud : trois personnes tentent de faire libérer Kemi Seba par corruption",
+        "subtitle": "",
+        "desc": "Trois personnes, dont deux avocats, ont été arrêtées en Afrique du Sud pour avoir tenté de faire libérer Kemi Seba et son fils, en recourant à de la corruption. Les individus auraient proposé jusqu'à 50.000 dollars américains.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/15/afrique-du-sud-trois-personnes-tentent-de-faire-liberer-kemi-seba-par-corruption",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/50/13/640x360_cmsv2_220c2aed-1cc7-5549-b44c-bb71e2729ddd-10035013.jpg?1797325839"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T11:36:59Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1478
+    },
+    {
+      "title": "L'intelligence artificielle est-t-elle une menace pour les emplois en Afrique ?",
+      "slug": "l-intelligence-artificielle-est-t-elle-une-menace-pour-les-emplois-en-afrique",
+      "is_active": false,
+      "summary": "La question se pose à mesure que les outils d'IA générative se multiplient. Au Maroc, l'un des géants de l'externalisation assure que non",
+      "content": {
+        "title": "L'intelligence artificielle est-t-elle une menace pour les emplois en Afrique ?",
+        "subtitle": "",
+        "desc": "La question se pose à mesure que les outils d'IA générative se multiplient. Au Maroc, l'un des géants de l'externalisation assure que non",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Laetitia Lago Dregnounou)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/15/lintelligence-artificielle-est-t-elle-une-menace-pour-les-emplois-en-afrique",
+      "q": [
+        "afrique",
+        "maroc"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/50/55/640x360_cmsv2_88a95ad5-f00e-52a7-a597-8983d78bcfd6-10035055.jpg?1797327200"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T11:14:36Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1479
+    },
+    {
+      "title": "Le Ghana alourdit les peines d'emprisonnement pour les relations entre LGBT",
+      "slug": "le-ghana-alourdit-les-peines-d-emprisonnement-pour-les-relations-entre-lgbt",
+      "is_active": false,
+      "summary": "Un projet de loi anti-LGBTQ révisé, adopté par le Parlement lundi, alourdit la peine minimale d'emprisonnement pour les relations sexuelles entre personnes du même sexe de deux mois à deux ans.",
+      "content": {
+        "title": "Le Ghana alourdit les peines d'emprisonnement pour les relations entre LGBT",
+        "subtitle": "",
+        "desc": "Un projet de loi anti-LGBTQ révisé, adopté par le Parlement lundi, alourdit la peine minimale d'emprisonnement pour les relations sexuelles entre personnes du même sexe de deux mois à deux ans.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/15/ghana-le-parlement-durcit-les-sanctions-prevues-dans-un-projet-de-loi-anti-lgbtq",
+      "q": [
+        "ghana"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/48/29/640x360_cmsv2_84f846e2-215f-54e9-bdd8-600726f204e7-10034829.jpg?1797320956"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T11:25:39Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1480
+    },
+    {
+      "title": "Trump réunit les dirigeants du G20 et des patrons de la tech à un dîner de gala",
+      "slug": "trump-reunit-les-dirigeants-du-g20-et-des-patrons-de-la-tech-a-un-diner-de-gala",
+      "is_active": false,
+      "summary": "Les dirigeants mondiaux réunis pour le sommet du G20 se sont retrouvés ce lundi 14 décembre au domaine Mar-a-Lago de Donald Trump, à Palm Beach, le temps d’un banquet officiel et de la traditionnelle photo de famille.",
+      "content": {
+        "title": "Trump réunit les dirigeants du G20 et des patrons de la tech à un dîner de gala",
+        "subtitle": "",
+        "desc": "Les dirigeants mondiaux réunis pour le sommet du G20 se sont retrouvés ce lundi 14 décembre au domaine Mar-a-Lago de Donald Trump, à Palm Beach, le temps d’un banquet officiel et de la traditionnelle photo de famille.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Alexis Caraco)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/15/trump-reunit-les-dirigeants-du-g20-et-des-patrons-de-la-tech-a-un-diner-de-gala-a-mar-a-la",
+      "q": [
+        "tech"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/48/31/640x360_cmsv2_4c48a96a-5167-5227-89d1-0fed11fdda9e-10034831.jpg?1797322105"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T08:56:55Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1481
+    },
+    {
+      "title": "Football : l'ex-sélectionneur marocain Walid Regragui va entraîner Rennes",
+      "slug": "football-l-ex-selectionneur-marocain-walid-regragui-va-entrainer-rennes",
+      "is_active": false,
+      "summary": "L'ancien sélectionneur du Maroc, Walid Regragui a été nommé lundi entraîneur de Rennes, club français de Ligue 1.",
+      "content": {
+        "title": "Football : l'ex-sélectionneur marocain Walid Regragui va entraîner Rennes",
+        "subtitle": "",
+        "desc": "L'ancien sélectionneur du Maroc, Walid Regragui a été nommé lundi entraîneur de Rennes, club français de Ligue 1.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/14/football-walid-regragui-nomme-entraineur-de-rennes-club-de-ligue-1-francaise",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/42/77/640x360_cmsv2_9560d310-a12e-5cb7-84d3-ac795b3d5f00-10034277.jpg?1797269806"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T09:16:18Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1482
+    },
+    {
+      "title": "USA : l'Union Africaine déplore l'absence de l'Afrique du Sud au sommet du G20",
+      "slug": "usa-l-union-africaine-deplore-l-absence-de-l-afrique-du-sud-au-sommet-du-g20",
+      "is_active": false,
+      "summary": "L'absence de l'Afrique du Sud au sommet du G20 à Miami, aux États-Unis, alimente les débats. Le président de l'Union africaine a déploré cette absence lundi.",
+      "content": {
+        "title": "USA : l'Union Africaine déplore l'absence de l'Afrique du Sud au sommet du G20",
+        "subtitle": "",
+        "desc": "L'absence de l'Afrique du Sud au sommet du G20 à Miami, aux États-Unis, alimente les débats. Le président de l'Union africaine a déploré cette absence lundi.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/14/le-president-de-lua-deplore-labsence-de-lafrique-du-sud-au-sommet-du-g20-aux-usa",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/44/28/640x360_cmsv2_87b29861-b7a6-54db-bc6d-031f1a21fb83-10034428.jpg?1797276930"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T08:53:46Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1483
+    },
+    {
+      "title": "La CEDEAO tend la main à l'Alliance des Etats du Sahel [Africanews Today]",
+      "slug": "la-cedeao-tend-la-main-a-l-alliance-des-etats-du-sahel-africanews-today",
+      "is_active": false,
+      "summary": "Réunis dimanche 13 décembre à Abuja, au Nigeria, les dirigeants de la Communauté économique des États de l’Afrique de l’Ouest",
+      "content": {
+        "title": "La CEDEAO tend la main à l'Alliance des Etats du Sahel [Africanews Today]",
+        "subtitle": "",
+        "desc": "Réunis dimanche 13 décembre à Abuja, au Nigeria, les dirigeants de la Communauté économique des États de l’Afrique de l’Ouest",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/14/la-cedeao-tend-la-main-a-lalliance-des-etats-du-sahel-africanews-today",
+      "q": [
+        "afrique",
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/41/37/640x360_cmsv2_2d19d9c8-a245-58e0-8713-d6f19036e58f-10034137.jpg?1797262035"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T09:48:32Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1484
+    },
+    {
+      "title": "Le Nigéria à la 2e place des pays les plus meurtriers en raison des conflits",
+      "slug": "le-nigeria-a-la-2e-place-des-pays-les-plus-meurtriers-en-raison-des-conflits",
+      "is_active": false,
+      "summary": "Le Nigeria est devenu le deuxième pays au monde le plus meurtrier en raison des conflits, après l'Ukraine déchirée par la guerre.",
+      "content": {
+        "title": "Le Nigéria à la 2e place des pays les plus meurtriers en raison des conflits",
+        "subtitle": "",
+        "desc": "Le Nigeria est devenu le deuxième pays au monde le plus meurtrier en raison des conflits, après l'Ukraine déchirée par la guerre.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/14/le-nigeria-est-le-deuxieme-pays-au-monde-le-plus-meurtrier-en-raison-des-conflits",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/38/81/640x360_cmsv2_0337a12b-82a0-5184-9ce1-dca444a2626d-10033881.jpg?1797251415"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T15:40:44Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1485
+    },
+    {
+      "title": "Maroc : capitale mondiale du livre, Rabat fait de la lecture un art de vivre",
+      "slug": "maroc-capitale-mondiale-du-livre-rabat-fait-de-la-lecture-un-art-de-vivre",
+      "is_active": false,
+      "summary": "Sacrée Capitale mondiale du livre par l’UNESCO, Rabat multiplie les espaces de lecture gratuits dans ses jardins, ses sites historiques et ses stations de tramway. Une initiative destinée à rendre les livres plus accessibles et à inscrire durablement la lecture dans le quotidien des habitants.",
+      "content": {
+        "title": "Maroc : capitale mondiale du livre, Rabat fait de la lecture un art de vivre",
+        "subtitle": "",
+        "desc": "Sacrée Capitale mondiale du livre par l’UNESCO, Rabat multiplie les espaces de lecture gratuits dans ses jardins, ses sites historiques et ses stations de tramway. Une initiative destinée à rendre les livres plus accessibles et à inscrire durablement la lecture dans le quotidien des habitants.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/13/capitale-mondiale-du-livre-rabat-fait-de-la-lecture-un-art-de-vivre",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/03/18/47/640x360_cmsv2_08a36b90-8081-5811-9db3-cc2c9f3ed974-10031847.jpg?1797081179"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T13:06:59Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1486
+    },
+    {
+      "title": "RDC: une proposition de trêve à l'Est ne convainc pas toutes les parties au conflit",
+      "slug": "rdc-une-proposition-de-treve-a-l-est-ne-convainc-pas-toutes-les-parties-au-conflit",
+      "is_active": false,
+      "summary": "Une proposition de trêve d’un mois dans l’est de la RDC attend encore l’accord complet de Kinshasa. Selon une source proche du processus de Doha qui s’est confiée à RFI, elle doit permettre d’acheminer l’aide à environ 500 000 personnes. Le gouvernement congolais demande des garanties au Rwanda tandis que Kigali rejette cette demande.",
+      "content": {
+        "title": "RDC: une proposition de trêve à l'Est ne convainc pas toutes les parties au conflit",
+        "subtitle": "",
+        "desc": "Une proposition de trêve d’un mois dans l’est de la RDC attend encore l’accord complet de Kinshasa. Selon une source proche du processus de Doha qui s’est confiée à RFI, elle doit permettre d’acheminer l’aide à environ 500 000 personnes. Le gouvernement congolais demande des garanties au Rwanda tandis que Kigali rejette cette demande.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261215-rdc-une-proposition-de-tr%C3%AAve-%C3%A0-l-est-ne-convainc-pas-toutes-les-parties-au-conflit",
+      "q": [
+        "rwanda",
+        "kigali"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/88cc68fa-f5f5-11f0-aa50-005056bfb2b6/w:1024/p:16x9/000-882H8Z8.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T09:51:10Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1487
+    },
+    {
+      "title": "Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël",
+      "slug": "pour-la-premiere-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-israel",
+      "is_active": false,
+      "summary": "Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu'alors en poste à Washington où elle était la numéro deux de l'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rapprochement diplomatique initié en 2020 sous l'égide des États-Unis.",
+      "content": {
+        "title": "Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël",
+        "subtitle": "",
+        "desc": "Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu'alors en poste à Washington où elle était la numéro deux de l'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rapprochement diplomatique initié en 2020 sous l'égide des États-Unis.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/201f6b90-2569-11ee-9165-005056a90284/w:1024/p:16x9/AP23198721856298.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-15T03:52:30Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1488
+    },
+    {
+      "title": "Sénégal: le député du Pastef Cheikh Bara Ndiaye libéré, à la demande de l'Assemblée nationale",
+      "slug": "senegal-le-depute-du-pastef-cheikh-bara-ndiaye-libere-a-la-demande-de-l-assemblee-nationale",
+      "is_active": false,
+      "summary": "Après trois jours de détention, le député Cheikh Bara Ndiaye est libre. Le procureur de Dakar a suspendu les poursuites, lundi 14 décembre, à la demande de l'Assemblée nationale du Sénégal, au terme d'un bras de fer entre les députés et la justice. Cet élu du Pastef était poursuivi pour diffamation et diffusion de fausses nouvelles.",
+      "content": {
+        "title": "Sénégal: le député du Pastef Cheikh Bara Ndiaye libéré, à la demande de l'Assemblée nationale",
+        "subtitle": "",
+        "desc": "Après trois jours de détention, le député Cheikh Bara Ndiaye est libre. Le procureur de Dakar a suspendu les poursuites, lundi 14 décembre, à la demande de l'Assemblée nationale du Sénégal, au terme d'un bras de fer entre les députés et la justice. Cet élu du Pastef était poursuivi pour diffamation et diffusion de fausses nouvelles.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261214-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-lib%C3%A9r%C3%A9-%C3%A0-la-demande-de-l-assembl%C3%A9e-nationale",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/2e8b096e-0dd5-11ea-b8c5-005056a9aa4d/w:1024/p:16x9/assemblee_nationale_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T21:38:03Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1489
+    },
+    {
+      "title": "Meurtre de Norbert Zongo: «Le procès sera l'occasion de réhabiliter son combat contre l'impunité»",
+      "slug": "meurtre-de-norbert-zongo-le-proces-sera-l-occasion-de-rehabiliter-son-combat-contre-l-impunite",
+      "is_active": false,
+      "summary": "Le 13 décembre 1998, le journaliste d'investigation burkinabè Norbert Zongo était retrouvé assassiné avec trois de ses compagnons, alors qu'il enquêtait sur la mort du chauffeur de François Compaoré, frère du président Blaise Compaoré. Vingt-huit ans jour pour jour après les faits, la justice annonce enfin la tenue d'un procès. Selon le procureur du Faso, trois personnes seront jugées, dont François Compaoré, dans le courant du premier semestre 2027. Me Prosper Farama, l'un des avocats de la fam",
+      "content": {
+        "title": "Meurtre de Norbert Zongo: «Le procès sera l'occasion de réhabiliter son combat contre l'impunité»",
+        "subtitle": "",
+        "desc": "Le 13 décembre 1998, le journaliste d'investigation burkinabè Norbert Zongo était retrouvé assassiné avec trois de ses compagnons, alors qu'il enquêtait sur la mort du chauffeur de François Compaoré, frère du président Blaise Compaoré. Vingt-huit ans jour pour jour après les faits, la justice annonce enfin la tenue d'un procès. Selon le procureur du Faso, trois personnes seront jugées, dont François Compaoré, dans le courant du premier semestre 2027. Me Prosper Farama, l'un des avocats de la famille Zongo, est l'invité d'Afrique Midi.",
+        "sections": []
+      },
+      "author_name": "Nicolas Sur",
+      "author_username": null,
+      "tags": [
+        "Invité Afrique Midi",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261214-meurtre-de-norbert-zongo-le-proc%C3%A8s-sera-l-occasion-de-r%C3%A9habiliter-son-combat-contre-l-impunit%C3%A9",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/003a619c-1189-11ea-86c3-005056bf7c53/w:1024/p:16x9/000_Par7417677%281%29_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T15:55:39Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1490
+    },
+    {
+      "title": "Sénégal: à Dakar, les usagers des transports en commun paient les pots cassés de la grève",
+      "slug": "senegal-a-dakar-les-usagers-des-transports-en-commun-paient-les-pots-casses-de-la-greve",
+      "is_active": false,
+      "summary": "Les bus de la société nationale « Dakar Dem Dikk » sont à l’arrêt depuis le 10 décembre dernier. La société qui assure le transport au quotidien à Dakar, vers la région intérieure et même vers l’aéroport Blaise Diagne est à l’arrêt à cause d’une grève illimitée des travailleurs. Ces derniers réclament le paiement d’indemnités et de meilleures conditions de travail. Les clients subissent eux les conséquences de cette grève.",
+      "content": {
+        "title": "Sénégal: à Dakar, les usagers des transports en commun paient les pots cassés de la grève",
+        "subtitle": "",
+        "desc": "Les bus de la société nationale « Dakar Dem Dikk » sont à l’arrêt depuis le 10 décembre dernier. La société qui assure le transport au quotidien à Dakar, vers la région intérieure et même vers l’aéroport Blaise Diagne est à l’arrêt à cause d’une grève illimitée des travailleurs. Ces derniers réclament le paiement d’indemnités et de meilleures conditions de travail. Les clients subissent eux les conséquences de cette grève.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261214-s%C3%A9n%C3%A9gal-%C3%A0-dakar-les-usagers-des-transports-en-commun-paient-les-pots-cass%C3%A9s-de-la-gr%C3%A8ve",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/145737d6-ab56-11f1-bda3-005056bf30b7/w:1024/p:16x9/Vue-a%C3%A9rienne-de-Dakar-capitale-du-S%C3%A9n%C3%A9gal-le-2-septembre-2026.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-14T13:00:51Z",
+      "updated_at": "2026-12-15T11:55:19+00:00",
+      "id": 1491
     }
   ]
 }
