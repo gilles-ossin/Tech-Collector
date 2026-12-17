@@ -34531,6 +34531,134 @@
         "robotics"
       ],
       "id": 1382
+    },
+    {
+      "title": "LNMHacks 9.0",
+      "slug": "lnmhacks-9-0",
+      "is_active": false,
+      "description": "Tech hackathon in Jaipur, India",
+      "event_date": "2027-01-22",
+      "location": "Jaipur",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lnm-hacks-9-0-1psiuqmw",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:LNMHacks%25209.0,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252022-24%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jaipur%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-17T11:56:34+00:00",
+      "updated_at": "2026-12-17T11:56:34+00:00",
+      "eventDate": "2027-01-22",
+      "q": [
+        "hackathon",
+        "tech"
+      ],
+      "id": 1383
+    },
+    {
+      "title": "AWS UG Addis re:Invent re:Cap 2026",
+      "slug": "aws-ug-addis-re-invent-re-cap-2026",
+      "is_active": false,
+      "description": "AWS meetup in Addis Ababa, Ethiopia",
+      "event_date": "2026-12-17",
+      "location": "Addis Ababa",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-ug-addis-re-invent-re-cap-2026-317845462",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520UG%2520Addis%2520re%253AInvent%2520re%253ACap%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252017%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Addis%2520Ababa%252C%2520Ethiopia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-17T11:56:52+00:00",
+      "updated_at": "2026-12-17T11:56:52+00:00",
+      "eventDate": "2026-12-17",
+      "q": [
+        "meetup",
+        "ethiopia",
+        "addis ababa"
+      ],
+      "id": 1384
+    },
+    {
+      "title": "Memory AI Summit with AWS",
+      "slug": "memory-ai-summit-with-aws",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in San Francisco, United States",
+      "event_date": "2026-12-17",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/memory-ai-summit-with-aws-317746452",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Memory%2520AI%2520Summit%2520with%2520AWS,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252017-18%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-17T11:56:52+00:00",
+      "updated_at": "2026-12-17T11:56:52+00:00",
+      "eventDate": "2026-12-17",
+      "q": [
+        "summit",
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1385
+    },
+    {
+      "title": "#AdminBirras Enero",
+      "slug": "adminbirras-enero",
+      "is_active": false,
+      "description": "Tech meetup in CABA, Argentina",
+      "event_date": "2027-01-07",
+      "location": "CABA",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/admin-birras-enero-317848061",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%2523AdminBirras%2520Enero%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207-8%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:CABA%252C%2520Argentina,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-17T11:56:52+00:00",
+      "updated_at": "2026-12-17T11:56:52+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1386
+    },
+    {
+      "title": "PHPSP Campinas + PUB",
+      "slug": "phpsp-campinas-pub-5",
+      "is_active": false,
+      "description": "Tech meetup in Campinas, Brazil",
+      "event_date": "2027-04-21",
+      "location": "Campinas",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/phpsp-campinas-pub-nmcgcvykcgbcc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PHPSP%2520Campinas%2520%252B%2520PUB,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252021-22%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Campinas%252C%2520Brazil,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-17T11:56:52+00:00",
+      "updated_at": "2026-12-17T11:56:52+00:00",
+      "eventDate": "2027-04-21",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1387
     }
   ]
 }
