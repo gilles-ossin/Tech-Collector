@@ -51637,6 +51637,663 @@
       "created_at": "2026-12-18T05:43:29Z",
       "updated_at": "2026-12-18T09:19:51+00:00",
       "id": 1651
+    },
+    {
+      "title": "Why Kenya’s Uber drivers are chasing cash over card payments",
+      "slug": "why-kenyas-uber-drivers-are-chasing-cash-over-card-payments",
+      "is_active": false,
+      "summary": "For card trips, Uber collects the fare, deducts its commission, and uses any remaining earnings to recover outstanding fees.",
+      "content": {
+        "title": "Why Kenya’s Uber drivers are chasing cash over card payments",
+        "subtitle": "",
+        "desc": "For card trips, Uber collects the fare, deducts its commission, and uses any remaining earnings to recover outstanding fees.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "BOLT",
+        "Bolt Kenya",
+        "Uber",
+        "Uber Kenya",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/uber-payments-1024x884.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T14:27:41Z",
+      "updated_at": "2026-12-18T17:34:14+00:00",
+      "id": 1652
+    },
+    {
+      "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
+      "slug": "africas-climate-tech-boom-in-2026-was-built-on-a-handful-of-big-deals",
+      "is_active": false,
+      "summary": "Climatetech’s rise above fintech marks a turning point for African startup funding. But with Spiro accounting for a significant share of the money, the bigger question is whether the sector’s funding boom can produce sustainable businesses.",
+      "content": {
+        "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
+        "subtitle": "",
+        "desc": "Climatetech’s rise above fintech marks a turning point for African startup funding. But with Spiro accounting for a significant share of the money, the bigger question is whether the sector’s funding boom can produce sustainable businesses.",
+        "sections": []
+      },
+      "author_name": "Frank Eleanya",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "Climate",
+        "Africa",
+        "climatetech",
+        "Kenya",
+        "Koko Networks",
+        "Spiro EV",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom",
+      "q": [
+        "africa",
+        "african",
+        "tech",
+        "startup",
+        "fintech"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Spiro-1-1024x683.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T10:15:35Z",
+      "updated_at": "2026-12-18T17:34:14+00:00",
+      "id": 1653
+    },
+    {
+      "title": "A father’s late-night worry inspired Matthew Rolls to build PocketCare",
+      "slug": "a-fathers-late-night-worry-inspired-matthew-rolls-to-build-pocketcare",
+      "is_active": false,
+      "summary": "Fatherhood gave Matthew Rolls an unexpected entry into health tech. Now, through PocketCare, he wants to make finding and accessing healthcare easier for South African families.",
+      "content": {
+        "title": "A father’s late-night worry inspired Matthew Rolls to build PocketCare",
+        "subtitle": "",
+        "desc": "Fatherhood gave Matthew Rolls an unexpected entry into health tech. Now, through PocketCare, he wants to make finding and accessing healthcare easier for South African families.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Coffee With",
+        "Healthtech",
+        "Matthew Rolls",
+        "PocketCare",
+        "South Africa Startups",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa",
+      "q": [
+        "african",
+        "tech"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-167-1024x684.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T09:51:15Z",
+      "updated_at": "2026-12-18T17:34:14+00:00",
+      "id": 1654
+    },
+    {
+      "title": "Tunisie : IriX mise sur l'IA et l'IoT pour rendre l'irrigation agricole plus intelligente",
+      "slug": "tunisie-irix-mise-sur-l-ia-et-l-iot-pour-rendre-l-irrigation-agricole-plus-intelligente",
+      "is_active": false,
+      "summary": "Written by: Adoni Conrad Quenum Dans les exploitations agricoles, décider quand irriguer avec justesse demeure délicat. Les besoins évoluent au fil du cycle des cultures, de l’humidité des sols et des aléas météorologiques. Pour piloter au mieux ces paramètres, la technologie s’impose comme une solution. Développée par la jeune pousse tunisienne IrWise , IriX est une solution numérique qui combine des capteurs connectés, des équipements de commande et une plateforme d'analyse pour adapter l'irri",
+      "content": {
+        "title": "Tunisie : IriX mise sur l'IA et l'IoT pour rendre l'irrigation agricole plus intelligente",
+        "subtitle": "",
+        "desc": "Written by: Adoni Conrad Quenum Dans les exploitations agricoles, décider quand irriguer avec justesse demeure délicat. Les besoins évoluent au fil du cycle des cultures, de l’humidité des sols et des aléas météorologiques. Pour piloter au mieux ces paramètres, la technologie s’impose comme une solution. Développée par la jeune pousse tunisienne IrWise , IriX est une solution numérique qui combine des capteurs connectés, des équipements de commande et une plateforme d'analyse pour adapter l'irrigation aux conditions des exploitations. L'objectif est de réduire la consommation d'eau et d'énergie tout en améliorant le suivi des cultures. La start-up a été fondée en 2023 par Mohamed Mekki Maalej. IriX associe l'Internet des objets (IoT) et l'intelligence artificielle (IA) pour surveiller les conditions des exploitations et faciliter le pilotage des systèmes d'irrigation et de fertirrigation. Le dispositif repose d'abord sur des capteurs installés dans les parcelles. Ceux-ci mesurent notam",
+        "sections": []
+      },
+      "author_name": "Adoni Conrad Quenum",
+      "author_username": null,
+      "tags": [
+        "Solutions",
+        "AGRITECH",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/solutions/tunisie-irix-mise-sur-lia-et-liot-pour-rendre-lirrigation-agricole-plus-intelligente",
+      "q": [
+        "cloud",
+        "internet"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/6512b1e0122ae810df4f23951bf2a6ab_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T11:53:31Z",
+      "updated_at": "2026-12-18T17:34:16+00:00",
+      "id": 1655
+    },
+    {
+      "title": "Cloud : l'Angola développe des solutions locales de stockage et d'hébergement",
+      "slug": "cloud-l-angola-developpe-des-solutions-locales-de-stockage-et-d-hebergement",
+      "is_active": false,
+      "summary": "Written by: Isaac K. Kassouwi Les usages numériques progressent en Afrique, entraînant une hausse des besoins en stockage, en traitement et en hébergement des données. Les infrastructures capables de répondre à ces besoins prennent une place croissante dans le développement du secteur. L'Angola a lancé une nouvelle offre nationale de services cloud, baptisée Angola Cloud. Cette initiative s'inscrit dans les efforts du pays pour renforcer ses capacités locales de stockage et d'hébergement des don",
+      "content": {
+        "title": "Cloud : l'Angola développe des solutions locales de stockage et d'hébergement",
+        "subtitle": "",
+        "desc": "Written by: Isaac K. Kassouwi Les usages numériques progressent en Afrique, entraînant une hausse des besoins en stockage, en traitement et en hébergement des données. Les infrastructures capables de répondre à ces besoins prennent une place croissante dans le développement du secteur. L'Angola a lancé une nouvelle offre nationale de services cloud, baptisée Angola Cloud. Cette initiative s'inscrit dans les efforts du pays pour renforcer ses capacités locales de stockage et d'hébergement des données. La nouvelle offre a été présentée le mardi 15 décembre, lors d'une cérémonie organisée conjointement par le Bureau de gestion du Programme spatial national (GGPEN) et l'Institut national de promotion de la société de l'information (INFOSI), sous l'égide du ministère des Télécommunications, des Technologies de l'information et de la Communication sociale (MINTTICS). Le nouvel écosystème comprend notamment InfosiDrive, une plateforme nationale de stockage en ligne qui permet aux utilisateurs",
+        "sections": []
+      },
+      "author_name": "Isaac K. Kassouwi",
+      "author_username": null,
+      "tags": [
+        "Gestion Publique",
+        "EADMIN",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/gestion-publique/cloud-langola-developpe-des-solutions-locales-de-stockage-et-dhebergement",
+      "q": [
+        "afrique",
+        "cloud",
+        "data"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/b323861a74999122d4cbe6121a500a99_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T11:05:50Z",
+      "updated_at": "2026-12-18T17:34:16+00:00",
+      "id": 1656
+    },
+    {
+      "title": "The room where tomorrow’s biggest technology decision will be made is taking shape. Will you be there?",
+      "slug": "the-room-where-tomorrows-biggest-technology-decision-will-be-made-is-taking-shape-will-you-be-there",
+      "is_active": false,
+      "summary": "Some opportunities are worth watching. Others are worth being present for. Imagine being in a room with the…",
+      "content": {
+        "title": "The room where tomorrow’s biggest technology decision will be made is taking shape. Will you be there?",
+        "subtitle": "",
+        "desc": "Some opportunities are worth watching. Others are worth being present for. Imagine being in a room with the…",
+        "sections": []
+      },
+      "author_name": "Tech Next",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/the-room-where-tomorrows-biggest-technology-decision-will-be-made-is-taking-shape-will-you-be-there",
+      "q": [
+        "technology"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-66.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T16:34:29Z",
+      "updated_at": "2026-12-18T17:34:19+00:00",
+      "id": 1657
+    },
+    {
+      "title": "On its $250m data centre: Kasi Cloud is scaling a 100MW facility to anchor Nigeria’s digital future",
+      "slug": "on-its-250m-data-centre-kasi-cloud-is-scaling-a-100mw-facility-to-anchor-nigerias-digital-future",
+      "is_active": false,
+      "summary": "Following a commissioning ceremony for the first stage of its Lekki, Lagos data centre campus (LOS1) in May…",
+      "content": {
+        "title": "On its $250m data centre: Kasi Cloud is scaling a 100MW facility to anchor Nigeria’s digital future",
+        "subtitle": "",
+        "desc": "Following a commissioning ceremony for the first stage of its Lekki, Lagos data centre campus (LOS1) in May…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre",
+      "q": [
+        "nigeria",
+        "lagos",
+        "cloud",
+        "data",
+        "digital"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Johnson.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T14:08:22Z",
+      "updated_at": "2026-12-18T17:34:19+00:00",
+      "id": 1658
+    },
+    {
+      "title": "POCO’s Year-End Carnival Puts a ₦1 Million Cash Prize on the Table",
+      "slug": "pocos-year-end-carnival-puts-a-1-million-cash-prize-on-the-table",
+      "is_active": false,
+      "summary": "POCO Nigeria launched its 2026 Year-End Carnival, a month-end promotion that runs from 7 to 31 December. It…",
+      "content": {
+        "title": "POCO’s Year-End Carnival Puts a ₦1 Million Cash Prize on the Table",
+        "subtitle": "",
+        "desc": "POCO Nigeria launched its 2026 Year-End Carnival, a month-end promotion that runs from 7 to 31 December. It…",
+        "sections": []
+      },
+      "author_name": "Staff Writer",
+      "author_username": null,
+      "tags": [
+        "News",
+        "press",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/pocos-year-end-carnival-1-million-cash-prize",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/1797597074175.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T12:37:14Z",
+      "updated_at": "2026-12-18T17:34:19+00:00",
+      "id": 1659
+    },
+    {
+      "title": "Fibre cut: New draft framework gives telecom operators 30 minutes to start repairs, 2 hrs for temporary fix",
+      "slug": "fibre-cut-new-draft-framework-gives-telecom-operators-30-minutes-to-start-repairs-2-hrs-for-temporary-fix",
+      "is_active": false,
+      "summary": "Nigerian telecom operators will be required to begin fibre cut repairs within 30 minutes of an incident and…",
+      "content": {
+        "title": "Fibre cut: New draft framework gives telecom operators 30 minutes to start repairs, 2 hrs for temporary fix",
+        "subtitle": "",
+        "desc": "Nigerian telecom operators will be required to begin fibre cut repairs within 30 minutes of an incident and…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/ncc-draft-fibre-cut-repair-timelines",
+      "q": [
+        "telecom"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Fibre-cuts-repair-time.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T11:26:35Z",
+      "updated_at": "2026-12-18T17:34:19+00:00",
+      "id": 1660
+    },
+    {
+      "title": "Sénégal : la Biennale de Dakar clôture un mois de création africaine",
+      "slug": "senegal-la-biennale-de-dakar-cloture-un-mois-de-creation-africaine",
+      "is_active": false,
+      "summary": "La 16e édition de la Biennale de Dakar s’achève ce 19 décembre après un mois consacré à la création contemporaine africaine. L’événement réunit 54 artistes dans son exposition internationale, avec la République démocratique du Congo comme invitée d’honneur.",
+      "content": {
+        "title": "Sénégal : la Biennale de Dakar clôture un mois de création africaine",
+        "subtitle": "",
+        "desc": "La 16e édition de la Biennale de Dakar s’achève ce 19 décembre après un mois consacré à la création contemporaine africaine. L’événement réunit 54 artistes dans son exposition internationale, avec la République démocratique du Congo comme invitée d’honneur.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/senegal-la-biennale-de-dakar-cloture-un-mois-de-creation-africaine",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/10/36/640x360_cmsv2_319a8eac-f66b-5394-8056-2d49a764d772-10041036.jpg?1797605869"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T15:33:50Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1661
+    },
+    {
+      "title": "Nigéria : le gouvernement réduit le budget 2026 de 1,34 milliard de dollars",
+      "slug": "nigeria-le-gouvernement-reduit-le-budget-2026-de-1-34-milliard-de-dollars",
+      "is_active": false,
+      "summary": "Le Nigeria réduit son budget 2026 de 1,34 milliard de dollars et donne la priorité aux projets en cours.",
+      "content": {
+        "title": "Nigéria : le gouvernement réduit le budget 2026 de 1,34 milliard de dollars",
+        "subtitle": "",
+        "desc": "Le Nigeria réduit son budget 2026 de 1,34 milliard de dollars et donne la priorité aux projets en cours.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/nigeria-le-gouvernement-reduit-le-budget-2026-de-134-milliard-de-dollars",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/09/97/640x360_cmsv2_15eeb25b-ca72-5535-9300-3563ce0d2c4e-10040997.jpg?1797605236"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T15:31:43Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1662
+    },
+    {
+      "title": "Mondial 2030 : le Maroc envisage de proposer neuf stades à la FIFA",
+      "slug": "mondial-2030-le-maroc-envisage-de-proposer-neuf-stades-a-la-fifa",
+      "is_active": false,
+      "summary": "Le Maroc pourrait élargir son dispositif d’accueil pour la Coupe du monde 2030 en proposant trois stades supplémentaires à la FIFA, alors que plusieurs sites espagnols restent incertains.",
+      "content": {
+        "title": "Mondial 2030 : le Maroc envisage de proposer neuf stades à la FIFA",
+        "subtitle": "",
+        "desc": "Le Maroc pourrait élargir son dispositif d’accueil pour la Coupe du monde 2030 en proposant trois stades supplémentaires à la FIFA, alors que plusieurs sites espagnols restent incertains.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/mondial-2030-le-maroc-envisage-de-proposer-neuf-stades-a-la-fifa",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/09/76/640x360_cmsv2_f2b6fd97-aaec-5c7f-a1e8-5a11f30c0789-10040976.jpg?1797603871"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T14:48:53Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1663
+    },
+    {
+      "title": "Kenya : l’impact des coupes budgétaires dans l’aide sur le camp Kakuma",
+      "slug": "kenya-limpact-des-coupes-budgetaires-dans-laide-sur-le-camp-kakuma",
+      "is_active": false,
+      "summary": "Un médecin kényan, ancien enfant réfugié de l’un des plus grands camps du pays, revient à Kakuma pour prendre soin des personnes vivant sur le camp. Il craint que les coupes dans l’aide internationale ne menacent les progrès réalisés, il y a environ un quart de siècle.",
+      "content": {
+        "title": "Kenya : l’impact des coupes budgétaires dans l’aide sur le camp Kakuma",
+        "subtitle": "",
+        "desc": "Un médecin kényan, ancien enfant réfugié de l’un des plus grands camps du pays, revient à Kakuma pour prendre soin des personnes vivant sur le camp. Il craint que les coupes dans l’aide internationale ne menacent les progrès réalisés, il y a environ un quart de siècle.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/kenya-limpact-des-coupes-budgetaires-dans-laide-sur-le-camp-kakuma",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/09/08/640x360_cmsv2_91955215-db50-55b5-ab4f-c84761b94bec-10040908.jpg?1797601132"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T14:48:06Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1664
+    },
+    {
+      "title": "Kenya : six Iraniens reconnus coupables de trafic de méthamphétamine",
+      "slug": "kenya-six-iraniens-reconnus-coupables-de-trafic-de-methamphetamine",
+      "is_active": false,
+      "summary": "Six ressortissants iraniens ont été reconnus coupables de trafic de 1 036 kilos de méthamphétamine au Kenya. Il s'agit de la plus importante saisie de drogue",
+      "content": {
+        "title": "Kenya : six Iraniens reconnus coupables de trafic de méthamphétamine",
+        "subtitle": "",
+        "desc": "Six ressortissants iraniens ont été reconnus coupables de trafic de 1 036 kilos de méthamphétamine au Kenya. Il s'agit de la plus importante saisie de drogue",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/kenya-six-iraniens-reconnus-coupables-de-trafic-de-methamphetamine",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/08/77/640x360_cmsv2_f49f486f-3fda-56c6-9d15-f754d585af94-10040877.jpg?1797600464"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T14:14:23Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1665
+    },
+    {
+      "title": "Jeux vidéo : la Chine mise sur les jeunes gamers africains",
+      "slug": "jeux-video-la-chine-mise-sur-les-jeunes-gamers-africains",
+      "is_active": false,
+      "summary": "Des entreprises chinoises spécialisées dans les jeux vidéo multiplient les recrutements en Afrique. Une activité qui offre de nouvelles sources de revenus aux jeunes, mais soulève des questions sur leurs conditions de travail.",
+      "content": {
+        "title": "Jeux vidéo : la Chine mise sur les jeunes gamers africains",
+        "subtitle": "",
+        "desc": "Des entreprises chinoises spécialisées dans les jeux vidéo multiplient les recrutements en Afrique. Une activité qui offre de nouvelles sources de revenus aux jeunes, mais soulève des questions sur leurs conditions de travail.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/jeux-video-la-chine-mise-sur-les-jeunes-gamers-africains",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/06/58/640x360_cmsv2_952711c4-faae-516e-9df4-96a6a03f116d-10040658.jpg?1797592519"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T13:55:45Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1666
+    },
+    {
+      "title": "Afrique du Sud : le juge se retire de l’affaire Kemi Seba",
+      "slug": "afrique-du-sud-le-juge-se-retire-de-laffaire-kemi-seba",
+      "is_active": false,
+      "summary": "Huit mois après l’arrestation de Kemi Seba, la procédure judiciaire connaît un nouveau rebondissement. Le magistrat chargé du dossier s’est retiré de l’affaire, invoquant des préoccupations relatives à son intégrité et à sa sécurité.",
+      "content": {
+        "title": "Afrique du Sud : le juge se retire de l’affaire Kemi Seba",
+        "subtitle": "",
+        "desc": "Huit mois après l’arrestation de Kemi Seba, la procédure judiciaire connaît un nouveau rebondissement. Le magistrat chargé du dossier s’est retiré de l’affaire, invoquant des préoccupations relatives à son intégrité et à sa sécurité.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/afrique-du-sud-le-juge-se-retire-de-laffaire-kemi-seba",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/04/45/640x360_cmsv2_a1f93b3a-82b8-5152-b491-139ada93be91-10040445.jpg?1797587635"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T13:08:46Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1667
+    },
+    {
+      "title": "Nigéria : une grande partie du pays privée d'électricité",
+      "slug": "nigeria-une-grande-partie-du-pays-privee-d-electricite",
+      "is_active": false,
+      "summary": "Une grande partie du Nigeria était toujours privée d’électricité jeudi à la suite d’une panne du réseau électrique national. Il s’agit de la deuxième coupure en deux jours.",
+      "content": {
+        "title": "Nigéria : une grande partie du pays privée d'électricité",
+        "subtitle": "",
+        "desc": "Une grande partie du Nigeria était toujours privée d’électricité jeudi à la suite d’une panne du réseau électrique national. Il s’agit de la deuxième coupure en deux jours.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/nigeria-une-grande-partie-du-pays-privee-delectricite",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/00/84/640x360_cmsv2_714ebb4c-2790-583d-bae0-91cf83f60c56-10040084.jpg?1797572733"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T13:16:51Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1668
+    },
+    {
+      "title": "Afrique subsaharienne : vers une hausse de 13 % du CO₂ d’ici 2035",
+      "slug": "afrique-subsaharienne-vers-une-hausse-de-13-du-co2-dici-2035",
+      "is_active": false,
+      "summary": "La hausse de la demande énergétique et le recours croissant aux hydrocarbures devraient entraîner une augmentation de 13 % des émissions de CO₂ liées à l’énergie en Afrique subsaharienne entre 2026 et 2035, selon Fitch Solutions.",
+      "content": {
+        "title": "Afrique subsaharienne : vers une hausse de 13 % du CO₂ d’ici 2035",
+        "subtitle": "",
+        "desc": "La hausse de la demande énergétique et le recours croissant aux hydrocarbures devraient entraîner une augmentation de 13 % des émissions de CO₂ liées à l’énergie en Afrique subsaharienne entre 2026 et 2035, selon Fitch Solutions.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/afrique-subsaharienne-vers-une-hausse-de-13-du-co-dici-2035",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/04/43/640x360_cmsv2_c23ccbf6-de8a-5ff3-84c9-88c4acefe6f0-10040443.jpg?1797587519"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T10:06:33Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1669
+    },
+    {
+      "title": "RDC-Rwanda : le cantonnement des combattants des FDLR au cœur des tensions",
+      "slug": "rdc-rwanda-le-cantonnement-des-combattants-des-fdlr-au-cur-des-tensions",
+      "is_active": false,
+      "summary": "La République démocratique du Congo prévoit de transférer de premiers combattants des Forces démocratiques de libération du Rwanda (FDLR) vers un site de cantonnement à Kitona, dans le Kongo Central, avant la fin janvier 2027.",
+      "content": {
+        "title": "RDC-Rwanda : le cantonnement des combattants des FDLR au cœur des tensions",
+        "subtitle": "",
+        "desc": "La République démocratique du Congo prévoit de transférer de premiers combattants des Forces démocratiques de libération du Rwanda (FDLR) vers un site de cantonnement à Kitona, dans le Kongo Central, avant la fin janvier 2027.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/18/rdc-rwanda-le-cantonnement-des-combattants-des-fdlr-au-coeur-des-tensions",
+      "q": [
+        "rwanda"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/03/34/640x360_cmsv2_162efdc9-a367-5a70-8c61-b1f06295126c-10040334.jpg?1797584354"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T09:37:36Z",
+      "updated_at": "2026-12-18T17:34:23+00:00",
+      "id": 1670
+    },
+    {
+      "title": "Africa CDC: le directeur de l’agence sanitaire se défend de multiples accusations avant une décision sur sa reconduction",
+      "slug": "africa-cdc-le-directeur-de-lagence-sanitaire-se-defend-de-multiples-accusations-avant-une-decision-sur-sa-reconduction",
+      "is_active": false,
+      "summary": "À deux mois de la fin de son premier mandat à la tête d’Africa CDC, l’agence sanitaire de l’Union africaine, Jean Kaseya n’est toujours pas assuré d’être reconduit. Accusé notamment de favoritisme dans les recrutements, d’intimidation du personnel et de détournement de fonds, le Congolais a répondu le 17 décembre, lors d’une conférence de presse de près de deux heures.",
+      "content": {
+        "title": "Africa CDC: le directeur de l’agence sanitaire se défend de multiples accusations avant une décision sur sa reconduction",
+        "subtitle": "",
+        "desc": "À deux mois de la fin de son premier mandat à la tête d’Africa CDC, l’agence sanitaire de l’Union africaine, Jean Kaseya n’est toujours pas assuré d’être reconduit. Accusé notamment de favoritisme dans les recrutements, d’intimidation du personnel et de détournement de fonds, le Congolais a répondu le 17 décembre, lors d’une conférence de presse de près de deux heures.",
+        "sections": []
+      },
+      "author_name": "Patient Ligodi",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261218-africa-cdc-le-directeur-de-l-agence-sanitaire-se-d%C3%A9fend-de-multiples-accusations-avant-une-d%C3%A9cision-sur-sa-reconduction",
+      "q": [
+        "africa"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/36f35b2c-76e4-11f1-b3e1-005056bfb2b6/w:1024/p:16x9/000-34JN8XF.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T17:04:20Z",
+      "updated_at": "2026-12-18T17:34:24+00:00",
+      "id": 1671
+    },
+    {
+      "title": "Dans la bataille pour le contrôle du géant des boissons Castel, de nouveaux acteurs familiaux montent au créneau",
+      "slug": "dans-la-bataille-pour-le-controle-du-geant-des-boissons-castel-de-nouveaux-acteurs-familiaux-montent-au-creneau",
+      "is_active": false,
+      "summary": "Plusieurs échéances attendent Castel à Singapour dans les semaines à venir. Et dans cette bataille qui oppose Romy Castel, fille du fondateur du géant des bières et vins, à Grégory Clerc, le directeur général du groupe nommé par Pierre Castel, une partie de la famille jusqu'à présent très discrète a décidé de monter au créneau dans la crise de gouvernance qui secoue ce groupe très implanté notamment en Afrique.",
+      "content": {
+        "title": "Dans la bataille pour le contrôle du géant des boissons Castel, de nouveaux acteurs familiaux montent au créneau",
+        "subtitle": "",
+        "desc": "Plusieurs échéances attendent Castel à Singapour dans les semaines à venir. Et dans cette bataille qui oppose Romy Castel, fille du fondateur du géant des bières et vins, à Grégory Clerc, le directeur général du groupe nommé par Pierre Castel, une partie de la famille jusqu'à présent très discrète a décidé de monter au créneau dans la crise de gouvernance qui secoue ce groupe très implanté notamment en Afrique.",
+        "sections": []
+      },
+      "author_name": "Charlotte Cosset",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261218-dans-la-bataille-pour-le-contr%C3%B4le-du-g%C3%A9ant-des-boissons-castel-de-nouveaux-acteurs-familiaux-montent-au-cr%C3%A9neau",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/e8a45748-e26a-11ed-a5b9-005056a90284/w:1024/p:16x9/9623761536_b66197312b_k.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T17:15:50Z",
+      "updated_at": "2026-12-18T17:34:24+00:00",
+      "id": 1672
+    },
+    {
+      "title": "Kenya: des réfugiés du sud de l’Éthiopie pressés par les autorités de rentrer ou rejoindre d’autres camps d’accueil",
+      "slug": "kenya-des-refugies-du-sud-de-lethiopie-presses-par-les-autorites-de-rentrer-ou-rejoindre-dautres-camps-daccueil",
+      "is_active": false,
+      "summary": "Au Kenya, les réfugiés de Moyale doivent évacuer immédiatement les écoles qui les accueillent. La décision est tombée le 16 décembre 2026. Depuis octobre, cette ville à cheval entre les deux pays accueille environ 60 000 réfugiés éthiopiens qui ont fui des combats dans les régions éthiopiennes amhara et somali. Les autorités kényanes veulent récupérer les établissements scolaires occupés pour préparer la rentrée du 4 janvier.",
+      "content": {
+        "title": "Kenya: des réfugiés du sud de l’Éthiopie pressés par les autorités de rentrer ou rejoindre d’autres camps d’accueil",
+        "subtitle": "",
+        "desc": "Au Kenya, les réfugiés de Moyale doivent évacuer immédiatement les écoles qui les accueillent. La décision est tombée le 16 décembre 2026. Depuis octobre, cette ville à cheval entre les deux pays accueille environ 60 000 réfugiés éthiopiens qui ont fui des combats dans les régions éthiopiennes amhara et somali. Les autorités kényanes veulent récupérer les établissements scolaires occupés pour préparer la rentrée du 4 janvier.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261218-kenya-des-r%C3%A9fugi%C3%A9s-du-sud-de-l-%C3%A9thiopie-press%C3%A9s-par-les-autorit%C3%A9s-de-rentrer-ou-rejoindre-d-autres-camps-d-accueil",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/791ce060-ec21-11f1-87a6-f9cf020caef6/w:1024/p:16x9/AP26309312788608.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T09:43:11Z",
+      "updated_at": "2026-12-18T17:34:24+00:00",
+      "id": 1673
     }
   ]
 }
