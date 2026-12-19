@@ -52353,6 +52353,65 @@
       "created_at": "2026-12-18T23:39:33Z",
       "updated_at": "2026-12-19T04:39:34+00:00",
       "id": 1675
+    },
+    {
+      "title": "Au Kenya, six Iraniens reconnus coupables de trafic de drogue",
+      "slug": "au-kenya-six-iraniens-reconnus-coupables-de-trafic-de-drogue",
+      "is_active": false,
+      "summary": "Six ressortissants iraniens ont été reconnus coupables de trafic de drogue jeudi 17 décembre, au tribunal de Shanzu, près de la ville de Mombasa, sur la côte est du pays. Leur peine sera prononcée en janvier 2027, alors que Nairobi redouble d'efforts dans sa lutte contre les trafics.",
+      "content": {
+        "title": "Au Kenya, six Iraniens reconnus coupables de trafic de drogue",
+        "subtitle": "",
+        "desc": "Six ressortissants iraniens ont été reconnus coupables de trafic de drogue jeudi 17 décembre, au tribunal de Shanzu, près de la ville de Mombasa, sur la côte est du pays. Leur peine sera prononcée en janvier 2027, alors que Nairobi redouble d'efforts dans sa lutte contre les trafics.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261219-au-kenya-six-iraniens-reconnus-coupables-de-trafic-de-drogue",
+      "q": [
+        "kenya",
+        "nairobi"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/80e2110e-0d57-11ea-9ad2-005056bfe576/w:1024/p:16x9/Sachets-Ecstasy_GI_71337019_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-19T07:37:25Z",
+      "updated_at": "2026-12-19T11:44:35+00:00",
+      "id": 1676
+    },
+    {
+      "title": "Côte d'Ivoire: Justin Katinan Koné, quatrième vice-président du PPA-CI, devant la justice",
+      "slug": "cote-d-ivoire-justin-katinan-kone-quatrieme-vice-president-du-ppa-ci-devant-la-justice",
+      "is_active": false,
+      "summary": "En Côte d’Ivoire, Justin Katinan Koné était de nouveau devant la justice hier vendredi. Le quatrième vice-président du PPA-CI, déjà placé sous mandat de dépôt depuis plus de trois mois dans une affaire où il est notamment poursuivi pour des faits présumés de terrorisme, comparaissait cette fois devant le tribunal correctionnel d’Abidjan dans une autre procédure. À l’origine : une plainte du RHDP, le parti au pouvoir, qui l’accuse de diffamation, d’injure et de diffusion de fausses nouvelles.",
+      "content": {
+        "title": "Côte d'Ivoire: Justin Katinan Koné, quatrième vice-président du PPA-CI, devant la justice",
+        "subtitle": "",
+        "desc": "En Côte d’Ivoire, Justin Katinan Koné était de nouveau devant la justice hier vendredi. Le quatrième vice-président du PPA-CI, déjà placé sous mandat de dépôt depuis plus de trois mois dans une affaire où il est notamment poursuivi pour des faits présumés de terrorisme, comparaissait cette fois devant le tribunal correctionnel d’Abidjan dans une autre procédure. À l’origine : une plainte du RHDP, le parti au pouvoir, qui l’accuse de diffamation, d’injure et de diffusion de fausses nouvelles.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261219-c%C3%B4te-d-ivoire-justin-katinan-kon%C3%A9-quatri%C3%A8me-vice-pr%C3%A9sident-du-ppa-ci-devant-la-justice",
+      "q": [
+        "abidjan"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/9f8cd116-bfa1-11ed-a858-005056bfb2b6/w:1024/p:16x9/000_9939KM.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-19T04:54:55Z",
+      "updated_at": "2026-12-19T11:44:35+00:00",
+      "id": 1677
     }
   ]
 }
