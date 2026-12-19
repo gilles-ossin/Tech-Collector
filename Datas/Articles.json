@@ -52323,6 +52323,36 @@
       "created_at": "2026-12-18T18:00:06Z",
       "updated_at": "2026-12-18T21:45:57+00:00",
       "id": 1674
+    },
+    {
+      "title": "Sénégal: une rétrospective pour redécouvrir l’œuvre de l’architecte Cheikh Ngom",
+      "slug": "senegal-une-retrospective-pour-redecouvrir-luvre-de-larchitecte-cheikh-ngom",
+      "is_active": false,
+      "summary": "Au Sénégal, la 16ᵉ édition de la biennale prend fin ce samedi 19 décembre et, avec elle, le off et plus de 400 expositions dans différentes galeries de Dakar, en banlieue et dans les régions du Sénégal. Parmi elles, la première exposition jamais organisée au Sénégal sur l’ingénieur et architecte sénégalais Cheikh Ngom. L’auteur de bâtiments connus de tous les Dakarois, comme le siège de la Banque centrale des États d’Afrique de l’Ouest (au Plateau) ou la mosquée de la Divinité sur la corniche, n",
+      "content": {
+        "title": "Sénégal: une rétrospective pour redécouvrir l’œuvre de l’architecte Cheikh Ngom",
+        "subtitle": "",
+        "desc": "Au Sénégal, la 16ᵉ édition de la biennale prend fin ce samedi 19 décembre et, avec elle, le off et plus de 400 expositions dans différentes galeries de Dakar, en banlieue et dans les régions du Sénégal. Parmi elles, la première exposition jamais organisée au Sénégal sur l’ingénieur et architecte sénégalais Cheikh Ngom. L’auteur de bâtiments connus de tous les Dakarois, comme le siège de la Banque centrale des États d’Afrique de l’Ouest (au Plateau) ou la mosquée de la Divinité sur la corniche, n’est pas connu. C’est donc toute l’idée de cette exposition organisée dans le cabinet de l’architecte décédé il y a tout juste un an. Faire connaître ce patrimoine.",
+        "sections": []
+      },
+      "author_name": "Léa-Lisa Westerhoff",
+      "author_username": null,
+      "tags": [
+        "Reportage Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261218-s%C3%A9n%C3%A9gal-une-r%C3%A9trospective-pour-red%C3%A9couvrir-l-%C5%93uvre-de-l-architecte-cheikh-ngom",
+      "q": [
+        "afrique",
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/52fef18c-fb28-11f1-a097-b345180e84f4/w:1024/p:16x9/AFP-20250127-36VP8TN-v1-HighRes-SenegalMaliBurkinaNigerEconomyCoupSahelEcowas.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-18T23:39:33Z",
+      "updated_at": "2026-12-19T04:39:34+00:00",
+      "id": 1675
     }
   ]
 }
