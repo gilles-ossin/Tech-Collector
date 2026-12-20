@@ -52565,6 +52565,64 @@
       "created_at": "2026-12-20T04:12:09Z",
       "updated_at": "2026-12-20T04:28:17+00:00",
       "id": 1682
+    },
+    {
+      "title": "Ghana begins live test of 5G network, set for full deployment by early 2027",
+      "slug": "ghana-begins-live-test-of-5g-network-set-for-full-deployment-by-early-2027",
+      "is_active": false,
+      "summary": "The Ghanaian government has begun live testing its long-awaited 5G network, a significant move that means the West…",
+      "content": {
+        "title": "Ghana begins live test of 5G network, set for full deployment by early 2027",
+        "subtitle": "",
+        "desc": "The Ghanaian government has begun live testing its long-awaited 5G network, a significant move that means the West…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/ghana-begins-live-test-of-5g-network",
+      "q": [
+        "ghana"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/11/Samuel-George.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-20T08:00:00Z",
+      "updated_at": "2026-12-20T11:52:22+00:00",
+      "id": 1683
+    },
+    {
+      "title": "Onafriq integrates with the Stellar network to connect stablecoin wallets to local payment networks in Africa",
+      "slug": "onafriq-integrates-with-the-stellar-network-to-connect-stablecoin-wallets-to-local-payment-networks-in-africa",
+      "is_active": false,
+      "summary": "Onafriq, Africa’s largest payment network, has integrated with the Stellar network, enabling wallet providers building on Stellar to…",
+      "content": {
+        "title": "Onafriq integrates with the Stellar network to connect stablecoin wallets to local payment networks in Africa",
+        "subtitle": "",
+        "desc": "Onafriq, Africa’s largest payment network, has integrated with the Stellar network, enabling wallet providers building on Stellar to…",
+        "sections": []
+      },
+      "author_name": "Damilohun Maya",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/onafriq-stellar-network-stablecoin-wallets",
+      "q": [
+        "africa"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/04/image-45.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-20T07:06:00Z",
+      "updated_at": "2026-12-20T11:52:22+00:00",
+      "id": 1684
     }
   ]
 }
