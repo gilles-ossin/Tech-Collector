@@ -52623,6 +52623,72 @@
       "created_at": "2026-12-20T07:06:00Z",
       "updated_at": "2026-12-20T11:52:22+00:00",
       "id": 1684
+    },
+    {
+      "title": "The Next Wave: African tech ran out of excuses in 2026",
+      "slug": "the-next-wave-african-tech-ran-out-of-excuses-in-2026",
+      "is_active": false,
+      "summary": "African tech spent 2026 trading big promises for hard business realities. From funding concentration and consolidation to fintech failures and AI infrastructure, here's what defined the year and what comes next.",
+      "content": {
+        "title": "The Next Wave: African tech ran out of excuses in 2026",
+        "subtitle": "",
+        "desc": "African tech spent 2026 trading big promises for hard business realities. From funding concentration and consolidation to fintech failures and AI infrastructure, here's what defined the year and what comes next.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "The Next Wave",
+        "african tech",
+        "chowdeck",
+        "startups",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026",
+      "q": [
+        "african",
+        "tech",
+        "ai",
+        "fintech"
+      ],
+      "img": [
+        "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/034d7178-06aa-4b9f-b51c-2d334dc7e1f0/Next_Wave_Hero_image_%2B__updated___latest__sponsor_asset___3_.png?t=1795962557"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-20T14:07:40Z",
+      "updated_at": "2026-12-20T17:04:10+00:00",
+      "id": 1685
+    },
+    {
+      "title": "Kenya : le premier marché de Noël de Nairobi fait recette",
+      "slug": "kenya-le-premier-marche-de-noel-de-nairobi-fait-recette",
+      "is_active": false,
+      "summary": "J’ai senti qu’il fallait créer un espace, un lieu spécialement conçu où les gens peuvent prendre des photos, passer du temps.",
+      "content": {
+        "title": "Kenya : le premier marché de Noël de Nairobi fait recette",
+        "subtitle": "",
+        "desc": "J’ai senti qu’il fallait créer un espace, un lieu spécialement conçu où les gens peuvent prendre des photos, passer du temps.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/20/kenya-le-premier-marche-de-noel-de-nairobi-fait-recette",
+      "q": [
+        "kenya",
+        "nairobi",
+        "ai"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/23/54/640x360_cmsv2_f32c6f2b-66e1-5c3d-9927-6d0e414dc844-10042354.jpg?1797764569"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-20T13:46:27Z",
+      "updated_at": "2026-12-20T17:04:17+00:00",
+      "id": 1686
     }
   ]
 }
