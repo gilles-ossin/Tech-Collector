@@ -16,7 +16,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 505554,
+    "stars": 505598,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "public-apis",
@@ -24,7 +24,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-03-20T23:49:42Z",
-    "updated_at": "2026-12-20T05:28:31Z",
+    "updated_at": "2026-12-20T12:44:31Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -48,7 +48,7 @@
     "package_manager_command": "pip install scrapling",
     "version": "v0.5.4",
     "license": "BSD-3-Clause",
-    "stars": 109977,
+    "stars": 110016,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Karim shoair",
@@ -56,7 +56,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2026-12-20T05:42:09Z",
+    "updated_at": "2026-12-20T12:54:17Z",
     "reviews": [],
     "q": [
       "location:egypt"
@@ -80,7 +80,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 24206,
+    "stars": 24205,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Abhishek B.",
@@ -88,7 +88,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-01-13T18:53:25Z",
-    "updated_at": "2026-12-19T17:19:17Z",
+    "updated_at": "2026-12-20T12:12:17Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -120,7 +120,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-09-17T11:15:29Z",
-    "updated_at": "2026-12-20T03:43:16Z",
+    "updated_at": "2026-12-20T10:31:30Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -144,7 +144,7 @@
     "package_manager_command": "npm install cesium",
     "version": "1.148.1",
     "license": "Apache-2.0",
-    "stars": 16094,
+    "stars": 16097,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Cesium",
@@ -152,7 +152,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2012-03-02T22:27:14Z",
-    "updated_at": "2026-12-20T04:40:21Z",
+    "updated_at": "2026-12-20T10:35:37Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -208,7 +208,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 12566,
+    "stars": 12571,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Manis DJEMMANE",
@@ -216,7 +216,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-09-01T03:41:47Z",
-    "updated_at": "2026-12-20T05:33:56Z",
+    "updated_at": "2026-12-20T10:09:19Z",
     "reviews": [],
     "q": [
       "location:algeria"
@@ -240,7 +240,7 @@
     "package_manager_command": "pip install pocket-tts",
     "version": "v4.0.1",
     "license": "MIT",
-    "stars": 10685,
+    "stars": 10692,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "kyutai",
@@ -248,7 +248,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-07T17:33:32Z",
-    "updated_at": "2026-12-19T23:16:21Z",
+    "updated_at": "2026-12-20T12:31:25Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -272,7 +272,7 @@
     "package_manager_command": "pip install countrystatecity-api",
     "version": "v6.4.0-export.1",
     "license": "ODbL-1.0",
-    "stars": 10103,
+    "stars": 10104,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Darshan Gada",
@@ -280,12 +280,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-07-20T14:13:45Z",
-    "updated_at": "2026-12-20T03:24:06Z",
+    "updated_at": "2026-12-20T11:49:15Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-20T05:30:43Z"
+    "last_activity": "2026-12-20T10:30:14Z"
   },
   {
     "id": 697193688,
@@ -304,7 +304,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 9015,
+    "stars": 9016,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "codeman008",
@@ -312,7 +312,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-09-27T08:40:59Z",
-    "updated_at": "2026-12-20T04:16:45Z",
+    "updated_at": "2026-12-20T11:43:43Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -497,7 +497,7 @@
     "package_manager_command": "npm install npm@12.1.0",
     "version": "v0.38.3",
     "license": "AGPL-3.0",
-    "stars": 2998,
+    "stars": 2999,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "OpenFront",
@@ -505,7 +505,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-12-12T01:27:03Z",
-    "updated_at": "2026-12-19T17:22:29Z",
+    "updated_at": "2026-12-20T08:08:06Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -529,7 +529,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 2934,
+    "stars": 2935,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Plenary App",
@@ -537,7 +537,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2021-07-01T17:45:31Z",
-    "updated_at": "2026-12-18T20:03:01Z",
+    "updated_at": "2026-12-20T06:13:38Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -569,12 +569,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-06-25T08:39:37Z",
-    "updated_at": "2026-12-19T14:59:10Z",
+    "updated_at": "2026-12-20T11:12:14Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-18T03:10:13Z"
+    "last_activity": "2026-12-20T11:26:39Z"
   },
   {
     "id": 584351443,
@@ -670,7 +670,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-18T13:46:44Z"
+    "last_activity": "2026-12-20T07:31:52Z"
   },
   {
     "id": 271616776,
@@ -894,7 +894,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-17T22:11:53Z"
+    "last_activity": "2026-12-20T12:31:49Z"
   },
   {
     "id": 4493893,
@@ -1310,7 +1310,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-19T22:41:45Z"
+    "last_activity": "2026-12-20T07:33:00Z"
   },
   {
     "id": 461051163,
@@ -1329,7 +1329,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 931,
+    "stars": 932,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "R0GGER",
@@ -1337,7 +1337,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2022-02-19T00:56:48Z",
-    "updated_at": "2026-12-19T08:32:49Z",
+    "updated_at": "2026-12-20T11:34:09Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1918,7 +1918,7 @@
     "q": [
       "location:ivory coast"
     ],
-    "last_activity": "2026-12-18T09:44:01Z"
+    "last_activity": "2026-12-20T05:49:20Z"
   },
   {
     "id": 775269322,
@@ -2466,6 +2466,38 @@
     "last_activity": "2026-12-19T16:54:52Z"
   },
   {
+    "id": 37424982,
+    "title": "rnaturalearth",
+    "slug": "ropensci-rnaturalearth",
+    "type": "sdk",
+    "is_active": true,
+    "category": "gis",
+    "primary_language": "R",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "An R package to hold and facilitate interaction with natural earth map data :earth_africa:",
+    "code_snippet": "",
+    "documentation_url": "http://ropensci.github.io/rnaturalearth/",
+    "github_url": "https://github.com/ropensci/rnaturalearth",
+    "package_manager_command": "",
+    "version": "v1.2.0",
+    "license": "",
+    "stars": 269,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "rOpenSci",
+    "author_slug": "ropensci",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2015-06-14T18:50:13Z",
+    "updated_at": "2026-11-25T08:09:10Z",
+    "reviews": [],
+    "q": [
+      "africa package"
+    ],
+    "last_activity": "2026-12-20T12:52:16Z"
+  },
+  {
     "id": 1866915,
     "title": "Arelle",
     "slug": "arelle-arelle",
@@ -2496,38 +2528,6 @@
       "africa in:readme package"
     ],
     "last_activity": "2026-12-18T16:46:06Z"
-  },
-  {
-    "id": 37424982,
-    "title": "rnaturalearth",
-    "slug": "ropensci-rnaturalearth",
-    "type": "sdk",
-    "is_active": true,
-    "category": "gis",
-    "primary_language": "R",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "An R package to hold and facilitate interaction with natural earth map data :earth_africa:",
-    "code_snippet": "",
-    "documentation_url": "http://ropensci.github.io/rnaturalearth/",
-    "github_url": "https://github.com/ropensci/rnaturalearth",
-    "package_manager_command": "",
-    "version": "v1.2.0",
-    "license": "",
-    "stars": 269,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "rOpenSci",
-    "author_slug": "ropensci",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2015-06-14T18:50:13Z",
-    "updated_at": "2026-11-25T08:09:10Z",
-    "reviews": [],
-    "q": [
-      "africa package"
-    ],
-    "last_activity": "2026-07-09T13:13:05Z"
   },
   {
     "id": 464139190,
@@ -2623,39 +2623,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-19T14:01:09Z"
-  },
-  {
-    "id": 458529976,
-    "title": "sjvisualizer",
-    "slug": "sjoerdtilmans-sjvisualizer",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "Python",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "Library to make animated data visualizations from time series data",
-    "code_snippet": "import numpy as np\nimport pandas as pd\nfrom sjvisualizer import Canvas, BarRace",
-    "documentation_url": "https://www.sjdataviz.com/software",
-    "github_url": "https://github.com/SjoerdTilmans/sjvisualizer",
-    "package_manager_command": "pip install sjvisualizer",
-    "version": "",
-    "license": "MIT",
-    "stars": 241,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Sjoerd Tilmans",
-    "author_slug": "sjoerdtilmans",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2022-02-12T13:30:09Z",
-    "updated_at": "2026-11-15T00:37:33Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-09-09T09:38:46Z"
+    "last_activity": "2026-12-20T12:33:09Z"
   },
   {
     "id": 130794502,
@@ -3433,6 +3401,38 @@
     "last_activity": "2026-07-22T06:53:09Z"
   },
   {
+    "id": 118903006,
+    "title": "sfdx-browserforce-plugin",
+    "slug": "amtrack-sfdx-browserforce-plugin",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "sfdx plugin for browser automation",
+    "code_snippet": "{\n  \"$schema\": \"https://raw.githubusercontent.com/amtrack/sfdx-browserforce-plugin/main/src/plugins/schema.json\",\n  \"settings\": {",
+    "documentation_url": "https://github.com/amtrack/sfdx-browserforce-plugin/actions/workflows/build-deploy-docs.yml/badge.svg?branch=main",
+    "github_url": "https://github.com/amtrack/sfdx-browserforce-plugin",
+    "package_manager_command": "npm install sfdx-browserforce-plugin",
+    "version": "v7.2.2",
+    "license": "MIT",
+    "stars": 139,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Matthias Rolke",
+    "author_slug": "amtrack",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2018-01-25T11:11:31Z",
+    "updated_at": "2026-11-11T21:27:58Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-12-20T12:39:04Z"
+  },
+  {
     "id": 264238869,
     "title": "glosario",
     "slug": "carpentries-glosario",
@@ -3494,7 +3494,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-20T05:22:08Z"
+    "last_activity": "2026-12-20T12:51:15Z"
   },
   {
     "id": 1331058405,
@@ -4490,7 +4490,7 @@
     "q": [
       "africa package"
     ],
-    "last_activity": "2026-12-18T11:29:16Z"
+    "last_activity": "2026-12-20T09:21:50Z"
   },
   {
     "id": 480131067,
@@ -5066,7 +5066,7 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-18T21:01:02Z"
+    "last_activity": "2026-12-20T10:53:30Z"
   },
   {
     "id": 1196118040,
@@ -5841,7 +5841,7 @@
       "topic:africa topic:fintech",
       "topic:mpesa"
     ],
-    "last_activity": "2026-12-20T01:11:31Z"
+    "last_activity": "2026-12-20T06:34:27Z"
   },
   {
     "id": 272679757,
@@ -8479,7 +8479,40 @@
     "q": [
       "topic:mpesa"
     ],
-    "last_activity": "2026-10-24T08:54:45Z"
+    "last_activity": "2026-12-20T09:28:03Z"
+  },
+  {
+    "id": 959342419,
+    "title": "Nkentseu",
+    "slug": "rihen-universe-nkentseu",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "C++",
+    "supported_frameworks": "",
+    "country": "Cameroun",
+    "description": "Nkentseu Solution écosystème pour la création de projets Rihen.",
+    "code_snippet": "",
+    "documentation_url": "https://github.com/Rihen-Universe/Nkentseu",
+    "github_url": "https://github.com/Rihen-Universe/Nkentseu",
+    "package_manager_command": "",
+    "version": "",
+    "license": "",
+    "stars": 14,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Rihen Universe",
+    "author_slug": "rihen-universe",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-04-02T16:28:52Z",
+    "updated_at": "2026-12-20T06:03:50Z",
+    "reviews": [],
+    "q": [
+      "africa sdk in:name,description,topics",
+      "topic:africa topic:sdk"
+    ],
+    "last_activity": "2026-12-19T21:18:44Z"
   },
   {
     "id": 1148914013,
@@ -8648,39 +8681,6 @@
     "last_activity": "2026-12-19T21:25:30Z"
   },
   {
-    "id": 959342419,
-    "title": "Nkentseu",
-    "slug": "rihen-universe-nkentseu",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "C++",
-    "supported_frameworks": "",
-    "country": "Cameroun",
-    "description": "Nkentseu Solution écosystème pour la création de projets Rihen.",
-    "code_snippet": "",
-    "documentation_url": "https://github.com/Rihen-Universe/Nkentseu",
-    "github_url": "https://github.com/Rihen-Universe/Nkentseu",
-    "package_manager_command": "",
-    "version": "",
-    "license": "",
-    "stars": 13,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Rihen Universe",
-    "author_slug": "rihen-universe",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-04-02T16:28:52Z",
-    "updated_at": "2026-12-12T12:18:56Z",
-    "reviews": [],
-    "q": [
-      "africa sdk in:name,description,topics",
-      "topic:africa topic:sdk"
-    ],
-    "last_activity": "2026-12-19T21:18:44Z"
-  },
-  {
     "id": 1280858916,
     "title": "comply54",
     "slug": "comply54-comply54",
@@ -8839,7 +8839,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-19T18:05:20Z"
+    "last_activity": "2026-12-20T10:07:07Z"
   },
   {
     "id": 1425899847,
