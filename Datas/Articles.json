@@ -52862,6 +52862,933 @@
       "created_at": "2026-12-21T00:06:34Z",
       "updated_at": "2026-12-21T04:54:03+00:00",
       "id": 1692
+    },
+    {
+      "title": "Truecaller data shows South Africa gets 108 million spam calls a day",
+      "slug": "truecaller-data-shows-south-africa-gets-108-million-spam-calls-a-day",
+      "is_active": false,
+      "summary": "South Africa recorded 6.62 billion spam calls in October and November 2026, averaging 108 million a day. Truecaller says users blocked 2.5 billion calls as sales pitches dominated unwanted calls, raising fresh questions about consumer privacy and marketing rules.",
+      "content": {
+        "title": "Truecaller data shows South Africa gets 108 million spam calls a day",
+        "subtitle": "",
+        "desc": "South Africa recorded 6.62 billion spam calls in October and November 2026, averaging 108 million a day. Truecaller says users blocked 2.5 billion calls as sales pitches dominated unwanted calls, raising fresh questions about consumer privacy and marketing rules.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Mobile",
+        "POPIA",
+        "South Africa",
+        "spam calls",
+        "Truecaller",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller",
+      "q": [
+        "africa",
+        "south africa",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T12:53:22Z",
+      "updated_at": "2026-12-21T14:43:46+00:00",
+      "id": 1693
+    },
+    {
+      "title": "Africa must build shared infrastructure to own its AI future",
+      "slug": "africa-must-build-shared-infrastructure-to-own-its-ai-future",
+      "is_active": false,
+      "summary": "African nations can need to aggregate regional demand, overcome infrastructure deficits, and embed data sovereignty through cross-border AI investment.",
+      "content": {
+        "title": "Africa must build shared infrastructure to own its AI future",
+        "subtitle": "",
+        "desc": "African nations can need to aggregate regional demand, overcome infrastructure deficits, and embed data sovereignty through cross-border AI investment.",
+        "sections": []
+      },
+      "author_name": "Guest Author",
+      "author_username": null,
+      "tags": [
+        "Opinion",
+        "Africa",
+        "AI infrastructure",
+        "cross-border",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai",
+      "q": [
+        "africa",
+        "african",
+        "ai",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T10:00:00Z",
+      "updated_at": "2026-12-21T14:43:46+00:00",
+      "id": 1694
+    },
+    {
+      "title": "The money, exits and rules that will test African tech in 2027",
+      "slug": "the-money-exits-and-rules-that-will-test-african-tech-in-2027",
+      "is_active": false,
+      "summary": "Africa’s tech ecosystem tech is entering 2027 with a growing divide between established companies and those still trying to find a viable business model.",
+      "content": {
+        "title": "The money, exits and rules that will test African tech in 2027",
+        "subtitle": "",
+        "desc": "Africa’s tech ecosystem tech is entering 2027 with a growing divide between established companies and those still trying to find a viable business model.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Ecosystem",
+        "banking",
+        "Mobility",
+        "startups",
+        "tech",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027",
+      "q": [
+        "africa",
+        "african",
+        "tech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T08:50:23Z",
+      "updated_at": "2026-12-21T14:43:46+00:00",
+      "id": 1695
+    },
+    {
+      "title": "How Nigeria can build West Africa’s premier cloud hub from home",
+      "slug": "how-nigeria-can-build-west-africas-premier-cloud-hub-from-home",
+      "is_active": false,
+      "summary": "Following the Central Bank of Nigeria’s mandate for financial institutions to store payment data locally by 2027, this data localisation presents itself as a strategic opportunity rather than a mere compliance burden.",
+      "content": {
+        "title": "How Nigeria can build West Africa’s premier cloud hub from home",
+        "subtitle": "",
+        "desc": "Following the Central Bank of Nigeria’s mandate for financial institutions to store payment data locally by 2027, this data localisation presents itself as a strategic opportunity rather than a mere compliance burden.",
+        "sections": []
+      },
+      "author_name": "Guest Author",
+      "author_username": null,
+      "tags": [
+        "Opinion",
+        "CBN",
+        "cloud storage",
+        "data localisation",
+        "Nigeria",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/21/how-nigeria-can-build-west-africas-premier-cloud-hub-from-home",
+      "q": [
+        "africa",
+        "nigeria",
+        "cloud",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T08:00:00Z",
+      "updated_at": "2026-12-21T14:43:46+00:00",
+      "id": 1696
+    },
+    {
+      "title": "Le Soudan du Sud accélère ses efforts pour développer son secteur spatial",
+      "slug": "le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial",
+      "is_active": false,
+      "summary": "Written by: Isaac K. Kassouwi L’économie spatiale gagne en importance à l’échelle mondiale et attire de nouveaux acteurs. En Afrique, plusieurs pays cherchent à développer leurs capacités pour tirer parti des usages des technologies spatiales. Le Soudan du Sud veut se doter d'un laboratoire dédié aux sciences spatiales pour renforcer ses capacités nationales dans les technologies satellitaires et la recherche. Cette initiative s'inscrit dans le cadre des efforts du pays pour structurer progressi",
+      "content": {
+        "title": "Le Soudan du Sud accélère ses efforts pour développer son secteur spatial",
+        "subtitle": "",
+        "desc": "Written by: Isaac K. Kassouwi L’économie spatiale gagne en importance à l’échelle mondiale et attire de nouveaux acteurs. En Afrique, plusieurs pays cherchent à développer leurs capacités pour tirer parti des usages des technologies spatiales. Le Soudan du Sud veut se doter d'un laboratoire dédié aux sciences spatiales pour renforcer ses capacités nationales dans les technologies satellitaires et la recherche. Cette initiative s'inscrit dans le cadre des efforts du pays pour structurer progressivement son secteur spatial et développer des compétences locales. Dans cette perspective, l'Autorité nationale des communications (NCA) a annoncé le vendredi 18 décembre la signature d’un protocole avec l'Université de Juba pour établir et gérer conjointement cette infrastructure. Signé par Gieth Kon Mathiang, directeur général de la NCA, et John Akec, vice-chancelier de l'université, protocole formalise des discussions engagées depuis 2024. Plusieurs initiatives pour structurer le secteur Héber",
+        "sections": []
+      },
+      "author_name": "Isaac K. Kassouwi",
+      "author_username": null,
+      "tags": [
+        "Tech",
+        "EADMIN",
+        "FORMATION",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial",
+      "q": [
+        "africa",
+        "afrique"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/681e00c3cc7b805d9b0bdc19edfcfa15_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T14:26:36Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1697
+    },
+    {
+      "title": "Le Sénégalais Cheikh Tidiane Gueye numérise les documents et les données des entreprises",
+      "slug": "le-senegalais-cheikh-tidiane-gueye-numerise-les-documents-et-les-donnees-des-entreprises",
+      "is_active": false,
+      "summary": "Written by: Melchior Koba La paperasse ralentit encore les organisations, mais le tout-numérique multiplie les failles venues de fichiers externes mal contrôlés. Un informaticien sénégalais s’attaque à ce nœud critique en misant sur l’autonomie des données. Cheikh Tidiane Gueye est un informaticien et un entrepreneur technologique sénégalais. Il est cofondateur et directeur général de Katalysis Group, une entreprise technologique créée en 2025. Il développe des applications métier sur mesure pou",
+      "content": {
+        "title": "Le Sénégalais Cheikh Tidiane Gueye numérise les documents et les données des entreprises",
+        "subtitle": "",
+        "desc": "Written by: Melchior Koba La paperasse ralentit encore les organisations, mais le tout-numérique multiplie les failles venues de fichiers externes mal contrôlés. Un informaticien sénégalais s’attaque à ce nœud critique en misant sur l’autonomie des données. Cheikh Tidiane Gueye est un informaticien et un entrepreneur technologique sénégalais. Il est cofondateur et directeur général de Katalysis Group, une entreprise technologique créée en 2025. Il développe des applications métier sur mesure pour simplifier et fluidifier la gestion des activités internes. L’entreprise intervient également dans la gestion et l’exploitation des données. Son portefeuille intègre comprend des plateformes dédiées à la centralisation des informations et au pilotage analytique, permettant aux organisations de mieux structurer leurs opérations. SOLUGEID, au cœur de la stratégie produit Le produit phare de Katalysis Group est SOLUGEID, une plateforme propriétaire de gestion électronique de documents. Depuis une",
+        "sections": []
+      },
+      "author_name": "Melchior Koba",
+      "author_username": null,
+      "tags": [
+        "Tech Stars",
+        "WHOSWHO",
+        "FINTECH",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/tech-stars/le-senegalais-cheikh-tidiane-gueye-numerise-les-documents-et-les-donnees-des-entreprises",
+      "q": [
+        "tech",
+        "internet"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/2e32e22dd847501bab333ac051389cc6_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T13:56:06Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1698
+    },
+    {
+      "title": "Des devises aux levées de fonds : Joshua Afolabi centralise la finance des entreprises",
+      "slug": "des-devises-aux-levees-de-fonds-joshua-afolabi-centralise-la-finance-des-entreprises",
+      "is_active": false,
+      "summary": "Written by: Melchior Koba Les start-up actives sur plusieurs marchés perdent encore un temps précieux à assembler leurs outils bancaires. Un entrepreneur s’attaque à cette faille critique au moment où la maîtrise financière conditionne l’accès au capital . Piloter sa trésorerie sur plusieurs marchés exige trop souvent de multiplier les outils disparates. Pour répondre à ce défi, l’entrepreneur nigérian Joshua Afolabi a fondé en 2024 Bullion Banking, une fintech dont il est le directeur général. ",
+      "content": {
+        "title": "Des devises aux levées de fonds : Joshua Afolabi centralise la finance des entreprises",
+        "subtitle": "",
+        "desc": "Written by: Melchior Koba Les start-up actives sur plusieurs marchés perdent encore un temps précieux à assembler leurs outils bancaires. Un entrepreneur s’attaque à cette faille critique au moment où la maîtrise financière conditionne l’accès au capital . Piloter sa trésorerie sur plusieurs marchés exige trop souvent de multiplier les outils disparates. Pour répondre à ce défi, l’entrepreneur nigérian Joshua Afolabi a fondé en 2024 Bullion Banking, une fintech dont il est le directeur général. Elle réunit sur une même plateforme les comptes professionnels en dollars américains et en monnaies locales. La solution s’adresse aux start-up comme aux entreprises actives sur plusieurs marchés. Depuis un tableau de bord unique, les dirigeants peuvent consulter leurs soldes dans différentes devises, suivre leurs mouvements financiers et piloter leurs opérations. Cette centralisation leur offre une vision globale de leur trésorerie sans avoir à passer d’une interface à l’autre. La solution intè",
+        "sections": []
+      },
+      "author_name": "Melchior Koba",
+      "author_username": null,
+      "tags": [
+        "Tech Stars",
+        "WHOSWHO",
+        "FINTECH",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/tech-stars/des-devises-aux-levees-de-fonds-joshua-afolabi-centralise-la-finance-des-entreprises",
+      "q": [
+        "fintech"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/2b336134ff3b67dcbd6062415ce2d7d8_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T13:28:41Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1699
+    },
+    {
+      "title": "OpenAI intègre la vidéo en direct à ChatGPT avec GPT-Live-1.2",
+      "slug": "openai-integre-la-video-en-direct-a-chatgpt-avec-gpt-live-1-2",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Le vendredi 18 décembre, OpenAI a lancé GPT-Live-1.2, un modèle vocal en duplex intégral permettant à ChatGPT d'écouter, de parler et de voir en temps réel via la caméra ou le partage d'écran. La vidéo en direct est proposée sur iOS et Android aux abonnés Plus, Pro, Business et Enterprise, tandis que l'API s'ouvre aux agents audiovisuels et que 15 nouvelles voix rejoignent la plateforme. Lire aussi: La proptech égyptienne Aqar Exit lance ses opérations aux Émirats arabes",
+      "content": {
+        "title": "OpenAI intègre la vidéo en direct à ChatGPT avec GPT-Live-1.2",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Le vendredi 18 décembre, OpenAI a lancé GPT-Live-1.2, un modèle vocal en duplex intégral permettant à ChatGPT d'écouter, de parler et de voir en temps réel via la caméra ou le partage d'écran. La vidéo en direct est proposée sur iOS et Android aux abonnés Plus, Pro, Business et Enterprise, tandis que l'API s'ouvre aux agents audiovisuels et que 15 nouvelles voix rejoignent la plateforme. Lire aussi: La proptech égyptienne Aqar Exit lance ses opérations aux Émirats arabes unis",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/openai-integre-la-video-en-direct-a-chatgpt-avec-gpt-live-1-2",
+      "q": [
+        "api"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/d0c764eaed35eccb1fcfeae881921a95_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T08:50:57Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1700
+    },
+    {
+      "title": "SWEAT Africa ouvre les candidatures de son concours de pitch 2027",
+      "slug": "sweat-africa-ouvre-les-candidatures-de-son-concours-de-pitch-2027",
+      "is_active": false,
+      "summary": "Written by: La Rédaction SWEAT Africa ouvre les candidatures de son concours de pitch « Road to SWEAT 2027 », offrant une part d'une cagnotte de plus de 50 000 $. Le concours cible les start-ups en pré-amorçage et en amorçage du monde entier ayant levé moins de 1,2 million $ et généré moins de 750 000 $ de revenus. Après une sélection de 100 projets en ligne puis 15 demi-finalistes, trois lauréats seront récompensés lors de la finale prévue les 16 et 17 mars 2027 en Afrique du Sud. Les candidatu",
+      "content": {
+        "title": "SWEAT Africa ouvre les candidatures de son concours de pitch 2027",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction SWEAT Africa ouvre les candidatures de son concours de pitch « Road to SWEAT 2027 », offrant une part d'une cagnotte de plus de 50 000 $. Le concours cible les start-ups en pré-amorçage et en amorçage du monde entier ayant levé moins de 1,2 million $ et généré moins de 750 000 $ de revenus. Après une sélection de 100 projets en ligne puis 15 demi-finalistes, trois lauréats seront récompensés lors de la finale prévue les 16 et 17 mars 2027 en Afrique du Sud. Les candidatures sont ouvertes ici jusqu'au 22 janvier 2027. Lire aussi: Partech promeut Matthieu Marchand au rang d’associé",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Une",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-une/sweat-africa-ouvre-les-candidatures-de-son-concours-de-pitch-2027",
+      "q": [
+        "africa",
+        "afrique"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/7a68a653da417ec6184a55d79203ed68_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T08:17:08Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1701
+    },
+    {
+      "title": "Nigeria : Synafare étend ses activités à la mobilité électrique et à l’électroménager",
+      "slug": "nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-lelectromenager",
+      "is_active": false,
+      "summary": "Written by: La Rédaction La plateforme nigériane de distribution d'énergie propre Synafare a annoncé la semaine passée son expansion vers la mobilité électrique et les appareils électroménagers sobres, après avoir dépassé 10,3 millions $ de transactions en 2026. L'entreprise a déjà financé 30 motos pilotes connectées à 34 stations d'échange de batteries partenaires et vise 1 000 conducteurs actifs au premier semestre 2027. Elle s'appuie sur plus de 2 000 installateurs et distributeurs enregistré",
+      "content": {
+        "title": "Nigeria : Synafare étend ses activités à la mobilité électrique et à l’électroménager",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction La plateforme nigériane de distribution d'énergie propre Synafare a annoncé la semaine passée son expansion vers la mobilité électrique et les appareils électroménagers sobres, après avoir dépassé 10,3 millions $ de transactions en 2026. L'entreprise a déjà financé 30 motos pilotes connectées à 34 stations d'échange de batteries partenaires et vise 1 000 conducteurs actifs au premier semestre 2027. Elle s'appuie sur plus de 2 000 installateurs et distributeurs enregistrés, ainsi que sur des hubs à Lagos, Abuja et Kano. Lire aussi: Google Finance arrive sur iPhone avec une application iOS dédiée",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-l-electromenager",
+      "q": [
+        "nigeria",
+        "lagos"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/12fae8977cb129e3aca460373a80cdc5_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T08:15:55Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1702
+    },
+    {
+      "title": "Dakar accueillera la conférence AFRICA 4.0 sur la fabrication intelligente en février 2027",
+      "slug": "dakar-accueillera-la-conference-africa-4-0-sur-la-fabrication-intelligente-en-fevrier-2027",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Du 3 au 5 février 2027, Dakar accueillera la conférence AFRICA 4.0 consacrée à l'industrialisation, à la fabrication intelligente et aux chaînes de valeur connectées, sous l'égide du ministère sénégalais de l'Industrie et du Commerce. L’organisation de cet événement est assurée par une alliance africaine spécialisée dans la modernisation industrielle (AISMA), avec l’appui de l’agence des Nations unies chargée du développement industriel (ONUDI) et la participation de l’A",
+      "content": {
+        "title": "Dakar accueillera la conférence AFRICA 4.0 sur la fabrication intelligente en février 2027",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Du 3 au 5 février 2027, Dakar accueillera la conférence AFRICA 4.0 consacrée à l'industrialisation, à la fabrication intelligente et aux chaînes de valeur connectées, sous l'égide du ministère sénégalais de l'Industrie et du Commerce. L’organisation de cet événement est assurée par une alliance africaine spécialisée dans la modernisation industrielle (AISMA), avec l’appui de l’agence des Nations unies chargée du développement industriel (ONUDI) et la participation de l’Agence de développement de l’Union africaine (AUDA-NEPAD). Il réunira décideurs publics, industriels, investisseurs et chercheurs autour de panels, de l'Africa 4.0 Tech Village et des AFRICA 4.0 Awards. Lire aussi: Spotify permet d'importer et d'écouter ses propres fichiers audio sur plusieurs appareils",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Une",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-une/dakar-accueillera-la-conference-africa-4-0-sur-la-fabrication-intelligente-en-fevrier-2027",
+      "q": [
+        "africa",
+        "dakar",
+        "tech"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/20312e64d0259983b36a8f735e40a2c3_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T08:15:04Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1703
+    },
+    {
+      "title": "Accra accueillera le sommet d'investissement de la diaspora africaine ADINA le 29 décembre",
+      "slug": "accra-accueillera-le-sommet-d-investissement-de-la-diaspora-africaine-adina-le-29-decembre",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Le mardi 29 décembre, Accra accueillera l'édition 2026 de l'ADINA African Diaspora Investment Summit, consacrée à la mobilisation des capitaux de la diaspora africaine vers le continent. Portée par Bridge Partners et son fondateur Terry Afram, la rencontre réunit décideurs publics, investisseurs et dirigeants autour d'opportunités d'investissement, notamment dans l'immobilier, l'agriculture et les infrastructures. L'initiative s'inscrit dans une série d'éditions internat",
+      "content": {
+        "title": "Accra accueillera le sommet d'investissement de la diaspora africaine ADINA le 29 décembre",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Le mardi 29 décembre, Accra accueillera l'édition 2026 de l'ADINA African Diaspora Investment Summit, consacrée à la mobilisation des capitaux de la diaspora africaine vers le continent. Portée par Bridge Partners et son fondateur Terry Afram, la rencontre réunit décideurs publics, investisseurs et dirigeants autour d'opportunités d'investissement, notamment dans l'immobilier, l'agriculture et les infrastructures. L'initiative s'inscrit dans une série d'éditions internationales passées à Amsterdam, Londres et Dubaï. Lire aussi: Meta intègre la génération d'images et de vidéos dans son agent Muse",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Une",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-une/accra-accueillera-le-sommet-dinvestissement-de-la-diaspora-africaine-adina-le-29-decembre",
+      "q": [
+        "african",
+        "accra"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/186261b5ced159e3c309c481f8f907db_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T07:47:26Z",
+      "updated_at": "2026-12-21T14:43:48+00:00",
+      "id": 1704
+    },
+    {
+      "title": "Nigerian startup Grey’s salary account Paycheck processes $1m in first month",
+      "slug": "nigerian-startup-greys-salary-account-paycheck-processes-1m-in-first-month",
+      "is_active": false,
+      "summary": "Nigerian cross-border fintech Grey’s new salary management product Paycheck has processed US$1 million in payments in its first month of operation. Grey gives individuals and businesses multi-currency accounts, letting them exchange currency, send and receive payments to and from more than 170 countries, and access virtual cards. The company is licensed as a Money Service [...] The post Nigerian startup Grey’s salary account Paycheck processes $1m in first month appeared first on Disrupt Africa ",
+      "content": {
+        "title": "Nigerian startup Grey’s salary account Paycheck processes $1m in first month",
+        "subtitle": "",
+        "desc": "Nigerian cross-border fintech Grey’s new salary management product Paycheck has processed US$1 million in payments in its first month of operation. Grey gives individuals and businesses multi-currency accounts, letting them exchange currency, send and receive payments to and from more than 170 countries, and access virtual cards. The company is licensed as a Money Service [...] The post Nigerian startup Grey’s salary account Paycheck processes $1m in first month appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "Startups",
+        "West Africa",
+        "featured",
+        "Grey",
+        "Paycheck",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/21/nigerian-startup-greys-salary-account-paycheck-processes-1m-in-first-month",
+      "q": [
+        "africa",
+        "startup",
+        "fintech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T08:00:35Z",
+      "updated_at": "2026-12-21T14:43:49+00:00",
+      "id": 1705
+    },
+    {
+      "title": "12 African startups that stood out in 2026",
+      "slug": "12-african-startups-that-stood-out-in-2026",
+      "is_active": false,
+      "summary": "It has been a mixed year for African tech. A strong first quarter gave way to a sharp dip, with 38 startups raising just US$260 million in Q2, but Q3’s figures were better and suggested 2026 will equal or surpass 2025 in terms of funding raised. Yet some of the continent’s most ambitious companies still [...] The post 12 African startups that stood out in 2026 appeared first on Disrupt Africa .",
+      "content": {
+        "title": "12 African startups that stood out in 2026",
+        "subtitle": "",
+        "desc": "It has been a mixed year for African tech. A strong first quarter gave way to a sharp dip, with 38 startups raising just US$260 million in Q2, but Q3’s figures were better and suggested 2026 will equal or surpass 2025 in terms of funding raised. Yet some of the continent’s most ambitious companies still [...] The post 12 African startups that stood out in 2026 appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "Features",
+        "North Africa",
+        "Southern Africa",
+        "Startups",
+        "West Africa",
+        "12 startups to watch",
+        "Breadfast",
+        "Dodai",
+        "featured",
+        "Flutterwave",
+        "GoCab",
+        "Healthleap",
+        "Medikea",
+        "Mission Mobile",
+        "Paymob",
+        "Spiro",
+        "Terra Industries",
+        "Vambo AI",
+        "Zeal",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/21/12-african-startups-that-stood-out-in-2026",
+      "q": [
+        "africa",
+        "african",
+        "tech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-21T06:00:57Z",
+      "updated_at": "2026-12-21T14:43:49+00:00",
+      "id": 1706
+    },
+    {
+      "title": "Is Nigeria’s growing adoption of USDT weakening the naira? Experts answer",
+      "slug": "is-nigerias-growing-adoption-of-usdt-weakening-the-naira-experts-answer",
+      "is_active": false,
+      "summary": "Arinzechukwu Miracle Okoli trades in USDT, yet he still converts it to naira whenever he wants akara. “Take…",
+      "content": {
+        "title": "Is Nigeria’s growing adoption of USDT weakening the naira? Experts answer",
+        "subtitle": "",
+        "desc": "Arinzechukwu Miracle Okoli trades in USDT, yet he still converts it to naira whenever he wants akara. “Take…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/nigerias-growing-adoption-usdt-weakening-naira",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/10/image-68.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T14:34:36Z",
+      "updated_at": "2026-12-21T14:43:51+00:00",
+      "id": 1707
+    },
+    {
+      "title": "Nigerian box office makes ₦1 billion in a weekend for the first time",
+      "slug": "nigerian-box-office-makes-1-billion-in-a-weekend-for-the-first-time",
+      "is_active": false,
+      "summary": "Nigeria’s cinemas have recorded their first ₦1 billion weekend, taking in about ₦1.17 billion from roughly 151,000 admissions…",
+      "content": {
+        "title": "Nigerian box office makes ₦1 billion in a weekend for the first time",
+        "subtitle": "",
+        "desc": "Nigeria’s cinemas have recorded their first ₦1 billion weekend, taking in about ₦1.17 billion from roughly 151,000 admissions…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/avengers-doomsday-nigeria-box-office-%e2%82%a61-bn",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/bh2OuKvq19jBHsloUVCfPSZZw81-scaled-1.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T13:13:06Z",
+      "updated_at": "2026-12-21T14:43:51+00:00",
+      "id": 1708
+    },
+    {
+      "title": "Nigeria ranks 45th as Ireland tops Digitain’s global tech layoff ranking, but Africa’s real losses remain hidden",
+      "slug": "nigeria-ranks-45th-as-ireland-tops-digitains-global-tech-layoff-ranking-but-africas-real-losses-remain-hidden",
+      "is_active": false,
+      "summary": "Nigeria may have escaped the worst of the global technology layoff wave in 2026, but its position near…",
+      "content": {
+        "title": "Nigeria ranks 45th as Ireland tops Digitain’s global tech layoff ranking, but Africa’s real losses remain hidden",
+        "subtitle": "",
+        "desc": "Nigeria may have escaped the worst of the global technology layoff wave in 2026, but its position near…",
+        "sections": []
+      },
+      "author_name": "Blessed Frank",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/digitain-tech-layoff-ranking-nigeria",
+      "q": [
+        "africa",
+        "nigeria",
+        "technology",
+        "tech"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/IMG_20261221_113831.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T11:57:53Z",
+      "updated_at": "2026-12-21T14:43:51+00:00",
+      "id": 1709
+    },
+    {
+      "title": "Tech Trivia with Esther Omozuwa, Founder of Anambra Data Analyst Community",
+      "slug": "tech-trivia-with-esther-omozuwa-founder-of-anambra-data-analyst-community",
+      "is_active": false,
+      "summary": "This is Technext’s weekly Women-in-tech trivia, a close-up series that spotlights the lives and personalities of female tech enthusiasts, professionals, and founders. A new edition drops every Monday.",
+      "content": {
+        "title": "Tech Trivia with Esther Omozuwa, Founder of Anambra Data Analyst Community",
+        "subtitle": "",
+        "desc": "This is Technext’s weekly Women-in-tech trivia, a close-up series that spotlights the lives and personalities of female tech enthusiasts, professionals, and founders. A new edition drops every Monday.",
+        "sections": []
+      },
+      "author_name": "Ifeoluwa Popoola",
+      "author_username": null,
+      "tags": [
+        "Women in Tech",
+        "editor_pick",
+        "Technext"
+      ],
+      "link": "https://technext24.com/women-in-tech/tech-trivia-with-esther-founder-of-adac",
+      "q": [
+        "tech",
+        "data"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/esther-omozuwa-Esther-Omozuwa.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T11:00:00Z",
+      "updated_at": "2026-12-21T14:43:51+00:00",
+      "id": 1710
+    },
+    {
+      "title": "Protection des données : Des parlementaires Namibiens s’inspirent au Sénégal",
+      "slug": "protection-des-donnees-des-parlementaires-namibiens-sinspirent-au-senegal",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa]- Partage d’expérience sur la protection des données personnelles entre le Sénégal et la Namibie. Des parlementaires Namibiens ont rencontré les membres de la Commission de la Culture et de la Communication de l’Assemblée nationale du Sénégal, ce 17 décembre 2026 à Dakar. La délégation namibienne était conduite par l’Honorable Sebastian Karupu, président […]",
+      "content": {
+        "title": "Protection des données : Des parlementaires Namibiens s’inspirent au Sénégal",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa]- Partage d’expérience sur la protection des données personnelles entre le Sénégal et la Namibie. Des parlementaires Namibiens ont rencontré les membres de la Commission de la Culture et de la Communication de l’Assemblée nationale du Sénégal, ce 17 décembre 2026 à Dakar. La délégation namibienne était conduite par l’Honorable Sebastian Karupu, président […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Dernières publications",
+        "Namibie",
+        "SLIDEHOME",
+        "cybersécurité",
+        "données personnelles",
+        "Ousmane Thiongane",
+        "protection",
+        "Sebastian Karupu",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/protection-des-donnees-des-parlementaires-namibiens-sinspirent-au-senegal",
+      "q": [
+        "africa",
+        "dakar",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/FB_IMG_1797851383018.jpg?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T11:51:30Z",
+      "updated_at": "2026-12-21T14:43:53+00:00",
+      "id": 1711
+    },
+    {
+      "title": "Ouganda : Le COMESA et l’État bâtissent les fondations d’un internet moins coûteux",
+      "slug": "ouganda-le-comesa-et-letat-batissent-les-fondations-dun-internet-moins-couteux",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Un premier pas vers un internet accessible à moindre coût. Le Secrétariat du Marché commun de l’Afrique orientale et australe (COMESA) et le gouvernement ougandais ont organisé l’atelier consultatif national du 14 au 18 décembre 2026 dans le but d’élargir l’accès à Internet et aux services numériques. Cette mission délicate est […]",
+      "content": {
+        "title": "Ouganda : Le COMESA et l’État bâtissent les fondations d’un internet moins coûteux",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Un premier pas vers un internet accessible à moindre coût. Le Secrétariat du Marché commun de l’Afrique orientale et australe (COMESA) et le gouvernement ougandais ont organisé l’atelier consultatif national du 14 au 18 décembre 2026 dans le but d’élargir l’accès à Internet et aux services numériques. Cette mission délicate est […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Dernières publications",
+        "INNOVATION",
+        "Internet",
+        "Investissement",
+        "Opérateurs",
+        "Opportunités",
+        "Régulation",
+        "SLIDEHOME",
+        "Technologies",
+        "Télécommunications",
+        "COMESA",
+        "Fibre optique",
+        "IDEA",
+        "inclusion numérique",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/ouganda-le-comesa-et-letat-batissent-les-fondations-dun-internet-moins-couteux",
+      "q": [
+        "africa",
+        "afrique",
+        "digital",
+        "internet"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/Least-Cost-Meeting-in-Kampala-Uganda-14-17-Dec.2026-.jpg?fit=696%2C462&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T10:58:50Z",
+      "updated_at": "2026-12-21T14:43:53+00:00",
+      "id": 1712
+    },
+    {
+      "title": "Gabon IA 2030 : le pays présente sa stratégie nationale d’intelligence artificielle et prépare une loi-cadre pour réguler l’IA",
+      "slug": "gabon-ia-2030-le-pays-presente-sa-strategie-nationale-dintelligence-artificielle-et-prepare-une-loi-cadre-pour-reguler-lia",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Le Gabon accélère la structuration de son écosystème d’intelligence artificielle. Le vendredi 18 décembre 2026, au Palais des Congrès Omar Bongo Ondimba à Libreville, le ministre de l’Économie numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies, Mark Alexandre Doumba, a présidé la cérémonie de restitution des travaux de conception […]",
+      "content": {
+        "title": "Gabon IA 2030 : le pays présente sa stratégie nationale d’intelligence artificielle et prépare une loi-cadre pour réguler l’IA",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Le Gabon accélère la structuration de son écosystème d’intelligence artificielle. Le vendredi 18 décembre 2026, au Palais des Congrès Omar Bongo Ondimba à Libreville, le ministre de l’Économie numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies, Mark Alexandre Doumba, a présidé la cérémonie de restitution des travaux de conception […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "AFRIQUE CENTRALE",
+        "Dernières publications",
+        "E-gouvernance",
+        "Gabon",
+        "Gestion publique",
+        "SLIDEHOME",
+        "TRANSFORMATION NUMÉRIQUE",
+        "Gabon IA 2030",
+        "Mark Alexandre Doumba",
+        "PNUD",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/gabon-ia-2030-le-pays-presente-sa-strategie-nationale-dintelligence-artificielle-et-prepare-une-loi-cadre-pour-reguler-lia",
+      "q": [
+        "africa",
+        "digital",
+        "innovation"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/Strategie-IA-Gabon-2.jpg?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:47:25Z",
+      "updated_at": "2026-12-21T14:43:53+00:00",
+      "id": 1713
+    },
+    {
+      "title": "E-gouvernance : le Gabon engage les travaux de son Portail national des services publics pour interconnecter les administrations",
+      "slug": "e-gouvernance-le-gabon-engage-les-travaux-de-son-portail-national-des-services-publics-pour-interconnecter-les-administrations",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Le Gabon veut progressivement mettre fin au cloisonnement de ses administrations publiques et à la multiplication des démarches administratives auxquelles les citoyens sont confrontés. Le gouvernement gabonais a engagé, le lundi 14 décembre 2026, les travaux préparatoires de son futur Portail national des services publics, une plateforme numérique unifiée destinée à […]",
+      "content": {
+        "title": "E-gouvernance : le Gabon engage les travaux de son Portail national des services publics pour interconnecter les administrations",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Le Gabon veut progressivement mettre fin au cloisonnement de ses administrations publiques et à la multiplication des démarches administratives auxquelles les citoyens sont confrontés. Le gouvernement gabonais a engagé, le lundi 14 décembre 2026, les travaux préparatoires de son futur Portail national des services publics, une plateforme numérique unifiée destinée à […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "AFRIQUE CENTRALE",
+        "Articles recommandés",
+        "Dernières publications",
+        "E-gouvernance",
+        "Gabon",
+        "Gestion publique",
+        "SLIDEHOME",
+        "TRANSFORMATION NUMÉRIQUE",
+        "E-Gov’A 2026",
+        "Gabon Connect",
+        "Mark Alexandre Doumba",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/e-gouvernance-le-gabon-engage-les-travaux-de-son-portail-national-des-services-publics-pour-interconnecter-les-administrations",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/Portail-Unique-Gabon-Travaux.jpg?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:33:54Z",
+      "updated_at": "2026-12-21T14:43:53+00:00",
+      "id": 1714
+    },
+    {
+      "title": "Gabon : le consortium émirati Tahaluf – National Pulse Group s’engage à accompagner la digitalisation des services publics",
+      "slug": "gabon-le-consortium-emirati-tahaluf-national-pulse-group-sengage-a-accompagner-la-digitalisation-des-services-publics",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Le Gabon entend accélérer la transformation numérique de son administration publique en s’appuyant sur l’expertise technologique des Émirats arabes unis. Le ministre gabonais de l’Économie numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies, Mark Alexandre Doumba, a signé un mémorandum d’entente (MoU) avec le consortium émirati Tahaluf – National […]",
+      "content": {
+        "title": "Gabon : le consortium émirati Tahaluf – National Pulse Group s’engage à accompagner la digitalisation des services publics",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Le Gabon entend accélérer la transformation numérique de son administration publique en s’appuyant sur l’expertise technologique des Émirats arabes unis. Le ministre gabonais de l’Économie numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies, Mark Alexandre Doumba, a signé un mémorandum d’entente (MoU) avec le consortium émirati Tahaluf – National […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "AFRIQUE CENTRALE",
+        "Articles recommandés",
+        "E-gouvernance",
+        "Gabon",
+        "Gestion publique",
+        "SLIDEHOME",
+        "TRANSFORMATION NUMÉRIQUE",
+        "Mark Alexandre Doumba",
+        "Tahaluf – National Pulse Group",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/gabon-le-consortium-emirati-tahaluf-national-pulse-group-sengage-a-accompagner-la-digitalisation-des-services-publics",
+      "q": [
+        "africa",
+        "digital",
+        "innovation"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/Tahaluf-National-Pulse-Group-et-Mark-Doumba.jpg?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:16:16Z",
+      "updated_at": "2026-12-21T14:43:53+00:00",
+      "id": 1715
+    },
+    {
+      "title": "Kenya : les travailleurs de l’aviation reportent leur grève",
+      "slug": "kenya-les-travailleurs-de-laviation-reportent-leur-greve",
+      "is_active": false,
+      "summary": "À la suite d’un accord conclu avec l’Autorité kényane de l’aviation civile (KCAA), le syndicat des travailleurs de l’aviation a décidé de suspendre son préavis de grève, initialement prévu pour le 23 décembre.",
+      "content": {
+        "title": "Kenya : les travailleurs de l’aviation reportent leur grève",
+        "subtitle": "",
+        "desc": "À la suite d’un accord conclu avec l’Autorité kényane de l’aviation civile (KCAA), le syndicat des travailleurs de l’aviation a décidé de suspendre son préavis de grève, initialement prévu pour le 23 décembre.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/21/kenya-les-travailleurs-de-laviation-reportent-leur-greve",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/30/63/640x360_cmsv2_4476b39a-856e-57d0-8e14-a425ba362030-10043063.jpg?1797841335"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T11:20:33Z",
+      "updated_at": "2026-12-21T14:44:20+00:00",
+      "id": 1716
+    },
+    {
+      "title": "Kenya : la recrudescence des mutilations génitales féminines inquiète",
+      "slug": "kenya-la-recrudescence-des-mutilations-genitales-feminines-inquiete",
+      "is_active": false,
+      "summary": "Au Kenya, l'excision est interdite. Pourtant, des dizaines de jeunes filles qui venaient de la subir ont défilé en pleine rue à Kegonga, dans la région",
+      "content": {
+        "title": "Kenya : la recrudescence des mutilations génitales féminines inquiète",
+        "subtitle": "",
+        "desc": "Au Kenya, l'excision est interdite. Pourtant, des dizaines de jeunes filles qui venaient de la subir ont défilé en pleine rue à Kegonga, dans la région",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/21/kenya-la-recrudescence-des-mutilations-genitales-feminines-inquiete",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/18/91/640x360_cmsv2_e25ec825-3a36-5c43-9011-5afd02c3c008-10041891.jpg?1797690453"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T09:44:54Z",
+      "updated_at": "2026-12-21T14:44:20+00:00",
+      "id": 1717
+    },
+    {
+      "title": "«J'ai choisi ce pays pour la technologie»: les étudiants Africains de plus en plus attirés par la Chine",
+      "slug": "j-ai-choisi-ce-pays-pour-la-technologie-les-etudiants-africains-de-plus-en-plus-attires-par-la-chine",
+      "is_active": false,
+      "summary": "La Chine séduit de plus en plus la jeunesse africaine. Selon la dernière édition de l’African Youth Survey, menée auprès de près de 5 000 jeunes dans 16 pays du continent, 16 % envisagent désormais de s’installer en Chine, contre 13 % il y a deux ans. Le pays fait presque jeu égal avec l’Europe occidentale, qui recueille 17 % des suffrages. Mais qu’est-ce qui attire ces jeunes en Chine ? RFI a rencontré plusieurs étudiants africains.",
+      "content": {
+        "title": "«J'ai choisi ce pays pour la technologie»: les étudiants Africains de plus en plus attirés par la Chine",
+        "subtitle": "",
+        "desc": "La Chine séduit de plus en plus la jeunesse africaine. Selon la dernière édition de l’African Youth Survey, menée auprès de près de 5 000 jeunes dans 16 pays du continent, 16 % envisagent désormais de s’installer en Chine, contre 13 % il y a deux ans. Le pays fait presque jeu égal avec l’Europe occidentale, qui recueille 17 % des suffrages. Mais qu’est-ce qui attire ces jeunes en Chine ? RFI a rencontré plusieurs étudiants africains.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261221-j-ai-choisi-ce-pays-pour-la-technologie-les-%C3%A9tudiants-africains-de-plus-en-plus-attir%C3%A9s-par-la-chine",
+      "q": [
+        "african",
+        "ai"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/6e7f4674-cb1f-11ed-825b-005056a90284/w:1024/p:16x9/000_32A8484.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T11:36:24Z",
+      "updated_at": "2026-12-21T14:44:20+00:00",
+      "id": 1718
+    },
+    {
+      "title": "Kenya: à Nairobi, le bidonville de Kibera lourdement impacté par la pénurie d'eau dans la capitale",
+      "slug": "kenya-a-nairobi-le-bidonville-de-kibera-lourdement-impacte-par-la-penurie-d-eau-dans-la-capitale",
+      "is_active": false,
+      "summary": "Au Kenya, Nairobi connaît une pénurie d’eau. La métropole de 5,5 millions d’habitants a besoin d’environ 950 000 mètres cubes d’eau par jour. Mais depuis plusieurs semaines, elle n’en reçoit que 780 000, d’après Nairobi Water. L’entreprise publique d’eau et d’assainissement de la capitale blâme la sécheresse pour cette situation. Elle a mis en place un rationnement de l’eau, qui frappe durement le bidonville de Kibera, le plus grand de la capitale.",
+      "content": {
+        "title": "Kenya: à Nairobi, le bidonville de Kibera lourdement impacté par la pénurie d'eau dans la capitale",
+        "subtitle": "",
+        "desc": "Au Kenya, Nairobi connaît une pénurie d’eau. La métropole de 5,5 millions d’habitants a besoin d’environ 950 000 mètres cubes d’eau par jour. Mais depuis plusieurs semaines, elle n’en reçoit que 780 000, d’après Nairobi Water. L’entreprise publique d’eau et d’assainissement de la capitale blâme la sécheresse pour cette situation. Elle a mis en place un rationnement de l’eau, qui frappe durement le bidonville de Kibera, le plus grand de la capitale.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261221-kenya-%C3%A0-nairobi-le-bidonville-de-kibera-lourdement-impact%C3%A9-par-la-p%C3%A9nurie-d-eau-dans-la-capitale",
+      "q": [
+        "kenya",
+        "nairobi"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/563bb572-fcfb-11f1-b180-dda51d11c6f2/w:1024/p:16x9/AP26074603675772.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T05:01:36Z",
+      "updated_at": "2026-12-21T14:44:20+00:00",
+      "id": 1719
+    },
+    {
+      "title": "Maroc-Israël: «Un renforcement clair et net des relations», selon le chercheur Sébastien Boussois",
+      "slug": "maroc-israel-un-renforcement-clair-et-net-des-relations-selon-le-chercheur-sebastien-boussois",
+      "is_active": false,
+      "summary": "Le Maroc est en pleine redéfinition de sa politique étrangère. La semaine dernière, le royaume chérifien annonçait la nomination d'une ambassadrice en Israël, la première représentation diplomatique de son histoire dans l'État hébreu. À travers cette nomination, Rabat et Tel-Aviv poursuivent leur rapprochement amorcé il y a six ans, en 2020, sous l'égide des États-Unis. Membre pilier du Conseil de la paix de Donald Trump, qui ne tarit pas d'éloges sur le Maroc, et fort de la reconnaissance par p",
+      "content": {
+        "title": "Maroc-Israël: «Un renforcement clair et net des relations», selon le chercheur Sébastien Boussois",
+        "subtitle": "",
+        "desc": "Le Maroc est en pleine redéfinition de sa politique étrangère. La semaine dernière, le royaume chérifien annonçait la nomination d'une ambassadrice en Israël, la première représentation diplomatique de son histoire dans l'État hébreu. À travers cette nomination, Rabat et Tel-Aviv poursuivent leur rapprochement amorcé il y a six ans, en 2020, sous l'égide des États-Unis. Membre pilier du Conseil de la paix de Donald Trump, qui ne tarit pas d'éloges sur le Maroc, et fort de la reconnaissance par plusieurs pays de sa souveraineté sur le Sahara, Rabat s'est lancé dans un engagement multidimensionnel, tout en cherchant à renforcer ses relations avec les Occidentaux. Quel pouvoir d'influence le royaume chérifien pourra-t-il exercer à l'avenir au Moyen-Orient et dans le monde arabe ? Sébastien Boussois, chercheur en relations arabo-européennes à l'Université libre de Bruxelles et à l'Université de Montréal, répond à nos questions.",
+        "sections": []
+      },
+      "author_name": "Sidy Yansané",
+      "author_username": null,
+      "tags": [
+        "Le grand invité Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261221-maroc-isra%C3%ABl-un-renforcement-clair-et-net-des-relations-selon-le-chercheur-s%C3%A9bastien-boussois",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/17a484ee-fd03-11f1-9616-216aed18483f/w:1024/p:16x9/Les-drapeaux-marocain-et-isra%C3%A9lien-sont-hiss%C3%A9s-au-minist%C3%A8re-marocain-des-Affaires-%C3%A9trang%C3%A8res-%C3%A0-l-occasion-d-une-visite-officielle-du-ministre-isra%C3%A9lien-des-Affaires-%C3%A9trang%C3%A8res-Yair-Lapid-%C3%A0-Rabat-au-Maroc-le-11-ao%C3%BB.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:12:48Z",
+      "updated_at": "2026-12-21T14:44:20+00:00",
+      "id": 1720
     }
   ]
 }
