@@ -39185,6 +39185,474 @@
         "tech"
       ],
       "id": 1569
+    },
+    {
+      "title": "[Online] Maratona .NET Conf 2026: .NET 11, C# 15, ASP.NET Core, IA, Azure...",
+      "slug": "online-maratona-net-conf-2026-net-11-c-15-asp-net-core-ia-azure-2",
+      "is_active": false,
+      "description": ".NET meetup Online",
+      "event_date": "2026-12-22",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-maratona-net-conf-2026-net-11-c-15-asp-net-core-ia-azure-317901950",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BOnline%255D%2520Maratona%2520.NET%2520Conf%25202026%253A%2520.NET%252011%252C%2520C%2523%252015%252C%2520ASP.NET%2520Core%252C%2520IA%252C%2520Azure...,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252022%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-22",
+      "q": [
+        "meetup"
+      ],
+      "id": 1570
+    },
+    {
+      "title": "Online: Cursed Rust - Milan Šedivý",
+      "slug": "online-cursed-rust-milan-sedivy",
+      "is_active": false,
+      "description": "Rust meetup Online",
+      "event_date": "2027-01-04",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-cursed-rust-milan-sedivy-317894146",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Online%253A%2520Cursed%2520Rust%2520-%2520Milan%2520%25C5%25A0ediv%25C3%25BD,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-04",
+      "q": [
+        "meetup"
+      ],
+      "id": 1571
+    },
+    {
+      "title": "ComChan: A Blazingly Fast serial monitor with a plotter TUI written in Rust",
+      "slug": "comchan-a-blazingly-fast-serial-monitor-with-a-plotter-tui-written-in-rust",
+      "is_active": false,
+      "description": "Rust meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/com-chan-a-blazingly-fast-serial-monitor-with-a-plotter-tui-written-in-rust-317894159",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:ComChan%253A%2520A%2520Blazingly%2520Fast%2520serial%2520monitor%2520with%2520a%2520plotter%2520TUI%2520written%2520in%2520Rust,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup"
+      ],
+      "id": 1572
+    },
+    {
+      "title": "Online: Nix for Developers - by Oliver Davies",
+      "slug": "online-nix-for-developers-by-oliver-davies",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-06",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-nix-for-developers-by-oliver-davies-317894175",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Online%253A%2520Nix%2520for%2520Developers%2520-%2520by%2520Oliver%2520Davies,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1573
+    },
+    {
+      "title": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
+      "slug": "free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-7",
+      "is_active": false,
+      "description": "Startup meetup Online",
+      "event_date": "2027-01-12",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbqb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Free%2520Startup%2520Fundraising%2520Office%2520Hours%2520Expert%2520AMA%2520with%2520Angel%2520Investor%2520Scott%2520Fox!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup",
+        "startup"
+      ],
+      "id": 1574
+    },
+    {
+      "title": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
+      "slug": "free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-8",
+      "is_active": false,
+      "description": "Startup meetup Online",
+      "event_date": "2027-01-19",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbzb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Free%2520Startup%2520Fundraising%2520Office%2520Hours%2520Expert%2520AMA%2520with%2520Angel%2520Investor%2520Scott%2520Fox!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252019%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-19",
+      "q": [
+        "meetup",
+        "startup"
+      ],
+      "id": 1575
+    },
+    {
+      "title": "Fourth Tuesday Rust Bookclub",
+      "slug": "fourth-tuesday-rust-bookclub-2",
+      "is_active": false,
+      "description": "Rust meetup Online",
+      "event_date": "2027-01-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/fourth-tuesday-rust-bookclub-317041534",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Fourth%2520Tuesday%2520Rust%2520Bookclub,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252027%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-27",
+      "q": [
+        "meetup"
+      ],
+      "id": 1576
+    },
+    {
+      "title": "Advanced Reliability & I sold my SAAS",
+      "slug": "advanced-reliability-i-sold-my-saas",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-02-09",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/advanced-reliability-and-i-sold-my-saas-317894923",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Advanced%2520Reliability%2520%2526%2520I%2520sold%2520my%2520SAAS,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-02-09",
+      "q": [
+        "meetup",
+        "tech",
+        "saas"
+      ],
+      "id": 1577
+    },
+    {
+      "title": "Flutter Meetup #41",
+      "slug": "flutter-meetup-41",
+      "is_active": false,
+      "description": "Flutter meetup in Zhongzheng District, Taiwan",
+      "event_date": "2026-12-29",
+      "location": "Zhongzheng District",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/flutter-meetup-41-317900917",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Flutter%2520Meetup%2520%252341,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Zhongzheng%2520District%252C%2520Taiwan,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup"
+      ],
+      "id": 1578
+    },
+    {
+      "title": "Khoá Học Professional Agile Leadership (PAL) Essentials - Tháng 1 2027",
+      "slug": "khoa-hoc-professional-agile-leadership-pal-essentials-thang-1-2027",
+      "is_active": false,
+      "description": "Agile meetup in Ho Chi Minh City, Vietnam",
+      "event_date": "2027-01-16",
+      "location": "Ho Chi Minh City",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/khoa-hoc-professional-agile-leadership-pal-essentials-thang-1-2027-316760137",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Kho%25C3%25A1%2520H%25E1%25BB%258Dc%2520Professional%2520Agile%2520Leadership%2520(PAL)%2520Essentials%2520-%2520Th%25C3%25A1ng%25201%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016-17%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Ho%2520Chi%2520Minh%2520City%252C%2520Vietnam,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "meetup"
+      ],
+      "id": 1579
+    },
+    {
+      "title": "AWS re:Invent 2026 re:Cap (Developers Edition) - sponsored by NordHero",
+      "slug": "aws-re-invent-2026-re-cap-developers-edition-sponsored-by-nordhero",
+      "is_active": false,
+      "description": "AWS meetup in Kuopio, Finland",
+      "event_date": "2027-01-07",
+      "location": "Kuopio",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-re-invent-2026-re-cap-developers-edition-sponsored-by-nord-hero-317833188",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520re%253AInvent%25202026%2520re%253ACap%2520(Developers%2520Edition)%2520-%2520sponsored%2520by%2520NordHero,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Kuopio%252C%2520Finland,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup"
+      ],
+      "id": 1580
+    },
+    {
+      "title": "HoustonXR December Social at Star Pizza #1",
+      "slug": "houstonxr-december-social-at-star-pizza-1",
+      "is_active": false,
+      "description": "Tech meetup in Houston, United States",
+      "event_date": "2026-12-23",
+      "location": "Houston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/houston-xr-december-social-at-star-pizza-1-317878939",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:HoustonXR%2520December%2520Social%2520at%2520Star%2520Pizza%2520%25231,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252023%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Houston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-23",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1581
+    },
+    {
+      "title": "Game Dev Drinks",
+      "slug": "game-dev-drinks-2",
+      "is_active": false,
+      "description": "Game dev meetup in Montreal, Canada",
+      "event_date": "2026-12-24",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-drinks-317708119",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Drinks,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252024-25%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-24",
+      "q": [
+        "meetup"
+      ],
+      "id": 1582
+    },
+    {
+      "title": "How to Pitch to Investors and Get the Deal in a COVID-19 World",
+      "slug": "how-to-pitch-to-investors-and-get-the-deal-in-a-covid-19-world-3",
+      "is_active": false,
+      "description": "Tech meetup in Palo Alto, United States",
+      "event_date": "2026-12-24",
+      "location": "Palo Alto",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-pitch-to-investors-and-get-the-deal-in-a-covid-19-world-jjqtzryjcqbgc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520Pitch%2520to%2520Investors%2520and%2520Get%2520the%2520Deal%2520in%2520a%2520COVID-19%2520World,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252024%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Palo%2520Alto%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-24",
+      "q": [
+        "meetup",
+        "pitch",
+        "tech"
+      ],
+      "id": 1583
+    },
+    {
+      "title": "Weekly Project Meetup",
+      "slug": "weekly-project-meetup-3",
+      "is_active": false,
+      "description": "Game dev meetup in Plano, United States",
+      "event_date": "2026-12-25",
+      "location": "Plano",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/weekly-project-meetup-317710219",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Weekly%2520Project%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252025%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Plano%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-25",
+      "q": [
+        "meetup"
+      ],
+      "id": 1584
+    },
+    {
+      "title": "AI Coffee and Conversation",
+      "slug": "ai-coffee-and-conversation-3",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Jackson, United States",
+      "event_date": "2026-12-26",
+      "location": "Jackson",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-coffee-and-conversation-317637894",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Coffee%2520and%2520Conversation,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jackson%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1585
+    },
+    {
+      "title": "In-Person Game Development Meetup",
+      "slug": "in-person-game-development-meetup-3",
+      "is_active": false,
+      "description": "Game dev meetup in Pittsburgh, United States",
+      "event_date": "2026-12-26",
+      "location": "Pittsburgh",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/in-person-game-development-meetup-317727088",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:In-Person%2520Game%2520Development%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Pittsburgh%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup"
+      ],
+      "id": 1586
+    },
+    {
+      "title": "Side Project Saturday for Engineers",
+      "slug": "side-project-saturday-for-engineers-3",
+      "is_active": false,
+      "description": "Tech meetup in San Francisco, United States",
+      "event_date": "2026-12-26",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/side-project-saturday-for-engineers-317726980",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Side%2520Project%2520Saturday%2520for%2520Engineers,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1587
+    },
+    {
+      "title": "Café con marraqueta en las nubes - Christmas Edition",
+      "slug": "cafe-con-marraqueta-en-las-nubes-christmas-edition",
+      "is_active": false,
+      "description": "Tech meetup in La Paz, Bolivia",
+      "event_date": "2026-12-22",
+      "location": "La Paz",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/cafe-con-marraqueta-en-las-nubes-christmas-edition-317893739",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Caf%25C3%25A9%2520con%2520marraqueta%2520en%2520las%2520nubes%2520-%2520Christmas%2520Edition,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252022-23%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:La%2520Paz%252C%2520Bolivia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-21T06:17:46+00:00",
+      "updated_at": "2026-12-21T06:17:46+00:00",
+      "eventDate": "2026-12-22",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1588
     }
   ]
 }
