@@ -54250,6 +54250,851 @@
       "created_at": "2026-12-21T23:00:36Z",
       "updated_at": "2026-12-22T06:10:29+00:00",
       "id": 1735
+    },
+    {
+      "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+      "slug": "nigerias-fintechs-are-ignoring-the-fraudster-inside-their-existing-databases",
+      "is_active": false,
+      "summary": "Nigeria’s fintechs have invested heavily in customer verification, but a major fraud vulnerability remains: suspicious identities and hidden account connections buried in databases built under older KYC standards.",
+      "content": {
+        "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+        "subtitle": "",
+        "desc": "Nigeria’s fintechs have invested heavily in customer verification, but a major fraud vulnerability remains: suspicious identities and hidden account connections buried in databases built under older KYC standards.",
+        "sections": []
+      },
+      "author_name": "Guest Author",
+      "author_username": null,
+      "tags": [
+        "Opinion",
+        "Dojah",
+        "Fintech",
+        "fraud",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks",
+      "q": [
+        "nigeria"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-22T12:46:21Z",
+      "updated_at": "2026-12-22T16:34:27+00:00",
+      "id": 1736
+    },
+    {
+      "title": "The tech stories we wished we wrote in 2026",
+      "slug": "the-tech-stories-we-wished-we-wrote-in-2026",
+      "is_active": false,
+      "summary": "For this year’s Jealousy List, we asked our reporters, writers and editors to share the pieces they wish they had written, produced or been part of making.",
+      "content": {
+        "title": "The tech stories we wished we wrote in 2026",
+        "subtitle": "",
+        "desc": "For this year’s Jealousy List, we asked our reporters, writers and editors to share the pieces they wish they had written, produced or been part of making.",
+        "sections": []
+      },
+      "author_name": "Editor",
+      "author_username": null,
+      "tags": [
+        "Features",
+        "TC Jealousy List",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/tc-jealousy-list-2026",
+      "q": [
+        "tech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-22T11:22:55Z",
+      "updated_at": "2026-12-22T16:34:27+00:00",
+      "id": 1737
+    },
+    {
+      "title": "Why local AI tools must earn the trust of newsrooms",
+      "slug": "why-local-ai-tools-must-earn-the-trust-of-newsrooms",
+      "is_active": false,
+      "summary": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.",
+      "content": {
+        "title": "Why local AI tools must earn the trust of newsrooms",
+        "subtitle": "",
+        "desc": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.",
+        "sections": []
+      },
+      "author_name": "Guest Author",
+      "author_username": null,
+      "tags": [
+        "Opinion",
+        "AI",
+        "journalism",
+        "local AI",
+        "newsroom",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools",
+      "q": [
+        "nigeria",
+        "ai"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-22T10:00:00Z",
+      "updated_at": "2026-12-22T16:34:27+00:00",
+      "id": 1738
+    },
+    {
+      "title": "Fintech : le compte salaire Paycheck de Grey aurait traité un million de dollars dès son premier mois",
+      "slug": "fintech-le-compte-salaire-paycheck-de-grey-aurait-traite-un-million-de-dollars-des-son-premier-mois",
+      "is_active": false,
+      "summary": "Lancée le 28 octobre 2026 par la fintech nigériane Grey, l’offre de compte salaire multi-devises Paycheck aurait traité un million de dollars de paiements lors de son premier mois d’exploitation, selon les chiffres communiqués par l’entreprise à TechCabal et à Disrupt Africa. Pensé pour les professionnels africains rémunérés en dollars, en livres sterling ou en euros, le produit mise sur la répartition automatique des revenus, des poches d’épargne rémunérées et un tirage au sort mensuel afin de ",
+      "content": {
+        "title": "Fintech : le compte salaire Paycheck de Grey aurait traité un million de dollars dès son premier mois",
+        "subtitle": "",
+        "desc": "Lancée le 28 octobre 2026 par la fintech nigériane Grey, l’offre de compte salaire multi-devises Paycheck aurait traité un million de dollars de paiements lors de son premier mois d’exploitation, selon les chiffres communiqués par l’entreprise à TechCabal et à Disrupt Africa. Pensé pour les professionnels africains rémunérés en dollars, en livres sterling ou en euros, le produit mise sur la répartition automatique des revenus, des poches d’épargne rémunérées et un tirage au sort mensuel afin de retenir les fonds sur la plateforme. Un premier million de dollars déclaratif pour capter les salaires en devises Présenté le 28 octobre 2026 lors de l’événement Moonshot by TechCabal à Lagos, Paycheck permet aux travailleurs à distance et professionnels africains de percevoir leurs salaires en dollars américains, en livres sterling ou en euros directement sur leur compte Grey. Selon les informations transmises par l’entreprise à TechCabal le 15 décembre puis à Disrupt Africa le 21 décembre, le ",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Fintech-le-compte-salaire-Paycheck-de-Grey-aurait-traite-un-million-de-dollars-des-son-premier-mois_a2645.html",
+      "q": [
+        "africa",
+        "afrique",
+        "nigeria",
+        "lagos",
+        "fintech"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99124680-69372708.jpg?v=1797929241"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:10:00Z",
+      "updated_at": "2026-12-22T16:34:28+00:00",
+      "id": 1739
+    },
+    {
+      "title": "Afrique du Sud : Truecaller recense 108 millions d’appels indésirables par jour à l’approche des fêtes",
+      "slug": "afrique-du-sud-truecaller-recense-108-millions-dappels-indesirables-par-jour-a-lapproche-des-fetes",
+      "is_active": false,
+      "summary": "Dans un communiqué du 14 décembre 2026 repris par SABC News et TechCabal, l’application d’identification d’appelants et de blocage d’appels Truecaller indique avoir recensé 6,62 milliards d’appels indésirables en Afrique du Sud en octobre et novembre 2026, soit 108 millions par jour en moyenne. Les utilisateurs en ont bloqué 2,54 milliards, en hausse de 17,6 % sur un an, tandis que la part classée en démarchage commercial bondit au-delà de 54 %. Ces chiffres relancent le débat sur l’application ",
+      "content": {
+        "title": "Afrique du Sud : Truecaller recense 108 millions d’appels indésirables par jour à l’approche des fêtes",
+        "subtitle": "",
+        "desc": "Dans un communiqué du 14 décembre 2026 repris par SABC News et TechCabal, l’application d’identification d’appelants et de blocage d’appels Truecaller indique avoir recensé 6,62 milliards d’appels indésirables en Afrique du Sud en octobre et novembre 2026, soit 108 millions par jour en moyenne. Les utilisateurs en ont bloqué 2,54 milliards, en hausse de 17,6 % sur un an, tandis que la part classée en démarchage commercial bondit au-delà de 54 %. Ces chiffres relancent le débat sur l’application de l’article 69 de la loi sud-africaine sur la protection des données (POPIA). 6,62 milliards d’appels indésirables identifiés en deux mois, en hausse de 9,8 % Selon les données publiées le 14 décembre 2026 par Truecaller et détaillées par SABC News le 18 décembre puis par TechCabal le 21 décembre, 6,62 milliards d’appels indésirables (arrondis à 6,6 milliards par TechCabal) ont été identifiés en Afrique du Sud sur les mois d’octobre et novembre 2026, soit environ 108 millions par jour et une pr",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Afrique-du-Sud-Truecaller-recense-108-millions-d-appels-indesirables-par-jour-a-l-approche-des-fetes_a2644.html",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99124668-69372666.jpg?v=1797929195"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T12:25:00Z",
+      "updated_at": "2026-12-22T16:34:28+00:00",
+      "id": 1740
+    },
+    {
+      "title": "Nigeria : Omni rachète Pika Insights pour capter les données de vente du commerce de quartier",
+      "slug": "nigeria-omni-rachete-pika-insights-pour-capter-les-donnees-de-vente-du-commerce-de-quartier",
+      "is_active": false,
+      "summary": "La plateforme nigériane de commerce B2B et de distribution Omni (OmniRetail) a annoncé le 21 décembre 2026 le rachat de Pika Insights, une jeune pousse lagosienne fondée en 2022 qui numérise les ventes des petits commerces informels, pour un montant non divulgué. Deux des cofondateurs de Pika, Sadiq Edu et Arum-Jugu Galadima, rejoignent l’équipe dirigeante d’Omni. L’intégration de l’outil, qui revendique plus de 14 000 commerces inscrits et plus de 62 000 références, débutera au Nigeria avant le",
+      "content": {
+        "title": "Nigeria : Omni rachète Pika Insights pour capter les données de vente du commerce de quartier",
+        "subtitle": "",
+        "desc": "La plateforme nigériane de commerce B2B et de distribution Omni (OmniRetail) a annoncé le 21 décembre 2026 le rachat de Pika Insights, une jeune pousse lagosienne fondée en 2022 qui numérise les ventes des petits commerces informels, pour un montant non divulgué. Deux des cofondateurs de Pika, Sadiq Edu et Arum-Jugu Galadima, rejoignent l’équipe dirigeante d’Omni. L’intégration de l’outil, qui revendique plus de 14 000 commerces inscrits et plus de 62 000 références, débutera au Nigeria avant le Ghana et la Côte d’Ivoire. Mettre la main sur les données de caisse des boutiques de quartier Fondée en 2022 à Lagos, Pika Insights propose une application mobile permettant aux petits commerçants d’enregistrer leurs ventes quotidiennes, de suivre leurs dépenses, de gérer leurs stocks et de tenir le compte des crédits accordés à leurs clients. Selon le communiqué transmis le 21 décembre 2026 à Condia et à TechCabal, l’application revendique plus de 14 000 commerces inscrits et un catalogue de p",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-Omni-rachete-Pika-Insights-pour-capter-les-donnees-de-vente-du-commerce-de-quartier_a2643.html",
+      "q": [
+        "nigeria",
+        "ghana",
+        "lagos",
+        "startup",
+        "fintech",
+        "mobile",
+        "e-commerce"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99124655-69372627.jpg?v=1797929120"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T11:40:00Z",
+      "updated_at": "2026-12-22T16:34:28+00:00",
+      "id": 1741
+    },
+    {
+      "title": "Nigeria : Synafare porte ses transactions à 10,3 millions de dollars en 2026 et étend son financement aux motos électriques",
+      "slug": "nigeria-synafare-porte-ses-transactions-a-10-3-millions-de-dollars-en-2026-et-etend-son-financement-aux-motos-electriques",
+      "is_active": false,
+      "summary": "La place de marché lagosienne d’équipements solaires Synafare affirme avoir traité 10,3 millions de dollars de transactions en 2026, soit environ neuf fois son volume de 2025, et dépassé le million de dollars de chiffre d’affaires. Forte de ce modèle de financement d’actifs, l’entreprise se réorganise en trois branches et lance à Lagos un pilote de trente motos électriques financées à la journée. L’essentiel du volume repose toutefois sur une base encore très concentrée : seules 56 des plus de 2",
+      "content": {
+        "title": "Nigeria : Synafare porte ses transactions à 10,3 millions de dollars en 2026 et étend son financement aux motos électriques",
+        "subtitle": "",
+        "desc": "La place de marché lagosienne d’équipements solaires Synafare affirme avoir traité 10,3 millions de dollars de transactions en 2026, soit environ neuf fois son volume de 2025, et dépassé le million de dollars de chiffre d’affaires. Forte de ce modèle de financement d’actifs, l’entreprise se réorganise en trois branches et lance à Lagos un pilote de trente motos électriques financées à la journée. L’essentiel du volume repose toutefois sur une base encore très concentrée : seules 56 des plus de 2 000 entreprises inscrites ont effectivement passé commande cette année. Neuf fois plus de transactions en un an, tirées à 69 % par le financement Partie d’une première ligne de crédit de 6 000 dollars, soit 10 millions de nairas selon son cofondateur Segun Allen, Synafare indique à Condia le 18 décembre 2026 avoir traité 10,3 millions de dollars de commandes d’équipements cette année, contre 1,1 million en 2025. Segun Allen précise que la société ne comptabilise une transaction qu’une fois le f",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-Synafare-porte-ses-transactions-a-103-millions-de-dollars-en-2026-et-etend-son-financement-aux-motos_a2642.html",
+      "q": [
+        "nigeria",
+        "lagos",
+        "fintech"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99124635-69372597.jpg?v=1797929060"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T10:55:00Z",
+      "updated_at": "2026-12-22T16:34:28+00:00",
+      "id": 1742
+    },
+    {
+      "title": "Bénin : Cotonou lance un Pacte pour le numérique et l’IA de 400 milliards de francs CFA sur la période 2026-2033",
+      "slug": "benin-cotonou-lance-un-pacte-pour-le-numerique-et-lia-de-400-milliards-de-francs-cfa-sur-la-periode-2026-2033",
+      "is_active": false,
+      "summary": "Le gouvernement béninois a lancé le 14 décembre 2026 à Cotonou, avec l’appui du Groupe de la Banque mondiale, son Pacte pour le numérique et l’intelligence artificielle pour la période 2026-2033. Présentée par le ministre de la Transformation digitale et de l’Innovation, Mahuna Akplogan, cette feuille de route prévoit de mobiliser 400 milliards de francs CFA d’investissements publics et privés, soit environ 610 millions d’euros ou 654 millions de dollars selon les conversions de la presse. Le pr",
+      "content": {
+        "title": "Bénin : Cotonou lance un Pacte pour le numérique et l’IA de 400 milliards de francs CFA sur la période 2026-2033",
+        "subtitle": "",
+        "desc": "Le gouvernement béninois a lancé le 14 décembre 2026 à Cotonou, avec l’appui du Groupe de la Banque mondiale, son Pacte pour le numérique et l’intelligence artificielle pour la période 2026-2033. Présentée par le ministre de la Transformation digitale et de l’Innovation, Mahuna Akplogan, cette feuille de route prévoit de mobiliser 400 milliards de francs CFA d’investissements publics et privés, soit environ 610 millions d’euros ou 654 millions de dollars selon les conversions de la presse. Le programme s’inscrit dans le prolongement de la stratégie nationale d’IA adoptée en 2023. Un programme de 400 milliards de francs CFA lancé avec l’appui de la Banque mondiale Dévoilé lundi 14 décembre 2026 à Cotonou lors d’une rencontre conjointe consacrée également à l’agriculture, le Pacte pour le numérique et l’intelligence artificielle 2026-2033 a été lancé en parallèle d’un second dispositif baptisé « AgriConnect », dans le cadre de la vision « Bénin Alafia 2060 » et du Programme d’action du g",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Benin-Cotonou-lance-un-Pacte-pour-le-numerique-et-l-IA-de-400-milliards-de-francs-CFA-sur-la-periode-2026-2033_a2641.html",
+      "q": [
+        "africa",
+        "afrique",
+        "tech",
+        "mobile",
+        "innovation"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99124598-69372576.jpg?v=1797929001"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T10:10:00Z",
+      "updated_at": "2026-12-22T16:34:28+00:00",
+      "id": 1743
+    },
+    {
+      "title": "Kenya : Mwenda Mugendi automatise l’évaluation des risques et les indemnisations d’assurance",
+      "slug": "kenya-mwenda-mugendi-automatise-levaluation-des-risques-et-les-indemnisations-dassurance",
+      "is_active": false,
+      "summary": "Written by: Melchior Koba Sur un continent exposé aux extrêmes climatiques, attendre des mois pour être indemnisé coûte cher. Au Kenya, un entrepreneur mis sur la donnée pour rendre l’assurance plus réactive. Directeur général d’Agrails, qu’il a cofondée en 2023, l’entrepreneur kényan Mwenda Mugendi rend la couverture des risques climatiques plus rapide, plus fiable et mieux ciblée. Grâce au numérique, sa jeune entreprise automatise à la fois l’évaluation des risques et le versement des indemnis",
+      "content": {
+        "title": "Kenya : Mwenda Mugendi automatise l’évaluation des risques et les indemnisations d’assurance",
+        "subtitle": "",
+        "desc": "Written by: Melchior Koba Sur un continent exposé aux extrêmes climatiques, attendre des mois pour être indemnisé coûte cher. Au Kenya, un entrepreneur mis sur la donnée pour rendre l’assurance plus réactive. Directeur général d’Agrails, qu’il a cofondée en 2023, l’entrepreneur kényan Mwenda Mugendi rend la couverture des risques climatiques plus rapide, plus fiable et mieux ciblée. Grâce au numérique, sa jeune entreprise automatise à la fois l’évaluation des risques et le versement des indemnisations. En combinant intelligence artificielle, analyse de données climatiques et imagerie satellitaire, Agrails permet aux assureurs et aux établissements financiers de mieux anticiper les aléas. Ils peuvent ainsi concevoir des polices d’assurance réellement adaptées aux besoins de leurs clients. Holmes, un moteur conçu pour automatiser la protection Le cœur de cette solution repose sur Holmes, une plateforme qui agrège et croise de multiples sources : données météorologiques, observations sate",
+        "sections": []
+      },
+      "author_name": "Melchior Koba",
+      "author_username": null,
+      "tags": [
+        "Tech Stars",
+        "WHOSWHO",
+        "FINTECH",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/tech-stars/kenya-mwenda-mugendi-automatise-l-evaluation-des-risques-et-les-indemnisations-d-assurance",
+      "q": [
+        "kenya",
+        "nairobi",
+        "data",
+        "mobile"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/a2e4a9e87512c1db9bdf53c4bfc14071_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T16:22:57Z",
+      "updated_at": "2026-12-22T16:34:29+00:00",
+      "id": 1744
+    },
+    {
+      "title": "Avec Ladder, Maame Abrema Quarm centralise et planifie les finances par l’IA",
+      "slug": "avec-ladder-maame-abrema-quarm-centralise-et-planifie-les-finances-par-lia",
+      "is_active": false,
+      "summary": "Written by: Melchior Koba À l’heure où les outils financiers se multiplient, la simplicité devient un véritable levier d’autonomie. C’est le pari ambitieux porté par cette entrepreneure pour transformer durablement le rapport des personnes à l’argent. L’entrepreneure ghanéenne Maame Abrema Quarm simplifie et centralise la gestion des finances personnelles. Fondatrice et directrice générale de cette fintech lancée en 2021, elle développe une plateforme numérique tout-en-un qui permet de suivre se",
+      "content": {
+        "title": "Avec Ladder, Maame Abrema Quarm centralise et planifie les finances par l’IA",
+        "subtitle": "",
+        "desc": "Written by: Melchior Koba À l’heure où les outils financiers se multiplient, la simplicité devient un véritable levier d’autonomie. C’est le pari ambitieux porté par cette entrepreneure pour transformer durablement le rapport des personnes à l’argent. L’entrepreneure ghanéenne Maame Abrema Quarm simplifie et centralise la gestion des finances personnelles. Fondatrice et directrice générale de cette fintech lancée en 2021, elle développe une plateforme numérique tout-en-un qui permet de suivre ses mouvements d’argent, de maîtriser ses dépenses et de planifier ses objectifs depuis une interface unique. Au cœur de Ladder se trouve LADY, un assistant virtuel reposant sur l’intelligence artificielle. Bien plus qu’un simple outil de consultation, il répond de manière personnalisée aux questions posées dans l’application et génère un plan financier sur mesure à partir des informations et des aspirations de chaque utilisateur. LADY aide ainsi à comprendre l’épargne, à examiner les possibilités",
+        "sections": []
+      },
+      "author_name": "Melchior Koba",
+      "author_username": null,
+      "tags": [
+        "Tech Stars",
+        "WHOSWHO",
+        "FINTECH",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/tech-stars/avec-ladder-maame-abrema-quarm-centralise-et-planifie-les-finances-par-l-ia",
+      "q": [
+        "afrique",
+        "nigeria",
+        "ghana",
+        "tech",
+        "ai",
+        "fintech",
+        "mobile"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/94d8813c79ac0150591806c95f69396d_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:49:00Z",
+      "updated_at": "2026-12-22T16:34:29+00:00",
+      "id": 1745
+    },
+    {
+      "title": "Google diplôme 15 start-up sud-africaines de sa 3e cohorte d'accélération IA",
+      "slug": "google-diplome-15-start-up-sud-africaines-de-sa-3e-cohorte-d-acceleration-ia",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Le lundi 21 décembre, Google a annoncé la remise de diplômes aux 15 start-up sud-africaines de la troisième cohorte du Google for Startups Accelerator: South Africa. Sélectionnées parmi plus de 1000 candidatures (taux d'acceptation de 1,42 %), elles ont bénéficié durant trois mois d'un accompagnement technique, d'un accès à Gemini et Google Cloud et d’environ un million de rands ( 56500 dollars) chacune sans prise de participation. Les lauréats opèrent dans des secteurs ",
+      "content": {
+        "title": "Google diplôme 15 start-up sud-africaines de sa 3e cohorte d'accélération IA",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Le lundi 21 décembre, Google a annoncé la remise de diplômes aux 15 start-up sud-africaines de la troisième cohorte du Google for Startups Accelerator: South Africa. Sélectionnées parmi plus de 1000 candidatures (taux d'acceptation de 1,42 %), elles ont bénéficié durant trois mois d'un accompagnement technique, d'un accès à Gemini et Google Cloud et d’environ un million de rands ( 56500 dollars) chacune sans prise de participation. Les lauréats opèrent dans des secteurs concrets comme l'éducation, la recherche juridique, les paiements, la restauration et la santé. Lire aussi: Accra accueillera le sommet d'investissement de la diaspora africaine ADINA le 29 décembre",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/google-diplome-15-start-up-sud-africaines-de-sa-3e-cohorte-dacceleration-ia",
+      "q": [
+        "africa",
+        "south africa",
+        "accra",
+        "cloud"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/3fdf297ce1516a8fc2600daa61948932_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T06:24:58Z",
+      "updated_at": "2026-12-22T16:34:29+00:00",
+      "id": 1746
+    },
+    {
+      "title": "OpenAI assouplit les restrictions de ses modèles pour les experts en cybersécurité",
+      "slug": "openai-assouplit-les-restrictions-de-ses-modeles-pour-les-experts-en-cybersecurite",
+      "is_active": false,
+      "summary": "Written by: La Rédaction Le lundi 21 décembre, OpenAI annonce l'assouplissement des garde-fous de ses modèles au profit des professionnels de la cybersécurité, en réponse aux critiques des entreprises. L'éditeur déploie notamment un modèle dédié, GPT-6.2 Cyber, auprès d'équipes défensives sélectionnées (Daybreak Red) afin d'accélérer la correction des failles face aux attaques assistées par l'IA. Cette ouverture ciblée intervient alors que les garde-fous standards restreignent encore les usages ",
+      "content": {
+        "title": "OpenAI assouplit les restrictions de ses modèles pour les experts en cybersécurité",
+        "subtitle": "",
+        "desc": "Written by: La Rédaction Le lundi 21 décembre, OpenAI annonce l'assouplissement des garde-fous de ses modèles au profit des professionnels de la cybersécurité, en réponse aux critiques des entreprises. L'éditeur déploie notamment un modèle dédié, GPT-6.2 Cyber, auprès d'équipes défensives sélectionnées (Daybreak Red) afin d'accélérer la correction des failles face aux attaques assistées par l'IA. Cette ouverture ciblée intervient alors que les garde-fous standards restreignent encore les usages sensibles, notamment sur les attaques cryptographiques. Lire aussi: Dakar accueillera la conférence AFRICA 4.0 sur la fabrication intelligente en février 2027",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Breves_Simple",
+        "WeAreTech Africa"
+      ],
+      "link": "http://www.wearetech.africa/fr/fils/breves/breves-simple/openai-assouplit-les-restrictions-de-ses-modeles-pour-les-experts-en-cybersecurite",
+      "q": [
+        "africa",
+        "dakar"
+      ],
+      "img": [
+        "https://www.wearetech.africa/media/k2/items/cache/575c936d4db4be22df8ee7d9eafb93a3_L.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T06:10:39Z",
+      "updated_at": "2026-12-22T16:34:29+00:00",
+      "id": 1747
+    },
+    {
+      "title": "Here are our top 5 Women in Tech Trivia of 2026",
+      "slug": "here-are-our-top-5-women-in-tech-trivia-of-2026",
+      "is_active": false,
+      "summary": "You might think the hardest part of working in tech is the code. For many women, it is…",
+      "content": {
+        "title": "Here are our top 5 Women in Tech Trivia of 2026",
+        "subtitle": "",
+        "desc": "You might think the hardest part of working in tech is the code. For many women, it is…",
+        "sections": []
+      },
+      "author_name": "Ifeoluwa Popoola",
+      "author_username": null,
+      "tags": [
+        "Women in Tech",
+        "Technext"
+      ],
+      "link": "https://technext24.com/women-in-tech/here-are-top-5-tech-trivias-of-2026",
+      "q": [
+        "tech"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/02/IMG_8846-Loveth-Akodu-2.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:00:00Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1748
+    },
+    {
+      "title": "ChatGPT still rules AI, capturing 35.75% of all AI tool web visits as Claude closes in on Gemini",
+      "slug": "chatgpt-still-rules-ai-capturing-35-75-of-all-ai-tool-web-visits-as-claude-closes-in-on-gemini",
+      "is_active": false,
+      "summary": "The global contest for artificial intelligence users is no longer only about which chatbot gives the best answer.…",
+      "content": {
+        "title": "ChatGPT still rules AI, capturing 35.75% of all AI tool web visits as Claude closes in on Gemini",
+        "subtitle": "",
+        "desc": "The global contest for artificial intelligence users is no longer only about which chatbot gives the best answer.…",
+        "sections": []
+      },
+      "author_name": "Blessed Frank",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/ai-tools-ranking-chatgpt-claude-gemini",
+      "q": [
+        "artificial intelligence",
+        "ai"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/unnamed.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T12:25:53Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1749
+    },
+    {
+      "title": "Lagos, Ogun and Abuja account for 27.6% of Nigeria’s telecom towers as fibre gap persists – NCC data",
+      "slug": "lagos-ogun-and-abuja-account-for-27-6-of-nigerias-telecom-towers-as-fibre-gap-persists-ncc-data",
+      "is_active": false,
+      "summary": "Lagos, Ogun and the Federal Capital Territory (FCT), Abuja, together hold 27.61% of all telecom tower (Base Transceiver…",
+      "content": {
+        "title": "Lagos, Ogun and Abuja account for 27.6% of Nigeria’s telecom towers as fibre gap persists – NCC data",
+        "subtitle": "",
+        "desc": "Lagos, Ogun and the Federal Capital Territory (FCT), Abuja, together hold 27.61% of all telecom tower (Base Transceiver…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/lagos-ogun-abuja-telecom-towers",
+      "q": [
+        "nigeria",
+        "lagos",
+        "data",
+        "telecom"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Telecom-towers-by-state.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T11:49:43Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1750
+    },
+    {
+      "title": "KCB completes 22.23% acquisition of Pesapal, expands across 5 African markets",
+      "slug": "kcb-completes-22-23-acquisition-of-pesapal-expands-across-5-african-markets",
+      "is_active": false,
+      "summary": "KCB Group has finalised its acquisition of a 22.23% stake in Pesapal, wrapping up a deal it first…",
+      "content": {
+        "title": "KCB completes 22.23% acquisition of Pesapal, expands across 5 African markets",
+        "subtitle": "",
+        "desc": "KCB Group has finalised its acquisition of a 22.23% stake in Pesapal, wrapping up a deal it first…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/kcb-completes-22-23-acquisition-of-pesapal",
+      "q": [
+        "african"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-83.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T09:31:12Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1751
+    },
+    {
+      "title": "Kenya Limits AI Automation",
+      "slug": "kenya-limits-ai-automation",
+      "is_active": false,
+      "summary": "",
+      "content": {
+        "title": "Kenya Limits AI Automation",
+        "subtitle": "",
+        "desc": "",
+        "sections": []
+      },
+      "author_name": "Arinola Moses",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "Technext"
+      ],
+      "link": "https://technext24.com/newsletters/kenya-limits-ai-automation",
+      "q": [
+        "kenya",
+        "ai"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-22T08:27:11Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1752
+    },
+    {
+      "title": "KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market",
+      "slug": "kcb-completes-pesapal-stake-acquisition-in-push-into-africas-digital-payments-market",
+      "is_active": false,
+      "summary": "KCB Group Plc has completed its acquisition of a stake in Kenyan financial technology company PesaPal Ltd., bringing a regional banking group and a merchant payments provider closer together as financial institutions seek to expand their presence in Africa’s digital commerce market. The Nairobi-based lender said on Monday that the transaction had received all required […] The post KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market appeared first on TechMoran .",
+      "content": {
+        "title": "KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market",
+        "subtitle": "",
+        "desc": "KCB Group Plc has completed its acquisition of a stake in Kenyan financial technology company PesaPal Ltd., bringing a regional banking group and a merchant payments provider closer together as financial institutions seek to expand their presence in Africa’s digital commerce market. The Nairobi-based lender said on Monday that the transaction had received all required […] The post KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market appeared first on TechMoran .",
+        "sections": []
+      },
+      "author_name": "Sam Wakoba",
+      "author_username": null,
+      "tags": [
+        "Business",
+        "TechMoran"
+      ],
+      "link": "https://techmoran.com/2026/12/22/kcb-completes-pesapal-stake-acquisition-in-push-into-africas-digital-payments-market",
+      "q": [
+        "africa",
+        "nairobi",
+        "technology",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-22T11:36:20Z",
+      "updated_at": "2026-12-22T16:34:31+00:00",
+      "id": 1753
+    },
+    {
+      "title": "Souveraineté et investissements dans l’IA : ministres africains et investisseurs attendus à Nairobi en février 2027",
+      "slug": "souverainete-et-investissements-dans-lia-ministres-africains-et-investisseurs-attendus-a-nairobi-en-fevrier-2027",
+      "is_active": false,
+      "summary": "Du 17 au 19 février 2027, l’Office des Nations Unies à Nairobi accueillera le Sommet AIFOD, un rendez-vous stratégique visant à transformer les priorités nationales en matière d’intelligence artificielle en partenariats public-privé. [Digital Business Africa] – L’Afrique entend prendre en main son destin numérique. Du 17 au 19 février 2027, des ministres et représentants gouvernementaux […]",
+      "content": {
+        "title": "Souveraineté et investissements dans l’IA : ministres africains et investisseurs attendus à Nairobi en février 2027",
+        "subtitle": "",
+        "desc": "Du 17 au 19 février 2027, l’Office des Nations Unies à Nairobi accueillera le Sommet AIFOD, un rendez-vous stratégique visant à transformer les priorités nationales en matière d’intelligence artificielle en partenariats public-privé. [Digital Business Africa] – L’Afrique entend prendre en main son destin numérique. Du 17 au 19 février 2027, des ministres et représentants gouvernementaux […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Actualité",
+        "AGENDA",
+        "Dernières publications",
+        "International",
+        "Investissement",
+        "SLIDEHOME",
+        "Tech Event",
+        "Bénin",
+        "Cameroun",
+        "compte marchand",
+        "échec",
+        "FedaPay",
+        "KkiaPay",
+        "Mobile Money",
+        "MTn",
+        "notification",
+        "Orange Money",
+        "paiement",
+        "passerelle",
+        "PME",
+        "rapprochement",
+        "serveur",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/souverainete-et-investissements-dans-lia-ministres-africains-et-investisseurs-attendus-a-nairobi-en-fevrier-2027",
+      "q": [
+        "africa",
+        "afrique",
+        "nairobi",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/AIFOD_Nairobi-2027_UNHCR-Bangkok-2026-group-1024x576-1.jpg?fit=696%2C392&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T11:41:09Z",
+      "updated_at": "2026-12-22T16:34:34+00:00",
+      "id": 1754
+    },
+    {
+      "title": "Mobile money sur un site web : le bouton « Payer » est la partie facile",
+      "slug": "mobile-money-sur-un-site-web-le-bouton-payer-est-la-partie-facile",
+      "is_active": false,
+      "summary": "[Digital Business Africa – Avis d’expert] – Quand une PME d’Afrique de l’Ouest ou d’Afrique centrale décide de vendre en ligne, la question du paiement se résume souvent à une phrase : « on mettra le mobile money ». Le client paie déjà ainsi dans la rue, au marché, chez le pharmacien. Il suffirait donc […]",
+      "content": {
+        "title": "Mobile money sur un site web : le bouton « Payer » est la partie facile",
+        "subtitle": "",
+        "desc": "[Digital Business Africa – Avis d’expert] – Quand une PME d’Afrique de l’Ouest ou d’Afrique centrale décide de vendre en ligne, la question du paiement se résume souvent à une phrase : « on mettra le mobile money ». Le client paie déjà ainsi dans la rue, au marché, chez le pharmacien. Il suffirait donc […]",
+        "sections": []
+      },
+      "author_name": "Digital Business Africa",
+      "author_username": null,
+      "tags": [
+        "Actu MTN",
+        "Actu Orange",
+        "Actualité",
+        "AFRIQUE CENTRALE",
+        "AFRIQUE DE L’OUEST",
+        "Cameroun",
+        "Dernières publications",
+        "Experts",
+        "International",
+        "Opérateurs",
+        "Sensibilisation",
+        "SLIDEHOME",
+        "TÉLÉCOMS",
+        "Bénin",
+        "compte marchand",
+        "échec",
+        "FedaPay",
+        "KkiaPay",
+        "Mobile Money",
+        "MTn",
+        "notification",
+        "Orange Money",
+        "paiement",
+        "passerelle",
+        "PME",
+        "rapprochement",
+        "serveur",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/mobile-money-sur-un-site-web-le-bouton-payer-est-la-partie-facile",
+      "q": [
+        "africa",
+        "afrique",
+        "digital",
+        "mobile"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2015/10/smartphone-en-afrique.jpg?fit=696%2C348&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T10:45:36Z",
+      "updated_at": "2026-12-22T16:34:34+00:00",
+      "id": 1755
+    },
+    {
+      "title": "Nigeria : Lagos célèbre Noël malgré les difficultés économiques",
+      "slug": "nigeria-lagos-celebre-noel-malgre-les-difficultes-economiques",
+      "is_active": false,
+      "summary": "Une parenthèse festive dans un contexte pourtant difficile. Le Nigeria reste confronté à une crise du coût de la vie, marquée par une forte inflation, la hausse des prix du carburant et la dépréciation du naira.",
+      "content": {
+        "title": "Nigeria : Lagos célèbre Noël malgré les difficultés économiques",
+        "subtitle": "",
+        "desc": "Une parenthèse festive dans un contexte pourtant difficile. Le Nigeria reste confronté à une crise du coût de la vie, marquée par une forte inflation, la hausse des prix du carburant et la dépréciation du naira.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/22/nigeria-lagos-celebre-noel-malgre-les-difficultes-economiques",
+      "q": [
+        "nigeria",
+        "lagos"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/51/14/640x360_cmsv2_cb5d48a4-2e8c-59be-b21a-d54d9899e9dc-10045114.jpg?1797938914"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:49:29Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1756
+    },
+    {
+      "title": "Le Nigeria ferme sa frontière après l’expulsion de milliers de Mahamids du Niger",
+      "slug": "le-nigeria-ferme-sa-frontiere-apres-lexpulsion-de-milliers-de-mahamids-du-niger",
+      "is_active": false,
+      "summary": "Nouvelle crispation à la frontière entre le Nigeria et le Niger. Abuja a décidé de fermer temporairement certains points de passage, après l’arrivée de milliers de nomades arabes expulsés par les autorités nigériennes.",
+      "content": {
+        "title": "Le Nigeria ferme sa frontière après l’expulsion de milliers de Mahamids du Niger",
+        "subtitle": "",
+        "desc": "Nouvelle crispation à la frontière entre le Nigeria et le Niger. Abuja a décidé de fermer temporairement certains points de passage, après l’arrivée de milliers de nomades arabes expulsés par les autorités nigériennes.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Ali Bamba)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/22/le-nigeria-ferme-sa-frontiere-apres-lexpulsion-de-milliers-de-mahamids-du-niger",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/51/10/640x360_cmsv2_bbe75549-e49a-5036-b92f-ca184ed224e7-10045110.jpg?1797938718"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:49:17Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1757
+    },
+    {
+      "title": "Kinshasa accuse le Rwanda de déployer des mercenaires « blancs » en RDC",
+      "slug": "kinshasa-accuse-le-rwanda-de-deployer-des-mercenaires-blancs-en-rdc",
+      "is_active": false,
+      "summary": "Le porte-parole de l’armée congolaise affirme que des mercenaires étrangers, dont des hommes blancs, combattent aux côtés des forces rwandaises en territoire congolais.",
+      "content": {
+        "title": "Kinshasa accuse le Rwanda de déployer des mercenaires « blancs » en RDC",
+        "subtitle": "",
+        "desc": "Le porte-parole de l’armée congolaise affirme que des mercenaires étrangers, dont des hommes blancs, combattent aux côtés des forces rwandaises en territoire congolais.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/22/kinshasa-accuse-le-rwanda-de-deployer-des-mercenaires-blancs-en-rdc",
+      "q": [
+        "rwanda"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/45/34/640x360_cmsv2_577df8a0-a03c-5ec0-8886-76f4a7ac8340-10044534.jpg?1797920745"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T10:09:14Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1758
+    },
+    {
+      "title": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+      "slug": "nigeria-des-postes-frontieres-avec-le-niger-fermes-pour-stopper-des-nomades-arabes-mahamid",
+      "is_active": false,
+      "summary": "Le Nigeria annonce la fermeture « de certains points de passage » le long de sa frontière avec le Niger, pour tenter de réguler l'arrivée massive de nomades arabes Mahamid dans le pays. Le ministre de l'Intérieur nigérian a indiqué lundi 21 décembre que près de 20 000 Mahamid ont été identifiés et enregistrés dans l'état frontalier de Yobe, soit 7 000 de plus qu'il y a une semaine. Ces personnes cherchent refuge au Tchad et au Nigeria depuis l'ultimatum des autorités nigériennes, qui leur ont do",
+      "content": {
+        "title": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+        "subtitle": "",
+        "desc": "Le Nigeria annonce la fermeture « de certains points de passage » le long de sa frontière avec le Niger, pour tenter de réguler l'arrivée massive de nomades arabes Mahamid dans le pays. Le ministre de l'Intérieur nigérian a indiqué lundi 21 décembre que près de 20 000 Mahamid ont été identifiés et enregistrés dans l'état frontalier de Yobe, soit 7 000 de plus qu'il y a une semaine. Ces personnes cherchent refuge au Tchad et au Nigeria depuis l'ultimatum des autorités nigériennes, qui leur ont donné jusqu'au 31 décembre pour quitter le territoire et qui leur ont confisqué leurs passeports et leurs cartes d'identité. Le ministre de l'Intérieur a exprimé des inquiétudes face à une potentielle menace sécuritaire.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261222-nigeria-des-postes-fronti%C3%A8res-avec-le-niger-ferm%C3%A9s-pour-stopper-des-nomades-arabes-mahamid",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/f199df4c-d62c-11ee-9c8a-005056a90284/w:1024/p:16x9/000_34JW2BA.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T12:33:01Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1759
+    },
+    {
+      "title": "Afrique du Sud: le bras droit de Kemi Seba reste en détention, ses deux avocats libérés sous caution",
+      "slug": "afrique-du-sud-le-bras-droit-de-kemi-seba-reste-en-detention-ses-deux-avocats-liberes-sous-caution",
+      "is_active": false,
+      "summary": "En Afrique du Sud, le bras droit de Kemi Seba, ainsi que deux de ses avocats, étaient ce mardi 22 décembre au tribunal dans la matinée. Ils sont accusés d’avoir tenté de corrompre un magistrat avec 50 000 dollars de pot-de-vin pour faire sortir de prison l’activiste béninois et son fils. Des accusations que dément fermement l'ONG de Kemi Seba Urgences panafricanistes. Les deux avocats obtiennent leur libération sous caution, mais Hery Djehuty, bras droit de Kemi Seba, reste en détention.",
+      "content": {
+        "title": "Afrique du Sud: le bras droit de Kemi Seba reste en détention, ses deux avocats libérés sous caution",
+        "subtitle": "",
+        "desc": "En Afrique du Sud, le bras droit de Kemi Seba, ainsi que deux de ses avocats, étaient ce mardi 22 décembre au tribunal dans la matinée. Ils sont accusés d’avoir tenté de corrompre un magistrat avec 50 000 dollars de pot-de-vin pour faire sortir de prison l’activiste béninois et son fils. Des accusations que dément fermement l'ONG de Kemi Seba Urgences panafricanistes. Les deux avocats obtiennent leur libération sous caution, mais Hery Djehuty, bras droit de Kemi Seba, reste en détention.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261222-afrique-du-sud-le-bras-droit-de-kemi-seba-reste-en-d%C3%A9tention-ses-deux-avocats-lib%C3%A9r%C3%A9s-sous-caution",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/4a24e3e6-f87b-11f1-b496-634d0eff7d31/w:1024/p:16x9/WhatsApp-Image-2026-12-15-at-12-12-50.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T13:36:45Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1760
+    },
+    {
+      "title": "Sénégal: face à la multiplication des accidents, des assises autour de l'émigration clandestine",
+      "slug": "senegal-face-a-la-multiplication-des-accidents-des-assises-autour-de-l-emigration-clandestine",
+      "is_active": false,
+      "summary": "À l'initiative de la société civile, chercheurs, familles et représentants de l'État se sont réunis ce lundi 21 décembre à l'université Cheikh Anta Diop de Dakar autour du drame de l'émigration irrégulière. Les tragédies se sont multipliées ces dernières semaines, comme celle de la pirogue partie de Bargny qui a fait 224 disparus selon la mairie, mais le phénomène n'est pas nouveau. L'objectif des panels du jour : poser un diagnostic et proposer une feuille de route.",
+      "content": {
+        "title": "Sénégal: face à la multiplication des accidents, des assises autour de l'émigration clandestine",
+        "subtitle": "",
+        "desc": "À l'initiative de la société civile, chercheurs, familles et représentants de l'État se sont réunis ce lundi 21 décembre à l'université Cheikh Anta Diop de Dakar autour du drame de l'émigration irrégulière. Les tragédies se sont multipliées ces dernières semaines, comme celle de la pirogue partie de Bargny qui a fait 224 disparus selon la mairie, mais le phénomène n'est pas nouveau. L'objectif des panels du jour : poser un diagnostic et proposer une feuille de route.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261222-s%C3%A9n%C3%A9gal-face-%C3%A0-la-multiplication-des-accidents-des-assises-autour-de-l-%C3%A9migration-clandestine",
+      "q": [
+        "dakar"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/524b34f4-eea2-11f1-9bbb-3d6b480227b1/w:1024/p:16x9/AFP-20261202-D99R6HE-v1-MidRes-SenegalMigrationAccident.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T10:00:24Z",
+      "updated_at": "2026-12-22T16:34:35+00:00",
+      "id": 1761
     }
   ]
 }
