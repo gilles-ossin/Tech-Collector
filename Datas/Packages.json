@@ -16,7 +16,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 505780,
+    "stars": 505832,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "public-apis",
@@ -24,12 +24,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-03-20T23:49:42Z",
-    "updated_at": "2026-12-21T16:14:57Z",
+    "updated_at": "2026-12-22T00:20:33Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-20T21:01:36Z"
+    "last_activity": "2026-12-21T16:41:22Z"
   },
   {
     "id": 872119017,
@@ -48,7 +48,7 @@
     "package_manager_command": "pip install scrapling",
     "version": "v0.5.4",
     "license": "BSD-3-Clause",
-    "stars": 110166,
+    "stars": 110185,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Karim shoair",
@@ -56,12 +56,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2026-12-21T16:01:00Z",
+    "updated_at": "2026-12-22T01:00:22Z",
     "reviews": [],
     "q": [
       "location:egypt"
     ],
-    "last_activity": "2026-12-21T09:54:10Z"
+    "last_activity": "2026-12-21T20:01:03Z"
   },
   {
     "id": 49594603,
@@ -80,7 +80,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 24206,
+    "stars": 24207,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Abhishek B.",
@@ -88,7 +88,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-01-13T18:53:25Z",
-    "updated_at": "2026-12-21T15:18:44Z",
+    "updated_at": "2026-12-21T23:35:52Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -112,7 +112,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 22748,
+    "stars": 22749,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Deepak",
@@ -120,7 +120,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-09-17T11:15:29Z",
-    "updated_at": "2026-12-21T16:11:33Z",
+    "updated_at": "2026-12-21T22:37:35Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -144,7 +144,7 @@
     "package_manager_command": "npm install cesium",
     "version": "1.148.1",
     "license": "Apache-2.0",
-    "stars": 16105,
+    "stars": 16106,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Cesium",
@@ -152,12 +152,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2012-03-02T22:27:14Z",
-    "updated_at": "2026-12-21T15:18:40Z",
+    "updated_at": "2026-12-21T19:53:26Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-18T22:37:27Z"
+    "last_activity": "2026-12-21T21:04:35Z"
   },
   {
     "id": 85325902,
@@ -189,7 +189,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-21T00:22:24Z"
+    "last_activity": "2026-12-22T00:19:12Z"
   },
   {
     "id": 67095586,
@@ -208,7 +208,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 12587,
+    "stars": 12588,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Manis DJEMMANE",
@@ -216,7 +216,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-09-01T03:41:47Z",
-    "updated_at": "2026-12-21T14:26:15Z",
+    "updated_at": "2026-12-21T21:47:27Z",
     "reviews": [],
     "q": [
       "location:algeria"
@@ -240,7 +240,7 @@
     "package_manager_command": "pip install pocket-tts",
     "version": "v4.0.1",
     "license": "MIT",
-    "stars": 10708,
+    "stars": 10711,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "kyutai",
@@ -248,7 +248,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-07T17:33:32Z",
-    "updated_at": "2026-12-21T15:27:32Z",
+    "updated_at": "2026-12-21T23:32:57Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -304,7 +304,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 9026,
+    "stars": 9025,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "codeman008",
@@ -312,7 +312,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-09-27T08:40:59Z",
-    "updated_at": "2026-12-21T15:48:24Z",
+    "updated_at": "2026-12-21T17:37:28Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -336,7 +336,7 @@
     "package_manager_command": "",
     "version": "tidytuesday_tweets-dda1055",
     "license": "CC0-1.0",
-    "stars": 8554,
+    "stars": 8556,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Data Science Learning Community",
@@ -344,12 +344,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-14T16:22:58Z",
-    "updated_at": "2026-12-21T15:16:52Z",
+    "updated_at": "2026-12-21T20:19:00Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-20T16:06:03Z"
+    "last_activity": "2026-12-21T21:07:25Z"
   },
   {
     "id": 80724464,
@@ -400,7 +400,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 4013,
+    "stars": 4012,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Jonathan Becker",
@@ -408,7 +408,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-11-22T16:59:25Z",
-    "updated_at": "2026-12-21T09:39:58Z",
+    "updated_at": "2026-12-21T21:32:44Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -465,7 +465,7 @@
     "package_manager_command": "",
     "version": "2.2.1",
     "license": "Apache-2.0",
-    "stars": 3670,
+    "stars": 3669,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "VerneMQ",
@@ -473,7 +473,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-05-27T07:29:57Z",
-    "updated_at": "2026-12-19T06:36:17Z",
+    "updated_at": "2026-12-21T20:07:30Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -497,7 +497,7 @@
     "package_manager_command": "npm install npm@12.1.0",
     "version": "v0.38.3",
     "license": "AGPL-3.0",
-    "stars": 2998,
+    "stars": 2999,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "OpenFront",
@@ -505,12 +505,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-12-12T01:27:03Z",
-    "updated_at": "2026-12-21T11:59:13Z",
+    "updated_at": "2026-12-21T17:38:14Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-21T14:47:59Z"
+    "last_activity": "2026-12-22T00:54:37Z"
   },
   {
     "id": 382113082,
@@ -657,7 +657,7 @@
     "package_manager_command": "",
     "version": "v2026.5.103",
     "license": "",
-    "stars": 2345,
+    "stars": 2346,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "LetsFG",
@@ -665,7 +665,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-03-01T11:17:50Z",
-    "updated_at": "2026-12-21T14:26:08Z",
+    "updated_at": "2026-12-21T19:38:48Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -785,7 +785,7 @@
     "package_manager_command": "",
     "version": "v4.9.3",
     "license": "Apache-2.0",
-    "stars": 1888,
+    "stars": 1890,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Kairos",
@@ -793,12 +793,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2021-07-30T16:24:54Z",
-    "updated_at": "2026-12-21T14:59:06Z",
+    "updated_at": "2026-12-21T23:32:17Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-21T14:31:54Z"
+    "last_activity": "2026-12-21T17:55:06Z"
   },
   {
     "id": 24120212,
@@ -913,7 +913,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 1598,
+    "stars": 1599,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Tito",
@@ -921,7 +921,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2012-05-30T11:13:58Z",
-    "updated_at": "2026-12-18T01:02:54Z",
+    "updated_at": "2026-12-21T23:29:21Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -977,7 +977,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 1474,
+    "stars": 1475,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Endurance, the Martian",
@@ -985,7 +985,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2021-06-28T13:32:57Z",
-    "updated_at": "2026-12-21T03:28:15Z",
+    "updated_at": "2026-12-21T17:58:05Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -1310,7 +1310,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-21T15:34:56Z"
+    "last_activity": "2026-12-22T00:17:41Z"
   },
   {
     "id": 461051163,
@@ -1489,7 +1489,7 @@
     "package_manager_command": "npm install pm2",
     "version": "2.4.5",
     "license": "",
-    "stars": 785,
+    "stars": 784,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Hector Manuel",
@@ -1497,7 +1497,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-07-02T13:52:37Z",
-    "updated_at": "2026-12-20T15:45:32Z",
+    "updated_at": "2026-12-21T17:13:09Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1534,7 +1534,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-12T11:45:28Z"
+    "last_activity": "2026-12-21T22:08:20Z"
   },
   {
     "id": 140982392,
@@ -1817,7 +1817,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-09T21:06:43Z",
-    "updated_at": "2026-12-04T03:47:28Z",
+    "updated_at": "2026-12-21T21:19:26Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -1854,7 +1854,7 @@
     "q": [
       "location:algeria"
     ],
-    "last_activity": "2026-12-21T16:10:53Z"
+    "last_activity": "2026-12-21T22:35:54Z"
   },
   {
     "id": 85306999,
@@ -2033,7 +2033,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 398,
+    "stars": 399,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ed Tee",
@@ -2041,7 +2041,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-08-07T03:56:17Z",
-    "updated_at": "2026-12-13T20:04:26Z",
+    "updated_at": "2026-12-21T20:31:07Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -2078,7 +2078,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-20T16:06:26Z"
+    "last_activity": "2026-12-21T20:08:56Z"
   },
   {
     "id": 41017333,
@@ -2416,9 +2416,9 @@
     "documentation_url": "https://www.monize.net/docs/",
     "github_url": "https://github.com/kenlasko/monize",
     "package_manager_command": "npm install cp",
-    "version": "v1.23.0",
+    "version": "v1.24.0",
     "license": "AGPL-3.0",
-    "stars": 279,
+    "stars": 280,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ken Lasko",
@@ -2426,12 +2426,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-19T19:18:27Z",
-    "updated_at": "2026-12-19T01:58:47Z",
+    "updated_at": "2026-12-21T22:39:27Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-21T16:09:58Z"
+    "last_activity": "2026-12-21T23:25:03Z"
   },
   {
     "id": 50264169,
@@ -2610,7 +2610,7 @@
     "package_manager_command": "npm install npm",
     "version": "3.19.5",
     "license": "MIT",
-    "stars": 246,
+    "stars": 247,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "FreeOpenSourcePOS",
@@ -2618,7 +2618,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-05-07T07:51:42Z",
-    "updated_at": "2026-12-20T16:18:19Z",
+    "updated_at": "2026-12-21T17:23:53Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2802,7 +2802,7 @@
     "package_manager_command": "",
     "version": "android-v1.0.0",
     "license": "Apache-2.0",
-    "stars": 192,
+    "stars": 193,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Flowpayup",
@@ -2810,7 +2810,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-06-30T16:48:44Z",
-    "updated_at": "2026-12-20T13:50:13Z",
+    "updated_at": "2026-12-21T20:35:54Z",
     "reviews": [],
     "q": [
       "topic:ussd"
@@ -4072,7 +4072,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-07T16:32:30Z"
+    "last_activity": "2026-12-21T16:31:44Z"
   },
   {
     "id": 579786278,
@@ -5002,7 +5002,7 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-21T16:04:26Z"
+    "last_activity": "2026-12-21T22:41:18Z"
   },
   {
     "id": 1062053382,
@@ -5132,6 +5132,38 @@
       "location:abidjan"
     ],
     "last_activity": "2026-12-11T02:23:52Z"
+  },
+  {
+    "id": 1117450816,
+    "title": "State-of-NLP-Research-in-Senegal",
+    "slug": "derxter-state-of-nlp-research-in-senegal",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "First comprehensive survey of NLP work carried out in Senegalese languages covering various tasks + Applications in the social sciences.",
+    "code_snippet": "@article{sen-nlp-survey,\n\tdoi = {10.20944/preprints202601.1124.v1},\n\turl = {https://doi.org/10.20944/preprints202601.1124.v1},",
+    "documentation_url": "https://arxiv.org/abs/2309.04662",
+    "github_url": "https://github.com/DerXter/State-of-NLP-Research-in-Senegal",
+    "package_manager_command": "",
+    "version": "",
+    "license": "MIT",
+    "stars": 44,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Derguene",
+    "author_slug": "derxter",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-12-16T10:29:58Z",
+    "updated_at": "2026-12-21T22:42:38Z",
+    "reviews": [],
+    "q": [
+      "topic:african-languages"
+    ],
+    "last_activity": "2026-12-10T07:32:31Z"
   },
   {
     "id": 974611087,
@@ -5294,38 +5326,6 @@
     "last_activity": "2026-06-22T15:55:48Z"
   },
   {
-    "id": 1117450816,
-    "title": "State-of-NLP-Research-in-Senegal",
-    "slug": "derxter-state-of-nlp-research-in-senegal",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "First comprehensive survey of NLP work carried out in Senegalese languages covering various tasks + Applications in the social sciences.",
-    "code_snippet": "@article{sen-nlp-survey,\n\tdoi = {10.20944/preprints202601.1124.v1},\n\turl = {https://doi.org/10.20944/preprints202601.1124.v1},",
-    "documentation_url": "https://arxiv.org/abs/2309.04662",
-    "github_url": "https://github.com/DerXter/State-of-NLP-Research-in-Senegal",
-    "package_manager_command": "",
-    "version": "",
-    "license": "MIT",
-    "stars": 42,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Derguene",
-    "author_slug": "derxter",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-12-16T10:29:58Z",
-    "updated_at": "2026-12-07T05:12:27Z",
-    "reviews": [],
-    "q": [
-      "topic:african-languages"
-    ],
-    "last_activity": "2026-12-10T07:32:31Z"
-  },
-  {
     "id": 507203164,
     "title": "HarvestStat-Africa",
     "slug": "harveststat-harveststat-africa",
@@ -5419,7 +5419,7 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-21T13:49:02Z"
+    "last_activity": "2026-12-21T21:12:31Z"
   },
   {
     "id": 110799250,
@@ -5516,7 +5516,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-21T15:02:22Z"
+    "last_activity": "2026-12-21T21:59:16Z"
   },
   {
     "id": 1447952496,
@@ -5746,7 +5746,7 @@
       "topic:africa topic:fintech",
       "topic:mpesa"
     ],
-    "last_activity": "2026-12-21T10:51:18Z"
+    "last_activity": "2026-12-21T20:19:42Z"
   },
   {
     "id": 1269549306,
@@ -7039,6 +7039,38 @@
     "last_activity": "2025-06-15T02:00:19Z"
   },
   {
+    "id": 1319647263,
+    "title": "pharmacy_template_tier2",
+    "slug": "elvinoacer-pharmacy-template-tier2",
+    "type": "sdk",
+    "is_active": true,
+    "category": "fintech",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "Next.js",
+    "country": "",
+    "description": "Afyvia / PharmaCare OS — Multi-tenant pharmacy, clinic & patient care operating system (57 Prisma models, 4 portals, FEFO inventory, AI triage, M-Pesa STK).",
+    "code_snippet": "",
+    "documentation_url": "https://afyvia.gtss.software",
+    "github_url": "https://github.com/Elvinoacer/pharmacy_template_tier2",
+    "package_manager_command": "npm install cp",
+    "version": "",
+    "license": "",
+    "stars": 19,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Elvin Omondi Juma",
+    "author_slug": "elvinoacer",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-08-01T21:55:46Z",
+    "updated_at": "2026-12-10T00:44:46Z",
+    "reviews": [],
+    "q": [
+      "topic:mpesa"
+    ],
+    "last_activity": "2026-12-21T23:58:34Z"
+  },
+  {
     "id": 1434287091,
     "title": "redline",
     "slug": "pythondeveloper6-redline",
@@ -7101,38 +7133,6 @@
       "location:morocco"
     ],
     "last_activity": "2026-12-18T15:22:22Z"
-  },
-  {
-    "id": 1319647263,
-    "title": "pharmacy_template_tier2",
-    "slug": "elvinoacer-pharmacy-template-tier2",
-    "type": "sdk",
-    "is_active": true,
-    "category": "fintech",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "Next.js",
-    "country": "",
-    "description": "Afyvia / PharmaCare OS — Multi-tenant pharmacy, clinic & patient care operating system (57 Prisma models, 4 portals, FEFO inventory, AI triage, M-Pesa STK).",
-    "code_snippet": "",
-    "documentation_url": "https://afyvia.gtss.software",
-    "github_url": "https://github.com/Elvinoacer/pharmacy_template_tier2",
-    "package_manager_command": "npm install cp",
-    "version": "",
-    "license": "",
-    "stars": 19,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Elvin Omondi Juma",
-    "author_slug": "elvinoacer",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-08-01T21:55:46Z",
-    "updated_at": "2026-12-10T00:44:46Z",
-    "reviews": [],
-    "q": [
-      "topic:mpesa"
-    ],
-    "last_activity": "2026-12-16T21:16:42Z"
   },
   {
     "id": 1087668625,
@@ -8129,7 +8129,7 @@
       "africa sdk in:name,description,topics",
       "topic:africa topic:sdk"
     ],
-    "last_activity": "2026-12-21T15:24:23Z"
+    "last_activity": "2026-12-21T23:53:10Z"
   },
   {
     "id": 492270248,
@@ -8548,38 +8548,6 @@
     "last_activity": "2026-05-24T13:15:31Z"
   },
   {
-    "id": 992285746,
-    "title": "Obi-Kaya",
-    "slug": "mwanyumba7-obi-kaya",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "Python",
-    "supported_frameworks": "",
-    "country": "Kenya",
-    "description": "Obi Kaya is a smart community assistant that helps you manage and grow your community effectively",
-    "code_snippet": "",
-    "documentation_url": "https://google.github.io/adk-docs/",
-    "github_url": "https://github.com/mwanyumba7/Obi-Kaya",
-    "package_manager_command": "pip install google-adk",
-    "version": "",
-    "license": "",
-    "stars": 14,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Brayan Kai Mwanyumba",
-    "author_slug": "mwanyumba7",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-05-28T23:07:29Z",
-    "updated_at": "2026-05-20T19:48:52Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-04-25T11:14:23Z"
-  },
-  {
     "id": 1081721956,
     "title": "BuyMeACoffee-Africa",
     "slug": "mukadi2-buymeacoffee-africa",
@@ -8668,7 +8636,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-12-15T09:00:02Z",
-    "updated_at": "2026-12-19T17:01:09Z",
+    "updated_at": "2026-12-21T23:09:19Z",
     "reviews": [],
     "q": [
       "african api in:name,description,topics",
@@ -8679,7 +8647,7 @@
       "topic:mtn-momo",
       "topic:orange-money"
     ],
-    "last_activity": "2026-12-21T13:41:22Z"
+    "last_activity": "2026-12-21T23:11:53Z"
   },
   {
     "id": 1280858916,
@@ -8779,6 +8747,38 @@
     "last_activity": "2026-05-08T08:49:07Z"
   },
   {
+    "id": 992285746,
+    "title": "Obi-Kaya",
+    "slug": "mwanyumba7-obi-kaya",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "Python",
+    "supported_frameworks": "",
+    "country": "Kenya",
+    "description": "Obi Kaya is a smart community assistant that helps you manage and grow your community effectively",
+    "code_snippet": "",
+    "documentation_url": "https://google.github.io/adk-docs/",
+    "github_url": "https://github.com/mwanyumba7/Obi-Kaya",
+    "package_manager_command": "pip install google-adk",
+    "version": "",
+    "license": "",
+    "stars": 13,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Brayan Kai Mwanyumba",
+    "author_slug": "mwanyumba7",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-05-28T23:07:29Z",
+    "updated_at": "2026-12-21T19:16:20Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-04-25T11:14:23Z"
+  },
+  {
     "id": 1005981442,
     "title": "africaferry",
     "slug": "africa-fast-ferry-africaferry",
@@ -8811,6 +8811,38 @@
     "last_activity": "2025-06-25T21:33:23Z"
   },
   {
+    "id": 1425899847,
+    "title": "tergniai-multilang",
+    "slug": "terngi-ai-tergniai-multilang",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "Python",
+    "supported_frameworks": "FastAPI",
+    "country": "",
+    "description": "Open-source translation & AI conversation API for 160 languages, including the local languages most software leaves out. FastAPI, Azure Translator, Groq, MORENA, Aletheia.",
+    "code_snippet": "{\"error\": true, \"message\": \"Target language 'fr' not supported. ...\", \"status_code\": 400}",
+    "documentation_url": "http://localhost:8000/docs",
+    "github_url": "https://github.com/Terngi-AI/tergniai-multilang",
+    "package_manager_command": "pip install requirements-dev.lock",
+    "version": "v1.4.0",
+    "license": "MIT",
+    "stars": 12,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "terngi-ai",
+    "author_slug": "terngi-ai",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-10-19T16:39:31Z",
+    "updated_at": "2026-12-09T07:03:23Z",
+    "reviews": [],
+    "q": [
+      "topic:african-languages"
+    ],
+    "last_activity": "2026-12-21T19:25:47Z"
+  },
+  {
     "id": 1183738319,
     "title": "mobile-money",
     "slug": "sublime247-mobile-money",
@@ -8841,38 +8873,6 @@
       "mobile money africa in:name,description,topics,readme"
     ],
     "last_activity": "2026-12-21T15:02:52Z"
-  },
-  {
-    "id": 1425899847,
-    "title": "tergniai-multilang",
-    "slug": "terngi-ai-tergniai-multilang",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "Python",
-    "supported_frameworks": "FastAPI",
-    "country": "",
-    "description": "Open-source translation & AI conversation API for 160 languages, including the local languages most software leaves out. FastAPI, Azure Translator, Groq, MORENA, Aletheia.",
-    "code_snippet": "{\"error\": true, \"message\": \"Target language 'fr' not supported. ...\", \"status_code\": 400}",
-    "documentation_url": "http://localhost:8000/docs",
-    "github_url": "https://github.com/Terngi-AI/tergniai-multilang",
-    "package_manager_command": "pip install requirements-dev.lock",
-    "version": "v1.4.0",
-    "license": "MIT",
-    "stars": 12,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "terngi-ai",
-    "author_slug": "terngi-ai",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-10-19T16:39:31Z",
-    "updated_at": "2026-12-09T07:03:23Z",
-    "reviews": [],
-    "q": [
-      "topic:african-languages"
-    ],
-    "last_activity": "2026-12-16T17:36:35Z"
   },
   {
     "id": 766697490,
