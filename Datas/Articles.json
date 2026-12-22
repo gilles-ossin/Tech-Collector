@@ -55095,6 +55095,34 @@
       "created_at": "2026-12-22T10:00:24Z",
       "updated_at": "2026-12-22T16:34:35+00:00",
       "id": 1761
+    },
+    {
+      "title": "Nigeria : la création de polices régionales pour mieux combattre l’insécurité",
+      "slug": "nigeria-la-creation-de-polices-regionales-pour-mieux-combattre-linsecurite",
+      "is_active": false,
+      "summary": "Le Nigeria engage une réforme majeure de ses forces de sécurité. Le président Bola Tinubu a promulgué la loi autorisant les gouvernements régionaux à créer leurs propres services de police. Une mesure destinée à renforcer la lutte contre les violences qui frappent le pays.",
+      "content": {
+        "title": "Nigeria : la création de polices régionales pour mieux combattre l’insécurité",
+        "subtitle": "",
+        "desc": "Le Nigeria engage une réforme majeure de ses forces de sécurité. Le président Bola Tinubu a promulgué la loi autorisant les gouvernements régionaux à créer leurs propres services de police. Une mesure destinée à renforcer la lutte contre les violences qui frappent le pays.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Ali Bamba)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/22/nigeria-la-creation-de-polices-regionales-pour-mieux-combattre-linsecurite",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/52/26/640x360_cmsv2_a904e096-933e-576d-ae6f-1c1b8878b50a-10045226.jpg?1797944384"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T17:02:29Z",
+      "updated_at": "2026-12-22T22:53:08+00:00",
+      "id": 1762
     }
   ]
 }
