@@ -39709,6 +39709,153 @@
         "artificial intelligence"
       ],
       "id": 1590
+    },
+    {
+      "title": "UX Vienna Mornings: Product Management and User Experience Breakfast",
+      "slug": "ux-vienna-mornings-product-management-and-user-experience-breakfast",
+      "is_active": false,
+      "description": "UI / UX meetup in Wien, Austria",
+      "event_date": "2027-01-08",
+      "location": "Wien",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ux-vienna-mornings-product-management-and-user-experience-breakfast-317700100",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:UX%2520Vienna%2520Mornings%253A%2520Product%2520Management%2520and%2520User%2520Experience%2520Breakfast%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Wien%252C%2520Austria,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "meetup"
+      ],
+      "id": 1591
+    },
+    {
+      "title": "BONANNI A TUTTI 2027 – Il primo evento tech dell'anno",
+      "slug": "bonanni-a-tutti-2027-il-primo-evento-tech-dell-anno",
+      "is_active": false,
+      "description": ".NET meetup in Torino, Italy",
+      "event_date": "2027-01-08",
+      "location": "Torino",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/bonanni-a-tutti-2027-il-primo-evento-tech-dell-anno-317564258",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:BONANNI%2520A%2520TUTTI%25202027%2520%25E2%2580%2593%2520Il%2520primo%2520evento%2520tech%2520dell'anno,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Torino%252C%2520Italy,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1592
+    },
+    {
+      "title": "Lean Coffee for Managers & Leaders",
+      "slug": "lean-coffee-for-managers-leaders",
+      "is_active": false,
+      "description": "Agile meetup in Berlin, Germany",
+      "event_date": "2027-01-08",
+      "location": "Berlin",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lean-coffee-for-managers-and-leaders-317615651",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Lean%2520Coffee%2520for%2520Managers%2520%2526%2520Leaders,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Berlin%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "meetup"
+      ],
+      "id": 1593
+    },
+    {
+      "title": "Work and Chill",
+      "slug": "work-and-chill-3",
+      "is_active": false,
+      "description": "Tech meetup in Denver, United States",
+      "event_date": "2026-12-26",
+      "location": "Denver",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/work-and-chill-317726061",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Work%2520and%2520Chill,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Denver%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1594
+    },
+    {
+      "title": "Game Dev Co-Working",
+      "slug": "game-dev-co-working-3",
+      "is_active": false,
+      "description": "Game dev meetup in Montreal, Canada",
+      "event_date": "2026-12-26",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-co-working-317724486",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Co-Working,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup"
+      ],
+      "id": 1595
+    },
+    {
+      "title": "Indie Co-working Support Group (ISG - IRL)",
+      "slug": "indie-co-working-support-group-isg-irl-3",
+      "is_active": false,
+      "description": "Tech meetup in Seattle, United States",
+      "event_date": "2026-12-26",
+      "location": "Seattle",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/indie-co-working-support-group-isg-irl-317728359",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Indie%2520Co-working%2520Support%2520Group%2520(ISG%2520-%2520IRL),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026-27%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Seattle%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-22T02:25:59+00:00",
+      "updated_at": "2026-12-22T02:25:59+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1596
     }
   ]
 }
