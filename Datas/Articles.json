@@ -55123,6 +55123,64 @@
       "created_at": "2026-12-22T17:02:29Z",
       "updated_at": "2026-12-22T22:53:08+00:00",
       "id": 1762
+    },
+    {
+      "title": "Niger: deux ONG dénoncent l'ordre d'expulsion visant les nomades arabes Mahamid",
+      "slug": "niger-deux-ong-denoncent-l-ordre-d-expulsion-visant-les-nomades-arabes-mahamid",
+      "is_active": false,
+      "summary": "Au Niger, une communauté entière est sommée de partir depuis plusieurs semaines. Les Mahamid, des éleveurs arabes installés depuis des générations dans les régions du Sahel, ont reçu l'ordre de quitter le pays avant le 31 décembre. Selon Human Rights Watch et l'Observatoire Kisal, qui ont publié mardi 22 décembre un communiqué commun, les autorités militaires leur ont retiré l'accès à l'école, à l'eau et aux soins, et ont confisqué leurs papiers d'identité. Près de 14 000 personnes ont déjà fui ",
+      "content": {
+        "title": "Niger: deux ONG dénoncent l'ordre d'expulsion visant les nomades arabes Mahamid",
+        "subtitle": "",
+        "desc": "Au Niger, une communauté entière est sommée de partir depuis plusieurs semaines. Les Mahamid, des éleveurs arabes installés depuis des générations dans les régions du Sahel, ont reçu l'ordre de quitter le pays avant le 31 décembre. Selon Human Rights Watch et l'Observatoire Kisal, qui ont publié mardi 22 décembre un communiqué commun, les autorités militaires leur ont retiré l'accès à l'école, à l'eau et aux soins, et ont confisqué leurs papiers d'identité. Près de 14 000 personnes ont déjà fui vers le Tchad et le Nigeria.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261223-niger-deux-ong-d%C3%A9noncent-l-ordre-d-expulsion-visant-les-nomades-arabes-mahamid",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/0cdaa330-149f-11ea-bc5d-005056bf7c53/w:1024/p:16x9/000_Par990369_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T03:48:48Z",
+      "updated_at": "2026-12-23T05:32:16+00:00",
+      "id": 1763
+    },
+    {
+      "title": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retour aux États-Unis",
+      "slug": "expulsee-vers-le-ghana-par-l-ice-une-femme-d-origine-guineenne-bientot-de-retour-aux-etats-unis",
+      "is_active": false,
+      "summary": "Aux États-Unis, une femme d'origine guinéenne expulsée vers le Ghana par la police de l'immigration américaine (ICE) est sur le point de rentrer chez elle. I.D., désignée par ses initiales dans les documents judiciaires, est mère de trois enfants. Arrêtée en septembre dernier, puis expulsée vers un pays où elle n'avait jamais mis les pieds, elle doit être rapatriée aux États-Unis avant Noël, sur décision d'un juge fédéral du Colorado, qui a jugé son arrestation illégale.",
+      "content": {
+        "title": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retour aux États-Unis",
+        "subtitle": "",
+        "desc": "Aux États-Unis, une femme d'origine guinéenne expulsée vers le Ghana par la police de l'immigration américaine (ICE) est sur le point de rentrer chez elle. I.D., désignée par ses initiales dans les documents judiciaires, est mère de trois enfants. Arrêtée en septembre dernier, puis expulsée vers un pays où elle n'avait jamais mis les pieds, elle doit être rapatriée aux États-Unis avant Noël, sur décision d'un juge fédéral du Colorado, qui a jugé son arrestation illégale.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261223-%C3%A9tats-unis-la-justice-ordonne-le-retour-d-une-guin%C3%A9enne-expuls%C3%A9e-vers-le-ghana-par-l-ice",
+      "q": [
+        "ghana"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/a2ceef18-8d1b-11f0-ae26-005056a97e36/w:1024/p:16x9/2025-09-08T203609Z-1150333190-RC2VNGANJYEE-RTRMADP-3-USA-TRUMP-CHICAGO.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T03:40:03Z",
+      "updated_at": "2026-12-23T05:32:16+00:00",
+      "id": 1764
     }
   ]
 }
