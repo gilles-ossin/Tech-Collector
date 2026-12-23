@@ -40534,6 +40534,884 @@
         "tech"
       ],
       "id": 1623
+    },
+    {
+      "title": "AI Marketing Hackathon Doha",
+      "slug": "ai-marketing-hackathon-doha",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in Doha, Qatar",
+      "event_date": "2027-01-30",
+      "location": "Doha",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-marketing-hackathon-doha-n2ayqhbc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Marketing%2520Hackathon%2520Doha,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252030%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Doha%252C%2520Qatar,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:03+00:00",
+      "updated_at": "2026-12-23T06:32:03+00:00",
+      "eventDate": "2027-01-30",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1624
+    },
+    {
+      "title": "AI GTM Hackathon London",
+      "slug": "ai-gtm-hackathon-london",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in London, United Kingdom",
+      "event_date": "2027-01-23",
+      "location": "London",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-gtm-hackathon-london-cawprvrv",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520GTM%2520Hackathon%2520London,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252023%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:London%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:03+00:00",
+      "updated_at": "2026-12-23T06:32:03+00:00",
+      "eventDate": "2027-01-23",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1625
+    },
+    {
+      "title": "AI Accelerator Bootcamp: Day 1",
+      "slug": "ai-accelerator-bootcamp-day-1",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-25",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-accelerator-bootcamp-day-1-317918400",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Accelerator%2520Bootcamp%253A%2520Day%25201,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252025%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-25",
+      "q": [
+        "meetup",
+        "bootcamp",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1626
+    },
+    {
+      "title": "AI Accelerator Bootcamp: Day 2",
+      "slug": "ai-accelerator-bootcamp-day-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-26",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-accelerator-bootcamp-day-2-317918412",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Accelerator%2520Bootcamp%253A%2520Day%25202,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "bootcamp",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1627
+    },
+    {
+      "title": "Flutter Connect 2026",
+      "slug": "flutter-connect-2026",
+      "is_active": false,
+      "description": "Flutter meetup Online",
+      "event_date": "2026-12-26",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/flutter-connect-2026-317923136",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Flutter%2520Connect%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup"
+      ],
+      "id": 1628
+    },
+    {
+      "title": "AI Accelerator Bootcamp: Day 3",
+      "slug": "ai-accelerator-bootcamp-day-3",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-accelerator-bootcamp-day-3-317918428",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Accelerator%2520Bootcamp%253A%2520Day%25203,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252027%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-27",
+      "q": [
+        "meetup",
+        "bootcamp",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1629
+    },
+    {
+      "title": "[Online] Arquiteturas de Integrações - desafios e alternativas de implementação",
+      "slug": "online-arquiteturas-de-integracoes-desafios-e-alternativas-de-implementacao",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2026-12-30",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-arquiteturas-de-integracoes-desafios-e-alternativas-de-implementacao-317923029",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BOnline%255D%2520Arquiteturas%2520de%2520Integra%25C3%25A7%25C3%25B5es%2520-%2520desafios%2520e%2520alternativas%2520de%2520implementa%25C3%25A7%25C3%25A3o,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1630
+    },
+    {
+      "title": "GitLab Community Office Hours",
+      "slug": "gitlab-community-office-hours-9",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/git-lab-community-office-hours-317847226",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GitLab%2520Community%2520Office%2520Hours,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1631
+    },
+    {
+      "title": "Weekly Dev Chat",
+      "slug": "weekly-dev-chat-5",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/weekly-dev-chat-317852134",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Weekly%2520Dev%2520Chat,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1632
+    },
+    {
+      "title": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG",
+      "slug": "c-c-agentic-ai-coding-chatbot-q-a-code-review-zoom-interactive-cppmsg-5",
+      "is_active": false,
+      "description": "C/C++ meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317848908",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:C%252B%252B%2520%2526%2520C%2523%2520Agentic%2520AI%2520Coding%2520Chatbot%2520Q%2526A%2520%2526%2520Code-Review%2520Zoom%2520Interactive%2520CppMSG,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "ai"
+      ],
+      "id": 1633
+    },
+    {
+      "title": "How to Build Your Personal Brand with AI in 2027",
+      "slug": "how-to-build-your-personal-brand-with-ai-in-2027-2",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-06",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-build-your-personal-brand-with-ai-in-2027-317858322",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520Build%2520Your%2520Personal%2520Brand%2520with%2520AI%2520in%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206-7%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1634
+    },
+    {
+      "title": "Friday Morning Code + Commiserate",
+      "slug": "friday-morning-code-commiserate-2",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-08",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/friday-morning-code-commiserate-317920830",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Friday%2520Morning%2520Code%2520%252B%2520Commiserate,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1635
+    },
+    {
+      "title": "Unlocking the Native Ecosystem for Clojure (by Dmitri Sotnikov, Burin Choomnuan)",
+      "slug": "unlocking-the-native-ecosystem-for-clojure-by-dmitri-sotnikov-burin-choomnuan",
+      "is_active": false,
+      "description": "Clojure meetup Online",
+      "event_date": "2027-01-12",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/unlocking-the-native-ecosystem-for-clojure-by-dmitri-sotnikov-burin-choomnuan-317922628",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Unlocking%2520the%2520Native%2520Ecosystem%2520for%2520Clojure%2520(by%2520Dmitri%2520Sotnikov%252C%2520Burin%2520Choomnuan),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup"
+      ],
+      "id": 1636
+    },
+    {
+      "title": "Beyond AI Pilots: Building and Scaling Enterprise AI Agents with AWS",
+      "slug": "beyond-ai-pilots-building-and-scaling-enterprise-ai-agents-with-aws",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-13",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/beyond-ai-pilots-building-and-scaling-enterprise-ai-agents-with-aws-317921245",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Beyond%2520AI%2520Pilots%253A%2520Building%2520and%2520Scaling%2520Enterprise%2520AI%2520Agents%2520with%2520AWS,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252013%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-13",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1637
+    },
+    {
+      "title": "AWS re:Invent 2026 re:Cap – Virtual Event with Darko Mesaros",
+      "slug": "aws-re-invent-2026-re-cap-virtual-event-with-darko-mesaros",
+      "is_active": false,
+      "description": "AWS meetup Online",
+      "event_date": "2027-01-14",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-re-invent-2026-re-cap-virtual-event-with-darko-mesaros-317923227",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520re%253AInvent%25202026%2520re%253ACap%2520%25E2%2580%2593%2520Virtual%2520Event%2520with%2520Darko%2520Mesaros,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252014%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-14",
+      "q": [
+        "meetup"
+      ],
+      "id": 1638
+    },
+    {
+      "title": "Granite State Code Review Nightly",
+      "slug": "granite-state-code-review-nightly-7",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-19",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/granite-state-code-review-nightly-lbvxxtykccbxb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Granite%2520State%2520Code%2520Review%2520Nightly,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252019%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-19",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1639
+    },
+    {
+      "title": "Agile PM Roundtable: Managing Through Conflict",
+      "slug": "agile-pm-roundtable-managing-through-conflict",
+      "is_active": false,
+      "description": "Agile meetup Online",
+      "event_date": "2027-01-21",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agile-pm-roundtable-managing-through-conflict-316596465",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agile%2520PM%2520Roundtable%253A%2520Managing%2520Through%2520Conflict,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-21",
+      "q": [
+        "meetup"
+      ],
+      "id": 1640
+    },
+    {
+      "title": "Agenten in der Software, Software für Agenten",
+      "slug": "agenten-in-der-software-software-fur-agenten",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-21",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agenten-in-der-software-software-fuer-agenten-317918386",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agenten%2520in%2520der%2520Software%252C%2520Software%2520f%25C3%25BCr%2520Agenten,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-21",
+      "q": [
+        "meetup",
+        "tech",
+        "software"
+      ],
+      "id": 1641
+    },
+    {
+      "title": "Friday Morning Code + Commiserate",
+      "slug": "friday-morning-code-commiserate-3",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-22",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/friday-morning-code-commiserate-317921085",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Friday%2520Morning%2520Code%2520%252B%2520Commiserate,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252022%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-22",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1642
+    },
+    {
+      "title": "AI-Powered Development with GitHub Copilot, CLI & GitHub Copilot Fusion",
+      "slug": "ai-powered-development-with-github-copilot-cli-github-copilot-fusion",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-powered-development-with-git-hub-copilot-cli-and-git-hub-copilot-fusion-317438811",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI-Powered%2520Development%2520with%2520GitHub%2520Copilot%252C%2520CLI%2520%2526%2520GitHub%2520Copilot%2520Fusion,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252027-28%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-27",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1643
+    },
+    {
+      "title": "From Prototype to Production: Real-World Agentic AI",
+      "slug": "from-prototype-to-production-real-world-agentic-ai",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/from-prototype-to-production-real-world-agentic-ai-317923285",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:From%2520Prototype%2520to%2520Production%253A%2520Real-World%2520Agentic%2520AI,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-02-02",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1644
+    },
+    {
+      "title": "Rust Deep Learning: First Sunday",
+      "slug": "rust-deep-learning-first-sunday-2",
+      "is_active": false,
+      "description": "Rust meetup Online",
+      "event_date": "2027-02-08",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/rust-deep-learning-first-sunday-316331280",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Rust%2520Deep%2520Learning%253A%2520First%2520Sunday,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-02-08",
+      "q": [
+        "meetup"
+      ],
+      "id": 1645
+    },
+    {
+      "title": "Friday Morning Code + Commiserate",
+      "slug": "friday-morning-code-commiserate-4",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-02-12",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/friday-morning-code-commiserate-gbtlcvykcdbqb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Friday%2520Morning%2520Code%2520%252B%2520Commiserate,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-02-12",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1646
+    },
+    {
+      "title": "Schneller lieferen, sicher bleiben: agentische Entwicklung mit GitHub",
+      "slug": "schneller-lieferen-sicher-bleiben-agentische-entwicklung-mit-github",
+      "is_active": false,
+      "description": "Open Source meetup Online",
+      "event_date": "2027-02-23",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/schneller-lieferen-sicher-bleiben-agentische-entwicklung-mit-git-hub-317918420",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Schneller%2520lieferen%252C%2520sicher%2520bleiben%253A%2520agentische%2520Entwicklung%2520mit%2520GitHub,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252023%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-02-23",
+      "q": [
+        "meetup",
+        "open source"
+      ],
+      "id": 1647
+    },
+    {
+      "title": "LUNCH WITH PETER TOWERS - MEET THE BUSINESS ADVISORY EXPERT LIVE - MONTHLY EVENT",
+      "slug": "lunch-with-peter-towers-meet-the-business-advisory-expert-live-monthly-event-5",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-04-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lunch-with-peter-towers-meet-the-business-advisory-expert-live-monthly-event-xtgzjtykcgbkc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:LUNCH%2520WITH%2520PETER%2520TOWERS%2520-%2520MEET%2520THE%2520BUSINESS%2520ADVISORY%2520EXPERT%2520LIVE%2520-%2520MONTHLY%2520EVENT,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252027%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-04-27",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1648
+    },
+    {
+      "title": "Apache Iceberg Meetup HYD",
+      "slug": "apache-iceberg-meetup-hyd",
+      "is_active": false,
+      "description": "Tech meetup in Hyderabad, India",
+      "event_date": "2027-01-16",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/apache-iceberg-meetup-hyd-lbynia3g",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Apache%2520Iceberg%2520Meetup%2520HYD,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1649
+    },
+    {
+      "title": "Dzień otwarty, bez tematu przewodniego",
+      "slug": "dzien-otwarty-bez-tematu-przewodniego-5",
+      "is_active": false,
+      "description": "Tech meetup in Lodz, Poland",
+      "event_date": "2027-01-05",
+      "location": "Lodz",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/dzien-otwarty-bez-tematu-przewodniego-317850836",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Dzie%25C5%2584%2520otwarty%252C%2520bez%2520tematu%2520przewodniego,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Lodz%252C%2520Poland,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1650
+    },
+    {
+      "title": "regular NixOS Meetup @c-base",
+      "slug": "regular-nixos-meetup-c-base-5",
+      "is_active": false,
+      "description": "Tech meetup in Berlin, Germany",
+      "event_date": "2027-01-05",
+      "location": "Berlin",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/regular-nix-os-meetup-c-base-317851154",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:regular%2520NixOS%2520Meetup%2520%2540c-base,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Berlin%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1651
+    },
+    {
+      "title": "Strawberry Jam (coworking)",
+      "slug": "strawberry-jam-coworking-2",
+      "is_active": false,
+      "description": "Game dev meetup in Los Angeles, United States",
+      "event_date": "2026-12-27",
+      "location": "Los Angeles",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/strawberry-jam-coworking-whqwbvyjcqbkc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Strawberry%2520Jam%2520(coworking),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252027-28%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Los%2520Angeles%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-27",
+      "q": [
+        "meetup"
+      ],
+      "id": 1652
+    },
+    {
+      "title": "Code and Tea at Panera",
+      "slug": "code-and-tea-at-panera-3",
+      "is_active": false,
+      "description": "Vue meetup in Indianapolis, United States",
+      "event_date": "2026-12-27",
+      "location": "Indianapolis",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-tea-at-panera-ptflxtyjcqbkc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Tea%2520at%2520Panera,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252027-28%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Indianapolis%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-27",
+      "q": [
+        "meetup"
+      ],
+      "id": 1653
+    },
+    {
+      "title": "Open Source Coffee & Chat",
+      "slug": "open-source-coffee-chat",
+      "is_active": false,
+      "description": "Open Source meetup in Lafayette, United States",
+      "event_date": "2026-12-27",
+      "location": "Lafayette",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/open-source-coffee-and-chat-rczplsyjcqbkc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Open%2520Source%2520Coffee%2520%2526%2520Chat,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252027%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Lafayette%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-27",
+      "q": [
+        "meetup",
+        "open source"
+      ],
+      "id": 1654
+    },
+    {
+      "title": "December Gamedev Work Night",
+      "slug": "december-gamedev-work-night",
+      "is_active": false,
+      "description": "Game dev meetup in St. Louis, United States",
+      "event_date": "2026-12-28",
+      "location": "St. Louis",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/december-gamedev-work-night-317001913",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:December%2520Gamedev%2520Work%2520Night,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028-29%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Louis%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup"
+      ],
+      "id": 1655
+    },
+    {
+      "title": "GameDev Coworking",
+      "slug": "gamedev-coworking-3",
+      "is_active": false,
+      "description": "Game dev meetup in Cary, United States",
+      "event_date": "2026-12-28",
+      "location": "Cary",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-coworking-jbhzbvyjcqblc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GameDev%2520Coworking,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028-29%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Cary%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup"
+      ],
+      "id": 1656
+    },
+    {
+      "title": "Code and Coffee [Pour Mikes]",
+      "slug": "code-and-coffee-pour-mikes-3",
+      "is_active": false,
+      "description": "Tech meetup in St. Johns, United States",
+      "event_date": "2026-12-28",
+      "location": "St. Johns",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-pour-mikes-317747729",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee%2520%255BPour%2520Mikes%255D,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Johns%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1657
+    },
+    {
+      "title": "Open Hax",
+      "slug": "open-hax-4",
+      "is_active": false,
+      "description": "Ruby meetup in Jacksonville, United States",
+      "event_date": "2026-12-29",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/open-hax-llklbtyjcqbmc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Open%2520Hax,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029-30%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-23T06:32:57+00:00",
+      "updated_at": "2026-12-23T06:32:57+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup"
+      ],
+      "id": 1658
     }
   ]
 }
