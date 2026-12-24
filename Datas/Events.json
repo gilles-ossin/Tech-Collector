@@ -41710,6 +41710,353 @@
         "tech"
       ],
       "id": 1670
+    },
+    {
+      "title": "[Online] Redes e Infra no Azure: o exame AZ-700 em detalhes! | 2a edição",
+      "slug": "online-redes-e-infra-no-azure-o-exame-az-700-em-detalhes-2a-edicao",
+      "is_active": false,
+      "description": "Azure meetup Online",
+      "event_date": "2026-12-29",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-redes-e-infra-no-azure-o-exame-az-700-em-detalhes-2a-edicao-317931145",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BOnline%255D%2520Redes%2520e%2520Infra%2520no%2520Azure%253A%2520o%2520exame%2520AZ-700%2520em%2520detalhes!%2520%257C%25202a%2520edi%25C3%25A7%25C3%25A3o,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup"
+      ],
+      "id": 1671
+    },
+    {
+      "title": "Microsoft Foundry : Webinar",
+      "slug": "microsoft-foundry-webinar",
+      "is_active": false,
+      "description": "Microsoft meetup Online",
+      "event_date": "2026-12-29",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/microsoft-foundry-webinar-317932764",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Microsoft%2520Foundry%2520%253A%2520Webinar,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "webinar"
+      ],
+      "id": 1672
+    },
+    {
+      "title": "How to find Product Market Fit Quickly",
+      "slug": "how-to-find-product-market-fit-quickly-2",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2026-12-29",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-find-product-market-fit-quickly-317932883",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520find%2520Product%2520Market%2520Fit%2520Quickly,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1673
+    },
+    {
+      "title": "Going Meta S04E03 – Graphs With Meaning: Relate Meets the Ontology Spec",
+      "slug": "going-meta-s04e03-graphs-with-meaning-relate-meets-the-ontology-spec",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/going-meta-s04-e03-graphs-with-meaning-relate-meets-the-ontology-spec-317932332",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Going%2520Meta%2520S04E03%2520%25E2%2580%2593%2520Graphs%2520With%2520Meaning%253A%2520Relate%2520Meets%2520the%2520Ontology%2520Spec,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1674
+    },
+    {
+      "title": "Is 2027 Your Year to Start? Ask Founder Institute Anything",
+      "slug": "is-2027-your-year-to-start-ask-founder-institute-anything",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-05",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/is-2027-your-year-to-start-ask-founder-institute-anything-317931895",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Is%25202027%2520Your%2520Year%2520to%2520Start%253F%2520Ask%2520Founder%2520Institute%2520Anything,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1675
+    },
+    {
+      "title": "regular NixOS Meetup @internet",
+      "slug": "regular-nixos-meetup-internet-5",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-06",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/regular-nix-os-meetup-internet-317863289",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:regular%2520NixOS%2520Meetup%2520%2540internet,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1676
+    },
+    {
+      "title": "UX Life & Careers, weekly co-working: Birds of a Feather (BOF)",
+      "slug": "ux-life-careers-weekly-co-working-birds-of-a-feather-bof-6",
+      "is_active": false,
+      "description": "UI / UX meetup Online",
+      "event_date": "2027-01-13",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ux-life-and-careers-weekly-co-working-birds-of-a-feather-bof-pfsjbvykccbrb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:UX%2520Life%2520%2526%2520Careers%252C%2520weekly%2520co-working%253A%2520Birds%2520of%2520a%2520Feather%2520(BOF),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252013-14%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-13",
+      "q": [
+        "meetup"
+      ],
+      "id": 1677
+    },
+    {
+      "title": "Your Operating Model Is Already Wrong",
+      "slug": "your-operating-model-is-already-wrong",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-15",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/your-operating-model-is-already-wrong-317929119",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Your%2520Operating%2520Model%2520Is%2520Already%2520Wrong,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252015%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-15",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1678
+    },
+    {
+      "title": "Global AI Connect Business Central",
+      "slug": "global-ai-connect-business-central",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-21",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/global-ai-connect-business-central-317933155",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Global%2520AI%2520Connect%2520Business%2520Central,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-21",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1679
+    },
+    {
+      "title": "NEWLINUX ~ New Linux Users Group for beginners",
+      "slug": "newlinux-new-linux-users-group-for-beginners-2",
+      "is_active": false,
+      "description": "Linux / OS meetup Online",
+      "event_date": "2027-01-27",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/newlinux-new-linux-users-group-for-beginners-317923045",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:NEWLINUX%2520~%2520New%2520Linux%2520Users%2520Group%2520for%2520beginners,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252027%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-27",
+      "q": [
+        "meetup"
+      ],
+      "id": 1680
+    },
+    {
+      "title": "Online - Unity project work and meet",
+      "slug": "online-unity-project-work-and-meet-5",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-04-28",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-unity-project-work-and-meet-sgzdgtykcgbkc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Online%2520-%2520Unity%2520project%2520work%2520and%2520meet,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252028%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-04-28",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1681
+    },
+    {
+      "title": "Microsoft Ignite //localhost: Abu Dhabi",
+      "slug": "microsoft-ignite-localhost-abu-dhabi",
+      "is_active": false,
+      "description": "Microsoft meetup in Abu Dhabi, United Arab Emirates",
+      "event_date": "2027-01-17",
+      "location": "Abu Dhabi",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/microsoft-ignite-localhost-abu-dhabi-317932423",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Microsoft%2520Ignite%2520%252F%252Flocalhost%253A%2520Abu%2520Dhabi,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252017%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Abu%2520Dhabi%252C%2520United%2520Arab%2520Emirates,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-17",
+      "q": [
+        "meetup"
+      ],
+      "id": 1682
+    },
+    {
+      "title": "PyData London - 113th Meetup",
+      "slug": "pydata-london-113th-meetup",
+      "is_active": false,
+      "description": "Tech meetup in London, United Kingdom",
+      "event_date": "2027-01-05",
+      "location": "London",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/py-data-london-113th-meetup-317930636",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PyData%2520London%2520-%2520113th%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:London%252C%2520United%2520Kingdom,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1683
+    },
+    {
+      "title": "Meet New People!! Sunday Night Networking",
+      "slug": "meet-new-people-sunday-night-networking-3",
+      "is_active": false,
+      "description": "Tech meetup in Santa Clara, United States",
+      "event_date": "2026-12-28",
+      "location": "Santa Clara",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/meet-new-people-sunday-night-networking-317744090",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Meet%2520New%2520People!!%2520%2520Sunday%2520%2520Night%2520Networking%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Santa%2520Clara%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T12:49:30+00:00",
+      "updated_at": "2026-12-24T12:49:30+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1684
     }
   ]
 }
