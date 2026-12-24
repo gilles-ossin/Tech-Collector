@@ -41412,6 +41412,304 @@
         "meetup"
       ],
       "id": 1658
+    },
+    {
+      "title": "GameDevMünchen Stammtisch – Every Second Monday of the Month",
+      "slug": "gamedevmunchen-stammtisch-every-second-monday-of-the-month-2",
+      "is_active": false,
+      "description": "Game dev meetup in Munich, Germany",
+      "event_date": "2027-01-11",
+      "location": "Munich",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-muenchen-stammtisch-every-second-monday-of-the-month-317134793",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GameDevM%25C3%25BCnchen%2520Stammtisch%2520%25E2%2580%2593%2520Every%2520Second%2520Monday%2520of%2520the%2520Month,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252011%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Munich%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2027-01-11",
+      "q": [
+        "meetup"
+      ],
+      "id": 1659
+    },
+    {
+      "title": "Game Dev Coworking",
+      "slug": "game-dev-coworking-4",
+      "is_active": false,
+      "description": "Game dev meetup in Oakland, United States",
+      "event_date": "2026-12-29",
+      "location": "Oakland",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-coworking-qdvfktyjcqbmc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Coworking,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029-30%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Oakland%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup"
+      ],
+      "id": 1660
+    },
+    {
+      "title": "BGD Community Coworking Space (Critical Mass!) - Reoccurring Events List",
+      "slug": "bgd-community-coworking-space-critical-mass-reoccurring-events-list",
+      "is_active": false,
+      "description": "Tech meetup in Boston, United States",
+      "event_date": "2026-12-29",
+      "location": "Boston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/bgd-community-coworking-space-critical-mass-reoccurring-events-list-317553427",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:BGD%2520Community%2520Coworking%2520Space%2520(Critical%2520Mass!)%2520-%2520Reoccurring%2520Events%2520List,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Boston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1661
+    },
+    {
+      "title": "Southside Social",
+      "slug": "southside-social",
+      "is_active": false,
+      "description": "Tech meetup in Auburn, United States",
+      "event_date": "2026-12-29",
+      "location": "Auburn",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/southside-social-316951711",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Southside%2520Social,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Auburn%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1662
+    },
+    {
+      "title": "Baymeadows Code and Coffee",
+      "slug": "baymeadows-code-and-coffee-4",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2026-12-29",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/baymeadows-code-and-coffee-317349488",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Baymeadows%2520Code%2520and%2520Coffee,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1663
+    },
+    {
+      "title": "Code and Coffee Evenings (Open Hax)",
+      "slug": "code-and-coffee-evenings-open-hax-4",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2026-12-29",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-evenings-open-hax-317349497",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee%2520Evenings%2520(Open%2520Hax),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252029-30%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-29",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1664
+    },
+    {
+      "title": "Game Developer Worksession",
+      "slug": "game-developer-worksession-3",
+      "is_active": false,
+      "description": "Game dev meetup in Anchorage, United States",
+      "event_date": "2026-12-30",
+      "location": "Anchorage",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-developer-worksession-rqgqbvyjcqbmc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Developer%2520Worksession,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Anchorage%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "developer"
+      ],
+      "id": 1665
+    },
+    {
+      "title": "Coffee, co-working, & collab",
+      "slug": "coffee-co-working-collab-4",
+      "is_active": false,
+      "description": "Tech meetup in Mesa, United States",
+      "event_date": "2026-12-30",
+      "location": "Mesa",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/coffee-co-working-and-collab-wbmfltyjcqbnc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Coffee%252C%2520co-working%252C%2520%2526%2520collab,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Mesa%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1666
+    },
+    {
+      "title": "Beer.js: post-coworking social time",
+      "slug": "beer-js-post-coworking-social-time-4",
+      "is_active": false,
+      "description": "Tech meetup in Mesa, United States",
+      "event_date": "2026-12-30",
+      "location": "Mesa",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/beer-js-post-coworking-social-time-qflbhtyjcqbnc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Beer.js%253A%2520post-coworking%2520social%2520time,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030-31%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Mesa%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1667
+    },
+    {
+      "title": "Art Tech & Game Coffee Meetup",
+      "slug": "art-tech-game-coffee-meetup-4",
+      "is_active": false,
+      "description": "Tech meetup in Eugene, United States",
+      "event_date": "2026-12-30",
+      "location": "Eugene",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/art-tech-and-game-coffee-meetup-317777824",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Art%2520Tech%2520%2526%2520Game%2520Coffee%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Eugene%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1668
+    },
+    {
+      "title": "Join us for Edmonton Tech Wednesdays (not organized by Edmonton Unlimited)",
+      "slug": "join-us-for-edmonton-tech-wednesdays-not-organized-by-edmonton-unlimited-4",
+      "is_active": false,
+      "description": "Tech meetup in Edmonton, Canada",
+      "event_date": "2026-12-30",
+      "location": "Edmonton",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/join-us-for-edmonton-tech-wednesdays-not-organized-by-edmonton-unlimited-317783163",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Join%2520us%2520for%2520Edmonton%2520Tech%2520Wednesdays%2520(not%2520organized%2520by%2520Edmonton%2520Unlimited),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030-31%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Edmonton%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1669
+    },
+    {
+      "title": "Kitsap Social (Bremerton)",
+      "slug": "kitsap-social-bremerton",
+      "is_active": false,
+      "description": "Tech meetup in Bremerton, United States",
+      "event_date": "2026-12-30",
+      "location": "Bremerton",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/kitsap-social-bremerton-317577010",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Kitsap%2520Social%2520(Bremerton),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bremerton%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-24T00:49:33+00:00",
+      "updated_at": "2026-12-24T00:49:33+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1670
     }
   ]
 }
