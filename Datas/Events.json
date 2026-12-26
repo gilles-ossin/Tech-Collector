@@ -42641,6 +42641,30 @@
         "tech"
       ],
       "id": 1707
+    },
+    {
+      "title": "IGDA Ann Arbor : Game Development (meeting details coming soon)",
+      "slug": "igda-ann-arbor-game-development-meeting-details-coming-soon",
+      "is_active": false,
+      "description": "Game dev meetup in Ann Arbor, United States",
+      "event_date": "2026-12-31",
+      "location": "Ann Arbor",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/igda-ann-arbor-game-development-meeting-details-coming-soon-mkwbmtyjcqbpc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:IGDA%2520Ann%2520Arbor%2520%253A%2520Game%2520Development%2520(meeting%2520details%2520coming%2520soon),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%2520-%2520Jan%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Ann%2520Arbor%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T00:35:07+00:00",
+      "updated_at": "2026-12-26T00:35:07+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup"
+      ],
+      "id": 1708
     }
   ]
 }
