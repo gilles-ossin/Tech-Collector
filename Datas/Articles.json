@@ -57689,6 +57689,34 @@
       "created_at": "2026-12-25T16:01:27Z",
       "updated_at": "2026-12-26T01:00:00+00:00",
       "id": 1845
+    },
+    {
+      "title": "Maroc-Mali : renforcement de la coopération militaire",
+      "slug": "maroc-mali-renforcement-de-la-cooperation-militaire",
+      "is_active": false,
+      "summary": "Une délégation de l'armée malienne vient d'effectuer une visite de travail de cinq jours dans le royaume.",
+      "content": {
+        "title": "Maroc-Mali : renforcement de la coopération militaire",
+        "subtitle": "",
+        "desc": "Une délégation de l'armée malienne vient d'effectuer une visite de travail de cinq jours dans le royaume.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/26/maroc-mali-renforcement-de-la-cooperation-militaire",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/87/74/640x360_cmsv2_8e7c4416-2e8c-587c-b445-6c85c3bf6240-10048774.jpg?1798261758"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T08:25:43Z",
+      "updated_at": "2026-12-26T09:37:08+00:00",
+      "id": 1846
     }
   ]
 }
