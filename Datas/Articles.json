@@ -57901,6 +57901,64 @@
       "created_at": "2026-12-26T06:45:44Z",
       "updated_at": "2026-12-26T17:32:16+00:00",
       "id": 1852
+    },
+    {
+      "title": "Nigeria: des dizaines de morts après des mouvements de foule lors de distributions alimentaires",
+      "slug": "nigeria-des-dizaines-de-morts-apres-des-mouvements-de-foule-lors-de-distributions-alimentaires",
+      "is_active": false,
+      "summary": "Au moins 21 personnes sont mortes dans une bousculade dans l’État de Bauchi au nord-est du Nigeria samedi 26 décembre, un bilan qui s’ajoute aux 19 autres personnes décédées la veille à Calabar dans l’est, dans les mêmes circonstances. Ces drames sont survenus lors d'une distribution de denrées alimentaires. Ces dons sont devenus essentiels dans un pays où plus de 60 % de la population vit sous le seuil de pauvreté. Pour l’opposition, le gouvernement est responsable de ce drame, incapable, selon",
+      "content": {
+        "title": "Nigeria: des dizaines de morts après des mouvements de foule lors de distributions alimentaires",
+        "subtitle": "",
+        "desc": "Au moins 21 personnes sont mortes dans une bousculade dans l’État de Bauchi au nord-est du Nigeria samedi 26 décembre, un bilan qui s’ajoute aux 19 autres personnes décédées la veille à Calabar dans l’est, dans les mêmes circonstances. Ces drames sont survenus lors d'une distribution de denrées alimentaires. Ces dons sont devenus essentiels dans un pays où plus de 60 % de la population vit sous le seuil de pauvreté. Pour l’opposition, le gouvernement est responsable de ce drame, incapable, selon elle, de contenir la flambée des prix alimentaires.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261226-nigeria-des-dizaines-de-morts-apr%C3%A8s-des-mouvements-de-foule-lors-de-distributions-alimentaires",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/af0a4476-0155-11f2-a050-93f4f5b28d02/w:1024/p:16x9/AFP-20260529-AA-29052026-2803708-v1-HighRes-TdvDeliversMeatTo400000PeopleInNige.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T18:27:11Z",
+      "updated_at": "2026-12-26T21:35:27+00:00",
+      "id": 1853
+    },
+    {
+      "title": "Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
+      "slug": "maroc-le-rappeur-franco-marocain-maes-interpelle-suspecte-d-avoir-commandite-des-assassinats-en-france",
+      "is_active": false,
+      "summary": "Le rappeur Maes, qui compte plus de 2,3 millions d'abonnés sur sa chaîne YouTube et plus d'un million et demi sur Instagram, est à nouveau interpellé ce jeudi 24 décembre à Marrakech au Maroc, a-t-on appris ce samedi 26 décembre. L'artiste franco-marocain faisait l'objet d'un mandat d'arrêt émis par la justice française qui le soupçonne d'avoir commandité des assassinats dans l'Hexagone.",
+      "content": {
+        "title": "Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
+        "subtitle": "",
+        "desc": "Le rappeur Maes, qui compte plus de 2,3 millions d'abonnés sur sa chaîne YouTube et plus d'un million et demi sur Instagram, est à nouveau interpellé ce jeudi 24 décembre à Marrakech au Maroc, a-t-on appris ce samedi 26 décembre. L'artiste franco-marocain faisait l'objet d'un mandat d'arrêt émis par la justice française qui le soupçonne d'avoir commandité des assassinats dans l'Hexagone.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261226-maroc-le-rappeur-franco-marocain-maes-interpell%C3%A9-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-en-france",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/a925b388-cae2-11f0-9f7b-005056a97e36/w:1024/p:16x9/000-1NS1PV.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T19:29:29Z",
+      "updated_at": "2026-12-26T21:35:27+00:00",
+      "id": 1854
     }
   ]
 }
