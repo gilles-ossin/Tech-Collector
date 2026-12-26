@@ -42665,6 +42665,179 @@
         "meetup"
       ],
       "id": 1708
+    },
+    {
+      "title": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems",
+      "slug": "mc11-introduction-to-agents-from-llms-to-tool-using-systems",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2026-12-26",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317958211",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MC11%253A%2520Introduction%2520to%2520Agents%253A%2520From%2520LLMs%2520to%2520Tool-Using%2520Systems,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1709
+    },
+    {
+      "title": "AWS RE:CAP 2026: BEYOND RE:INVENT",
+      "slug": "aws-re-cap-2026-beyond-re-invent",
+      "is_active": false,
+      "description": "AWS meetup Online",
+      "event_date": "2026-12-28",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-re-cap-2026-beyond-re-invent-317959232",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520RE%253ACAP%25202026%253A%2520BEYOND%2520RE%253AINVENT,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup"
+      ],
+      "id": 1710
+    },
+    {
+      "title": "Seabug Study Hall on Discord",
+      "slug": "seabug-study-hall-on-discord-4",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-01",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/seabug-study-hall-on-discord-317797723",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Seabug%2520Study%2520Hall%2520on%2520Discord,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2027-01-01",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1711
+    },
+    {
+      "title": "Game Dev Happy Hour: Quaranstream",
+      "slug": "game-dev-happy-hour-quaranstream-5",
+      "is_active": false,
+      "description": "Game dev meetup Online",
+      "event_date": "2027-01-08",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-happy-hour-quaranstream-317881370",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Happy%2520Hour%253A%2520Quaranstream,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "meetup"
+      ],
+      "id": 1712
+    },
+    {
+      "title": "PNW CoffeeOps",
+      "slug": "pnw-coffeeops-7",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-22",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbdc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:PNW%2520CoffeeOps,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252022%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2027-01-22",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1713
+    },
+    {
+      "title": "Friday's open meetup",
+      "slug": "friday-s-open-meetup-7",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-22",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbdc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Friday's%2520open%2520meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252022%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2027-01-22",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1714
+    },
+    {
+      "title": "FOSS, Drones, Maps & Cultural Archives: Exploring India's GeoHeritage",
+      "slug": "foss-drones-maps-cultural-archives-exploring-india-s-geoheritage",
+      "is_active": false,
+      "description": "Tech meetup in Hyderabad, India",
+      "event_date": "2026-12-26",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/foss-drones-maps-and-cultural-archives-exploring-india-s-geo-heritage-317944308",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FOSS%252C%2520Drones%252C%2520Maps%2520%2526%2520Cultural%2520Archives%253A%2520Exploring%2520India's%2520GeoHeritage,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252026%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-26T06:38:52+00:00",
+      "updated_at": "2026-12-26T06:38:52+00:00",
+      "eventDate": "2026-12-26",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1715
     }
   ]
 }
