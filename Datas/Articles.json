@@ -58017,6 +58017,63 @@
       "created_at": "2026-12-27T03:18:37Z",
       "updated_at": "2026-12-27T05:07:08+00:00",
       "id": 1856
+    },
+    {
+      "title": "Nigeria : au moins 20 femmes tuées dans une bousculade à Bauchi",
+      "slug": "nigeria-au-moins-20-femmes-tuees-dans-une-bousculade-a-bauchi",
+      "is_active": false,
+      "summary": "Une nouvelle tragédie endeuille le Nigeria. Au moins 20 femmes ont péri samedi dans une bousculade survenue dans l’État de Bauchi",
+      "content": {
+        "title": "Nigeria : au moins 20 femmes tuées dans une bousculade à Bauchi",
+        "subtitle": "",
+        "desc": "Une nouvelle tragédie endeuille le Nigeria. Au moins 20 femmes ont péri samedi dans une bousculade survenue dans l’État de Bauchi",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/27/nigeria-au-moins-20-femmes-tuees-dans-une-bousculade-a-bauchi",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/04/94/56/640x360_cmsv2_dedc60a8-1f06-524d-8417-539dfbf5b99a-10049456.jpg?1798354492"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T08:13:48Z",
+      "updated_at": "2026-12-27T12:55:04+00:00",
+      "id": 1857
+    },
+    {
+      "title": "Expulsés du Niger, leur pays natal, des nomades arabes Mahamid témoignent: «Rien n'a été épargné»",
+      "slug": "expulses-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-temoignent-rien-n-a-ete-epargne",
+      "is_active": false,
+      "summary": "Au Niger, les autorités ont donné aux membres de la communauté Mahamid jusqu'au 31 décembre pour quitter le pays. Cet ultimatum, lancé il y a trois mois, a été dénoncé par plusieurs organisations de défense des droits humains, dont Human Rights Watch et l'Observatoire Kisal. Près de 14 000 personnes ont déjà fui vers le Tchad et le nord du Nigeria. Face à cet afflux, les autorités nigérianes ont annoncé cette semaine la fermeture d'une partie de leur frontière avec le Niger, pour des raisons de ",
+      "content": {
+        "title": "Expulsés du Niger, leur pays natal, des nomades arabes Mahamid témoignent: «Rien n'a été épargné»",
+        "subtitle": "",
+        "desc": "Au Niger, les autorités ont donné aux membres de la communauté Mahamid jusqu'au 31 décembre pour quitter le pays. Cet ultimatum, lancé il y a trois mois, a été dénoncé par plusieurs organisations de défense des droits humains, dont Human Rights Watch et l'Observatoire Kisal. Près de 14 000 personnes ont déjà fui vers le Tchad et le nord du Nigeria. Face à cet afflux, les autorités nigérianes ont annoncé cette semaine la fermeture d'une partie de leur frontière avec le Niger, pour des raisons de sécurité.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/d442ea60-0199-11f2-9ab7-93f4f5b28d02/w:1024/p:16x9/AFP-20261226-E3EQ9K9-v1-MidRes-NigeriaNigerRefugee.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T05:33:11Z",
+      "updated_at": "2026-12-27T12:55:04+00:00",
+      "id": 1858
     }
   ]
 }
