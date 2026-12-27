@@ -58074,6 +58074,64 @@
       "created_at": "2026-12-27T05:33:11Z",
       "updated_at": "2026-12-27T12:55:04+00:00",
       "id": 1858
+    },
+    {
+      "title": "Nigerian Police promises 24-hour scam refunds with new app, but users report failures",
+      "slug": "nigerian-police-promises-24-hour-scam-refunds-with-new-app-but-users-report-failures",
+      "is_active": false,
+      "summary": "The Nigeria Police Force says its NPF Vigilant app can return money lost to scams within 24 hours.…",
+      "content": {
+        "title": "Nigerian Police promises 24-hour scam refunds with new app, but users report failures",
+        "subtitle": "",
+        "desc": "The Nigeria Police Force says its NPF Vigilant app can return money lost to scams within 24 hours.…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/police-promise-24-hour-scam-refunds-with-app",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/WA_1798373989525.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T18:30:00Z",
+      "updated_at": "2026-12-27T19:30:37+00:00",
+      "id": 1859
+    },
+    {
+      "title": "Nigeria’s box office records highest-ever Christmas Day admissions, but no film hits ₦100m",
+      "slug": "nigerias-box-office-records-highest-ever-christmas-day-admissions-but-no-film-hits-100m",
+      "is_active": false,
+      "summary": "Nigerian cinemas recorded their highest-ever Christmas Day admissions this year, with ticket sales rising 43 per cent from…",
+      "content": {
+        "title": "Nigeria’s box office records highest-ever Christmas Day admissions, but no film hits ₦100m",
+        "subtitle": "",
+        "desc": "Nigerian cinemas recorded their highest-ever Christmas Day admissions this year, with ticket sales rising 43 per cent from…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/nigerias-box-office-highest-ever-christmas-day",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/X_1798383969786.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T17:15:48Z",
+      "updated_at": "2026-12-27T19:30:37+00:00",
+      "id": 1860
     }
   ]
 }
