@@ -57959,6 +57959,64 @@
       "created_at": "2026-12-26T19:29:29Z",
       "updated_at": "2026-12-26T21:35:27+00:00",
       "id": 1854
+    },
+    {
+      "title": "Sahara occidental: quelles conséquences économiques après le retrait de la Mission onusienne?",
+      "slug": "sahara-occidental-quelles-consequences-economiques-apres-le-retrait-de-la-mission-onusienne",
+      "is_active": false,
+      "summary": "Après 35 ans de présence au Sahara occidental, la Mission des Nations unies pour l'organisation d'un référendum au Sahara occidental (Minurso) s'apprête à quitter le territoire. Ses personnels ont entamé leur retrait, qui devrait s'achever d'ici au 31 janvier. Alors que le Front Polisario a décrété une mobilisation générale et que le Maroc aurait renforcé son dispositif sécuritaire, quelles conséquences ce départ pourrait-il avoir sur le climat des affaires dans ce territoire contesté, revendiqu",
+      "content": {
+        "title": "Sahara occidental: quelles conséquences économiques après le retrait de la Mission onusienne?",
+        "subtitle": "",
+        "desc": "Après 35 ans de présence au Sahara occidental, la Mission des Nations unies pour l'organisation d'un référendum au Sahara occidental (Minurso) s'apprête à quitter le territoire. Ses personnels ont entamé leur retrait, qui devrait s'achever d'ici au 31 janvier. Alors que le Front Polisario a décrété une mobilisation générale et que le Maroc aurait renforcé son dispositif sécuritaire, quelles conséquences ce départ pourrait-il avoir sur le climat des affaires dans ce territoire contesté, revendiqué à la fois par le Maroc et les indépendantistes sahraouis ?",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261227-sahara-occidental-quelles-cons%C3%A9quences-%C3%A9conomiques-apr%C3%A8s-le-retrait-de-la-mission-onusienne",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/790d51ac-0181-11f2-a886-93f4f5b28d02/w:1024/p:16x9/AFP-20130517-Nic6216680-v2002-MidRes-MoroccoSaharaConflictUnMinurso.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T03:15:58Z",
+      "updated_at": "2026-12-27T05:07:08+00:00",
+      "id": 1855
+    },
+    {
+      "title": "Dans le centre du Nigeria, le pari d'une école pour rapprocher chrétiens et musulmans",
+      "slug": "dans-le-centre-du-nigeria-le-pari-d-une-ecole-pour-rapprocher-chretiens-et-musulmans",
+      "is_active": false,
+      "summary": "Au Nigeria, les fêtes de Noël se déroulent sous surveillance renforcée, notamment dans l'État du Plateau, où des attaques ont fait au moins 80 morts début décembre, selon Amnesty International. Dans cette région, certains tentent de renouer les liens entre chrétiens et musulmans. Parmi eux, Fred Williams, pasteur et vidéaste, qui, avec les habitants d'un village peul musulman, porte un projet d'école destinée aux enfants de plusieurs communautés.",
+      "content": {
+        "title": "Dans le centre du Nigeria, le pari d'une école pour rapprocher chrétiens et musulmans",
+        "subtitle": "",
+        "desc": "Au Nigeria, les fêtes de Noël se déroulent sous surveillance renforcée, notamment dans l'État du Plateau, où des attaques ont fait au moins 80 morts début décembre, selon Amnesty International. Dans cette région, certains tentent de renouer les liens entre chrétiens et musulmans. Parmi eux, Fred Williams, pasteur et vidéaste, qui, avec les habitants d'un village peul musulman, porte un projet d'école destinée aux enfants de plusieurs communautés.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261227-dans-le-centre-du-nigeria-le-pari-d-une-%C3%A9cole-pour-rapprocher-chr%C3%A9tiens-et-musulmans",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/f2c8ae00-018c-11f2-b4cc-b345180e84f4/w:1024/p:16x9/AFP-20250228-36YR8UB-v2-MidRes-NigeriaEducationFeature.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T03:18:37Z",
+      "updated_at": "2026-12-27T05:07:08+00:00",
+      "id": 1856
     }
   ]
 }
