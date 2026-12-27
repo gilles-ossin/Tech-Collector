@@ -42838,6 +42838,180 @@
         "tech"
       ],
       "id": 1715
+    },
+    {
+      "title": "Grafana Friends Delhi x GitTogether Delhi Jan 2027 Meetup",
+      "slug": "grafana-friends-delhi-x-gittogether-delhi-jan-2027-meetup",
+      "is_active": false,
+      "description": "DevOps meetup in Delhi, India",
+      "event_date": "2027-01-16",
+      "location": "Delhi",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/grafana-friends-delhi-x-git-together-delhi-jan-2027-meetup-317957198",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Grafana%2520Friends%2520Delhi%2520x%2520GitTogether%2520Delhi%2520Jan%25202027%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Delhi%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "meetup",
+        "devops"
+      ],
+      "id": 1716
+    },
+    {
+      "title": "GitTogether Delhi x Grafana Friends: Jan 2027",
+      "slug": "gittogether-delhi-x-grafana-friends-jan-2027",
+      "is_active": false,
+      "description": "DevOps meetup in India, India",
+      "event_date": "2027-01-16",
+      "location": "India",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/git-together-delhi-x-grafana-friends-jan-2027-317959260",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GitTogether%2520Delhi%2520x%2520Grafana%2520Friends%253A%2520Jan%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:India%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "meetup",
+        "devops"
+      ],
+      "id": 1717
+    },
+    {
+      "title": "Coders League Low-Pressure Social Get-Together",
+      "slug": "coders-league-low-pressure-social-get-together-4",
+      "is_active": false,
+      "description": "Tech meetup in Woodfin, United States",
+      "event_date": "2026-12-31",
+      "location": "Woodfin",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/coders-league-low-pressure-social-get-together-lwwqttyjcqbpc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Coders%2520League%2520Low-Pressure%2520Social%2520Get-Together,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%2520-%2520Jan%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Woodfin%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1718
+    },
+    {
+      "title": "Game Dev Drinks",
+      "slug": "game-dev-drinks-3",
+      "is_active": false,
+      "description": "Game dev meetup in Montreal, Canada",
+      "event_date": "2026-12-31",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-drinks-317794394",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Drinks,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%2520-%2520Jan%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup"
+      ],
+      "id": 1719
+    },
+    {
+      "title": "Red Deer Tech and Code meetup",
+      "slug": "red-deer-tech-and-code-meetup",
+      "is_active": false,
+      "description": "Tech meetup in Red Deer, Canada",
+      "event_date": "2026-12-31",
+      "location": "Red Deer",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/red-deer-tech-and-code-meetup-317935806",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Red%2520Deer%2520Tech%2520and%2520Code%2520meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Red%2520Deer%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1720
+    },
+    {
+      "title": "Weekly Project Meetup",
+      "slug": "weekly-project-meetup-4",
+      "is_active": false,
+      "description": "Game dev meetup in Plano, United States",
+      "event_date": "2027-01-01",
+      "location": "Plano",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/weekly-project-meetup-cwssbtyjcqbpc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Weekly%2520Project%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Plano%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2027-01-01",
+      "q": [
+        "meetup"
+      ],
+      "id": 1721
+    },
+    {
+      "title": "AI Coffee and Conversation",
+      "slug": "ai-coffee-and-conversation-4",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Jackson, United States",
+      "event_date": "2027-01-02",
+      "location": "Jackson",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-coffee-and-conversation-317637896",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Coffee%2520and%2520Conversation,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jackson%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T00:02:19+00:00",
+      "updated_at": "2026-12-27T00:02:19+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1722
     }
   ]
 }
