@@ -43012,6 +43012,185 @@
         "artificial intelligence"
       ],
       "id": 1722
+    },
+    {
+      "title": "Claude Summit Miami · Hackathon 2027",
+      "slug": "claude-summit-miami-hackathon-2027",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon in Miami, United States",
+      "event_date": "2027-02-06",
+      "location": "Miami",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/claude-summit-miami-hackathon-2027-pcqlh4ne",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Claude%2520Summit%2520Miami%2520%25C2%25B7%2520Hackathon%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Miami%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:31:26+00:00",
+      "updated_at": "2026-12-27T06:31:26+00:00",
+      "eventDate": "2027-02-06",
+      "q": [
+        "hackathon",
+        "summit",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1723
+    },
+    {
+      "title": "Building Agentic AI: January Challenge Pre-Challenge Orientation & Student Demos",
+      "slug": "building-agentic-ai-january-challenge-pre-challenge-orientation-student-demos",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-28",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/building-agentic-ai-january-challenge-pre-challenge-orientation-and-student-demos-317921021",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Building%2520Agentic%2520AI%253A%2520January%2520Challenge%2520Pre-Challenge%2520Orientation%2520%2526%2520Student%2520Demos,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252028%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2026-12-28",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1724
+    },
+    {
+      "title": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems",
+      "slug": "mc11-introduction-to-agents-from-llms-to-tool-using-systems-2",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317956252",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MC11%253A%2520Introduction%2520to%2520Agents%253A%2520From%2520LLMs%2520to%2520Tool-Using%2520Systems,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1725
+    },
+    {
+      "title": "January Event",
+      "slug": "january-event",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-11",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/january-event-317717941",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:January%2520Event,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252011%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2027-01-11",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1726
+    },
+    {
+      "title": "Agentic AI Hands-On: Memory, RAG, MCP, and APIs",
+      "slug": "agentic-ai-hands-on-memory-rag-mcp-and-apis",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-02-03",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/agentic-ai-hands-on-memory-rag-mcp-and-ap-is-317652946",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Agentic%2520AI%2520Hands-On%253A%2520Memory%252C%2520RAG%252C%2520MCP%252C%2520and%2520APIs,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2027-02-03",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1727
+    },
+    {
+      "title": "Saturday Workgroup (Virtual)",
+      "slug": "saturday-workgroup-virtual-6",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-02-20",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/saturday-workgroup-virtual-dkgntsykcdbbc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Saturday%2520Workgroup%2520(Virtual),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252020%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2027-02-20",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1728
+    },
+    {
+      "title": "Summer Showcase",
+      "slug": "summer-showcase",
+      "is_active": false,
+      "description": "Tech meetup in Peregian Beach, Australia",
+      "event_date": "2027-01-07",
+      "location": "Peregian Beach",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/summer-showcase-317971970",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Summer%2520Showcase,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Peregian%2520Beach%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-27T06:32:33+00:00",
+      "updated_at": "2026-12-27T06:32:33+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1729
     }
   ]
 }
