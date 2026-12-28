@@ -43312,6 +43312,126 @@
         "tech"
       ],
       "id": 1734
+    },
+    {
+      "title": "MCP en C# : le langage naturel pour votre application",
+      "slug": "mcp-en-c-le-langage-naturel-pour-votre-application-2",
+      "is_active": false,
+      "description": ".NET meetup Online",
+      "event_date": "2027-01-12",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mcp-en-c-le-langage-naturel-pour-votre-application-317980119",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MCP%2520en%2520C%2523%2520%253A%2520le%2520langage%2520naturel%2520pour%2520votre%2520application,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T07:23:15+00:00",
+      "updated_at": "2026-12-28T07:23:15+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup"
+      ],
+      "id": 1735
+    },
+    {
+      "title": "Khoá Học Professional Scrum Master (PSM) - Lớp Online",
+      "slug": "khoa-hoc-professional-scrum-master-psm-lop-online",
+      "is_active": false,
+      "description": "Scrum meetup Online",
+      "event_date": "2027-01-23",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/khoa-hoc-professional-scrum-master-psm-lop-online-317575948",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Kho%25C3%25A1%2520H%25E1%25BB%258Dc%2520Professional%2520Scrum%2520Master%2520(PSM)%2520-%2520L%25E1%25BB%259Bp%2520Online,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252023-24%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T07:23:15+00:00",
+      "updated_at": "2026-12-28T07:23:15+00:00",
+      "eventDate": "2027-01-23",
+      "q": [
+        "meetup"
+      ],
+      "id": 1736
+    },
+    {
+      "title": "FC Game Development and Unity SIG",
+      "slug": "fc-game-development-and-unity-sig-5",
+      "is_active": false,
+      "description": "Game dev meetup Online",
+      "event_date": "2027-04-25",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/fc-game-development-and-unity-sig-ppfgtsykcgbhc",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FC%2520Game%2520Development%2520and%2520Unity%2520SIG,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252025-26%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T07:23:15+00:00",
+      "updated_at": "2026-12-28T07:23:15+00:00",
+      "eventDate": "2027-04-25",
+      "q": [
+        "meetup"
+      ],
+      "id": 1737
+    },
+    {
+      "title": "Khoá Học Professional Agile Leadership - Evidence Based Management (PAL-EBM)",
+      "slug": "khoa-hoc-professional-agile-leadership-evidence-based-management-pal-ebm",
+      "is_active": false,
+      "description": "Agile meetup in Ho Chi Minh City, Vietnam",
+      "event_date": "2027-01-18",
+      "location": "Ho Chi Minh City",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/khoa-hoc-professional-agile-leadership-evidence-based-management-pal-ebm-316760144",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Kho%25C3%25A1%2520H%25E1%25BB%258Dc%2520Professional%2520Agile%2520Leadership%2520-%2520Evidence%2520Based%2520Management%2520(PAL-EBM),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252018%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Ho%2520Chi%2520Minh%2520City%252C%2520Vietnam,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T07:23:15+00:00",
+      "updated_at": "2026-12-28T07:23:15+00:00",
+      "eventDate": "2027-01-18",
+      "q": [
+        "meetup"
+      ],
+      "id": 1738
+    },
+    {
+      "title": "Linux Fundamentals: Explore and Secure a System",
+      "slug": "linux-fundamentals-explore-and-secure-a-system",
+      "is_active": false,
+      "description": "Linux / OS meetup in New Delhi, India",
+      "event_date": "2027-01-21",
+      "location": "New Delhi",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/linux-fundamentals-explore-and-secure-a-system-317982520",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Linux%2520Fundamentals%253A%2520Explore%2520and%2520Secure%2520a%2520System,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252021%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:New%2520Delhi%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T07:23:15+00:00",
+      "updated_at": "2026-12-28T07:23:15+00:00",
+      "eventDate": "2027-01-21",
+      "q": [
+        "meetup"
+      ],
+      "id": 1739
     }
   ]
 }
