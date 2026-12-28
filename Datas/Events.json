@@ -43191,6 +43191,127 @@
         "tech"
       ],
       "id": 1729
+    },
+    {
+      "title": "GameDevTreff @ SAE Bochum",
+      "slug": "gamedevtreff-sae-bochum",
+      "is_active": false,
+      "description": "Game dev meetup in Bochum, Germany",
+      "event_date": "2027-01-12",
+      "location": "Bochum",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-treff-sae-bochum-317375935",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GameDevTreff%2520%2540%2520SAE%2520Bochum,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Bochum%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T00:16:11+00:00",
+      "updated_at": "2026-12-28T00:16:11+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup"
+      ],
+      "id": 1730
+    },
+    {
+      "title": "Excuse To Create",
+      "slug": "excuse-to-create",
+      "is_active": false,
+      "description": "Game dev meetup in Cleveland Heights, United States",
+      "event_date": "2027-01-02",
+      "location": "Cleveland Heights",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/excuse-to-create-316948085",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Excuse%2520To%2520Create,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Cleveland%2520Heights%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T00:16:11+00:00",
+      "updated_at": "2026-12-28T00:16:11+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup"
+      ],
+      "id": 1731
+    },
+    {
+      "title": "In-Person Game Development Meetup",
+      "slug": "in-person-game-development-meetup-4",
+      "is_active": false,
+      "description": "Game dev meetup in Pittsburgh, United States",
+      "event_date": "2027-01-02",
+      "location": "Pittsburgh",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/in-person-game-development-meetup-zftnktykccbdb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:In-Person%2520Game%2520Development%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Pittsburgh%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T00:16:11+00:00",
+      "updated_at": "2026-12-28T00:16:11+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup"
+      ],
+      "id": 1732
+    },
+    {
+      "title": "Chinatown Rust Lunch, Jan 2",
+      "slug": "chinatown-rust-lunch-jan-2",
+      "is_active": false,
+      "description": "Rust meetup in Boston, United States",
+      "event_date": "2027-01-02",
+      "location": "Boston",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/chinatown-rust-lunch-jan-2-317664739",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Chinatown%2520Rust%2520Lunch%252C%2520Jan%25202,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Boston%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T00:16:11+00:00",
+      "updated_at": "2026-12-28T00:16:11+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup"
+      ],
+      "id": 1733
+    },
+    {
+      "title": "Side Project Saturday for Engineers",
+      "slug": "side-project-saturday-for-engineers-4",
+      "is_active": false,
+      "description": "Tech meetup in San Francisco, United States",
+      "event_date": "2027-01-02",
+      "location": "San Francisco",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/side-project-saturday-for-engineers-mhvbcvykccbdb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Side%2520Project%2520Saturday%2520for%2520Engineers,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:San%2520Francisco%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-28T00:16:11+00:00",
+      "updated_at": "2026-12-28T00:16:11+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1734
     }
   ]
 }
