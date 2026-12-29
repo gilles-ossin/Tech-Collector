@@ -59105,6 +59105,550 @@
       "created_at": "2026-12-28T23:00:02Z",
       "updated_at": "2026-12-29T06:39:37+00:00",
       "id": 1891
+    },
+    {
+      "title": "RDC : le gouvernement vise 3 000 sites de connectivité rurale et 100 centres numériques communautaires d’ici 2030",
+      "slug": "rdc-le-gouvernement-vise-3-000-sites-de-connectivite-rurale-et-100-centres-numeriques-communautaires-dici-2030",
+      "is_active": false,
+      "summary": "Le gouvernement de la République démocratique du Congo ambitionne de déployer 3 000 sites de connectivité rurale et 100 centres numériques communautaires d’ici 2030, afin de donner accès aux services de télécommunications à près de 16 millions de Congolais supplémentaires. La Première ministre Judith Suminwa Tuluka a annoncé cet objectif le 22 décembre, à Nkamba, dans le Kongo Central, lors de l’inauguration des premières infrastructures du Fonds de développement du service universel (FDSU). Le ",
+      "content": {
+        "title": "RDC : le gouvernement vise 3 000 sites de connectivité rurale et 100 centres numériques communautaires d’ici 2030",
+        "subtitle": "",
+        "desc": "Le gouvernement de la République démocratique du Congo ambitionne de déployer 3 000 sites de connectivité rurale et 100 centres numériques communautaires d’ici 2030, afin de donner accès aux services de télécommunications à près de 16 millions de Congolais supplémentaires. La Première ministre Judith Suminwa Tuluka a annoncé cet objectif le 22 décembre, à Nkamba, dans le Kongo Central, lors de l’inauguration des premières infrastructures du Fonds de développement du service universel (FDSU). Le programme pilote porte sur 40 sites, et 300 sites supplémentaires sont envisagés en 2027. Une annonce à Nkamba, lors de l’inauguration des premières infrastructures du FDSU Selon We Are Tech Africa (28 décembre 2026), le gouvernement congolais ambitionne de déployer 3 000 sites de connectivité rurale et 100 centres numériques communautaires à l’horizon 2030. L’annonce a été faite le mardi 22 décembre par la Première ministre Judith Suminwa Tuluka, à l’occasion de l’inauguration des premières inf",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/RDC-le-gouvernement-vise-3-000-sites-de-connectivite-rurale-et-100-centres-numeriques-communautaires-d-ici-2030_a2660.html",
+      "q": [
+        "africa",
+        "afrique",
+        "tech",
+        "mobile",
+        "internet",
+        "innovation"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99197518-69456473.jpg?v=1798529348"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T10:25:00Z",
+      "updated_at": "2026-12-29T17:01:55+00:00",
+      "id": 1892
+    },
+    {
+      "title": "Kenya : sept des dix faillites de startups africaines les plus coûteuses depuis 2023 sont kényanes",
+      "slug": "kenya-sept-des-dix-faillites-de-startups-africaines-les-plus-couteuses-depuis-2023-sont-kenyanes",
+      "is_active": false,
+      "summary": "Sept des dix faillites de startups africaines les plus coûteuses depuis 2023 concernent des entreprises kényanes, à commencer par Twiga Foods, qui avait levé 185 millions de dollars, selon Disrupt Africa. Le nombre de fermetures de startups sur le continent est passé de 12 en 2024 à au moins 18 en 2025, et si le Nigeria en compte le plus, c’est le Kenya qui a perdu le plus d’argent. Le média avance plusieurs explications, tout en rappelant que les faillites kényanes sont aussi plus visibles, par",
+      "content": {
+        "title": "Kenya : sept des dix faillites de startups africaines les plus coûteuses depuis 2023 sont kényanes",
+        "subtitle": "",
+        "desc": "Sept des dix faillites de startups africaines les plus coûteuses depuis 2023 concernent des entreprises kényanes, à commencer par Twiga Foods, qui avait levé 185 millions de dollars, selon Disrupt Africa. Le nombre de fermetures de startups sur le continent est passé de 12 en 2024 à au moins 18 en 2025, et si le Nigeria en compte le plus, c’est le Kenya qui a perdu le plus d’argent. Le média avance plusieurs explications, tout en rappelant que les faillites kényanes sont aussi plus visibles, parce qu’elles passent souvent par une procédure formelle d’administration. Twiga Foods en tête d’un classement dominé par Nairobi Selon Disrupt Africa (29 décembre 2026), sept des dix faillites de startups africaines les plus coûteuses depuis 2023 sont kényanes, en tête desquelles Twiga Foods, qui avait levé 185 millions de dollars, et l’entreprise de cuisson propre KOKO Networks. Le média classe ces dix échecs des trois dernières années selon le capital perdu et l’ampleur des retombées. Twiga, fo",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Kenya-sept-des-dix-faillites-de-startups-africaines-les-plus-couteuses-depuis-2023-sont-kenyanes_a2659.html",
+      "q": [
+        "africa",
+        "afrique",
+        "nigeria",
+        "kenya",
+        "ghana",
+        "nairobi",
+        "tech",
+        "startup"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99197517-69456469.jpg?v=1798529280"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T09:40:00Z",
+      "updated_at": "2026-12-29T17:01:55+00:00",
+      "id": 1893
+    },
+    {
+      "title": "Nigeria : MTN obtient l’accord définitif de la NCC pour reprendre les fréquences de MAFAB, pour jusqu’à 754 milliards de nairas",
+      "slug": "nigeria-mtn-obtient-laccord-definitif-de-la-ncc-pour-reprendre-les-frequences-de-mafab-pour-jusqua-754-milliards-de-nairas",
+      "is_active": false,
+      "summary": "La Nigerian Communications Commission (NCC) a donné son accord définitif au transfert à MTN Nigeria des fréquences de MAFAB Communications dans les bandes 2,1 GHz et 3,5 GHz, selon un document réglementaire publié lundi 28 décembre par l’opérateur. MTN Nigeria indique qu’elle versera jusqu’à 754 milliards de nairas (539,55 millions de dollars), avec un premier paiement en 2026 et le solde en 2027. Cinq ans après les premières enchères 5G du pays, l’opération fait passer à l’opérateur historique ",
+      "content": {
+        "title": "Nigeria : MTN obtient l’accord définitif de la NCC pour reprendre les fréquences de MAFAB, pour jusqu’à 754 milliards de nairas",
+        "subtitle": "",
+        "desc": "La Nigerian Communications Commission (NCC) a donné son accord définitif au transfert à MTN Nigeria des fréquences de MAFAB Communications dans les bandes 2,1 GHz et 3,5 GHz, selon un document réglementaire publié lundi 28 décembre par l’opérateur. MTN Nigeria indique qu’elle versera jusqu’à 754 milliards de nairas (539,55 millions de dollars), avec un premier paiement en 2026 et le solde en 2027. Cinq ans après les premières enchères 5G du pays, l’opération fait passer à l’opérateur historique des fréquences que MAFAB n’avait que partiellement déployées. Un accord définitif annoncé par MTN Nigeria le 28 décembre Selon TechCabal (28 décembre 2026), MTN Nigeria a indiqué dans un document réglementaire publié le lundi 28 décembre que la NCC avait accordé son approbation définitive au transfert des fréquences détenues par MAFAB Communications Limited dans les bandes 2,1 GHz et 3,5 GHz. L’opérateur précise qu’il effectuera un paiement initial en 2026, les échéances restantes étant dues en ",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-MTN-obtient-l-accord-definitif-de-la-NCC-pour-reprendre-les-frequences-de-MAFAB-pour-jusqu-a-754-milliards-de_a2658.html",
+      "q": [
+        "nigeria",
+        "lagos"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99197510-69456453.jpg?v=1798529180"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T08:53:00Z",
+      "updated_at": "2026-12-29T17:01:55+00:00",
+      "id": 1894
+    },
+    {
+      "title": "Want to survive AI? Learn these 5 tech skills in 2027",
+      "slug": "want-to-survive-ai-learn-these-5-tech-skills-in-2027",
+      "is_active": false,
+      "summary": "To survive AI, you don’t need to become a programmer, but you do need to understand a few…",
+      "content": {
+        "title": "Want to survive AI? Learn these 5 tech skills in 2027",
+        "subtitle": "",
+        "desc": "To survive AI, you don’t need to become a programmer, but you do need to understand a few…",
+        "sections": []
+      },
+      "author_name": "Ifeoluwa Popoola",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/5-tech-skills-to-survive-ai-in-2027",
+      "q": [
+        "tech",
+        "ai"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/pexels-bertellifotografia-30530402.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T17:00:05Z",
+      "updated_at": "2026-12-29T17:01:59+00:00",
+      "id": 1895
+    },
+    {
+      "title": "The silent backbones: Here are 10 top telecom players of 2026 that you should know",
+      "slug": "the-silent-backbones-here-are-10-top-telecom-players-of-2026-that-you-should-know",
+      "is_active": false,
+      "summary": "The Nigerian telecoms sector made headlines in 2026, with most of the announcements surrounding familiar faces such as…",
+      "content": {
+        "title": "The silent backbones: Here are 10 top telecom players of 2026 that you should know",
+        "subtitle": "",
+        "desc": "The Nigerian telecoms sector made headlines in 2026, with most of the announcements surrounding familiar faces such as…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "editor_pick",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/10-top-telecoms-players-of-2026",
+      "q": [
+        "telecom"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/Jumoke-Akande.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T16:00:00Z",
+      "updated_at": "2026-12-29T17:01:59+00:00",
+      "id": 1896
+    },
+    {
+      "title": "Vodacom demands $1.9bn refund if Court of Appeal upholds return of 15% Safaricom stake",
+      "slug": "vodacom-demands-1-9bn-refund-if-court-of-appeal-upholds-return-of-15-safaricom-stake",
+      "is_active": false,
+      "summary": "Vodacom, through Vodafone Kenya, has told the Kenyan Court of Appeal to compel the government to refund Sh244.5…",
+      "content": {
+        "title": "Vodacom demands $1.9bn refund if Court of Appeal upholds return of 15% Safaricom stake",
+        "subtitle": "",
+        "desc": "Vodacom, through Vodafone Kenya, has told the Kenyan Court of Appeal to compel the government to refund Sh244.5…",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/vodacom-demands-1-9bn-safaricom-refund",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/01/Vodacom.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T10:04:23Z",
+      "updated_at": "2026-12-29T17:01:59+00:00",
+      "id": 1897
+    },
+    {
+      "title": "Côté d’Ivoire : Guelpétchin Ouattara, la sentinelle étoilée du cyberespace décoré dans l’Ordre du Mérite des Postes et Télécoms",
+      "slug": "cote-divoire-guelpetchin-ouattara-la-sentinelle-etoilee-du-cyberespace-decore-dans-lordre-du-merite-des-postes-et-telecoms",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Le général de Brigade Guelpétchin Ouattara termine l’année 2026 en triomphe. Le ministre de la Transition numérique et de l’Innovation Technologique, Djibril Ouattara l’ui a officiellement remis les insignes de Commandeur et membres du Conseil de l’Ordre du Mérite des Postes et Télécommunication, ce 29 décembre 2026. Le cyber-officier reçoit cette […]",
+      "content": {
+        "title": "Côté d’Ivoire : Guelpétchin Ouattara, la sentinelle étoilée du cyberespace décoré dans l’Ordre du Mérite des Postes et Télécoms",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Le général de Brigade Guelpétchin Ouattara termine l’année 2026 en triomphe. Le ministre de la Transition numérique et de l’Innovation Technologique, Djibril Ouattara l’ui a officiellement remis les insignes de Commandeur et membres du Conseil de l’Ordre du Mérite des Postes et Télécommunication, ce 29 décembre 2026. Le cyber-officier reçoit cette […]",
+        "sections": []
+      },
+      "author_name": "Jean Materne Zambo",
+      "author_username": null,
+      "tags": [
+        "Côte d’Ivoire",
+        "Cybersécurité",
+        "Dernières publications",
+        "Logiciels",
+        "Portrait de la semaine",
+        "SLIDEHOME",
+        "Technologies",
+        "ANSSI",
+        "Cybercriminalité",
+        "cybersécurité",
+        "DITT",
+        "Guelpétchin Ouattara",
+        "Interpol",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/cote-divoire-guelpetchin-ouattara-la-sentinelle-etoilee-du-cyberespace-decore-dans-lordre-du-merite-des-postes-et-telecoms",
+      "q": [
+        "africa",
+        "digital",
+        "innovation"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/FB_IMG_1798548800106-scaled.jpg?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T14:05:20Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1898
+    },
+    {
+      "title": "Paris sportifs – « Je n’encourage pas » : Francis Ngannou répond aux critiques sur son rôle d’ambassadeur et plaide pour l’éducation financière",
+      "slug": "paris-sportifs-je-nencourage-pas-francis-ngannou-repond-aux-critiques-sur-son-role-dambassadeur-et-plaide-pour-leducation-financiere",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Inspirer la jeunesse tout en assumant ses choix. C’est sur le terrain de la responsabilité individuelle que Francis Ngannou a défendu sa position sur les paris sportifs en ligne lors de son intervention au Salon de la Finance Numérique (SAFINUM 2026), le 27 novembre 2026 au Palais des Congrès de Yaoundé. […]",
+      "content": {
+        "title": "Paris sportifs – « Je n’encourage pas » : Francis Ngannou répond aux critiques sur son rôle d’ambassadeur et plaide pour l’éducation financière",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Inspirer la jeunesse tout en assumant ses choix. C’est sur le terrain de la responsabilité individuelle que Francis Ngannou a défendu sa position sur les paris sportifs en ligne lors de son intervention au Salon de la Finance Numérique (SAFINUM 2026), le 27 novembre 2026 au Palais des Congrès de Yaoundé. […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "Articles recommandés",
+        "Cameroun",
+        "Dernières publications",
+        "FinTech",
+        "Interview",
+        "SLIDEHOME",
+        "Tech Event",
+        "Francis Ngannou",
+        "paris sportifs",
+        "SAFINUM",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/paris-sportifs-je-nencourage-pas-francis-ngannou-repond-aux-critiques-sur-son-role-dambassadeur-et-insiste-sur-la-maitrise-du-risque",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/Francis-Ngannou.jpg?fit=696%2C392&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T12:59:03Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1899
+    },
+    {
+      "title": "Nigéria : 15 opérateurs réunis pour soutenir la migration des données de paiement imposée par la CBN",
+      "slug": "nigeria-15-operateurs-reunis-pour-soutenir-la-migration-des-donnees-de-paiement-imposee-par-la-cbn",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa ] – La migration des données de paiement ne connaîtra aucune prorogation de date. La directrice du département de supervision des systèmes de paiement de la CBN, Dr. Rakiya Opemi Yusuf, a rappelé que la date du 1er janvier 2026 reste « irréversible », conformément à la Circulaire de la Banque centrale […]",
+      "content": {
+        "title": "Nigéria : 15 opérateurs réunis pour soutenir la migration des données de paiement imposée par la CBN",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa ] – La migration des données de paiement ne connaîtra aucune prorogation de date. La directrice du département de supervision des systèmes de paiement de la CBN, Dr. Rakiya Opemi Yusuf, a rappelé que la date du 1er janvier 2026 reste « irréversible », conformément à la Circulaire de la Banque centrale […]",
+        "sections": []
+      },
+      "author_name": "Jean Materne Zambo",
+      "author_username": null,
+      "tags": [
+        "Dernières publications",
+        "FAI",
+        "Gestion publique",
+        "Nigeria",
+        "Opérateurs",
+        "Opportunités",
+        "SLIDEHOME",
+        "Technologies",
+        "Télécommunications",
+        "CBN",
+        "données",
+        "Equinix",
+        "MTN Cloud",
+        "Rack Centre",
+        "Rakiya Opemi Yusuf",
+        "transition numérique",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/nigeria-15-operateurs-reunis-pour-soutenir-la-migration-des-donnees-de-paiement-imposee-par-la-cbn",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/data-centre-power-room.jpeg?fit=696%2C465&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T11:00:45Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1900
+    },
+    {
+      "title": "Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 %",
+      "slug": "cameroun-en-2027-les-paiements-electroniques-encourages-et-les-achats-en-especes-des-100-000-fcfa-taxes-a-1",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – À compter de 2027, les paiements en espèces d’un montant égal ou supérieur à 100 000 FCFA, effectués pour l’achat de biens ou de prestations de services, seront soumis à un droit de timbre de 1 % du montant payé. Cette mesure, inscrite dans la loi de finances promulguée le 24 […]",
+      "content": {
+        "title": "Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 %",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – À compter de 2027, les paiements en espèces d’un montant égal ou supérieur à 100 000 FCFA, effectués pour l’achat de biens ou de prestations de services, seront soumis à un droit de timbre de 1 % du montant payé. Cette mesure, inscrite dans la loi de finances promulguée le 24 […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "Cameroun",
+        "Dernières publications",
+        "E-gouvernance",
+        "Gestion publique",
+        "SLIDEHOME",
+        "E-Gov",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/cameroun-en-2027-les-paiements-electroniques-encourages-et-les-achats-en-especes-des-100-000-fcfa-taxes-a-1",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2015/05/telephone-mobile.jpg?fit=682%2C300&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T10:58:43Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1901
+    },
+    {
+      "title": "Cameroun – Internet et téléphonie mobile : la taxe sur le chiffre d’affaires des opérateurs passe de 2 % à 3,5 % en 2027",
+      "slug": "cameroun-internet-et-telephonie-mobile-la-taxe-sur-le-chiffre-daffaires-des-operateurs-passe-de-2-a-3-5-en-2027",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Au Cameroun, les entreprises de communication, de téléphonie mobile et de services Internet devront désormais s’acquitter d’un droit d’accise de 3,5 % de leur chiffre d’affaires hors taxes, contre 2 % en 2026. Cette hausse, inscrite dans la loi de finances pour l’exercice 2027 promulguée le 24 décembre 2026 par le […]",
+      "content": {
+        "title": "Cameroun – Internet et téléphonie mobile : la taxe sur le chiffre d’affaires des opérateurs passe de 2 % à 3,5 % en 2027",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Au Cameroun, les entreprises de communication, de téléphonie mobile et de services Internet devront désormais s’acquitter d’un droit d’accise de 3,5 % de leur chiffre d’affaires hors taxes, contre 2 % en 2026. Cette hausse, inscrite dans la loi de finances pour l’exercice 2027 promulguée le 24 décembre 2026 par le […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "AFRIQUE CENTRALE",
+        "Cameroun",
+        "Gestion publique",
+        "Opérateurs",
+        "SLIDEHOME",
+        "Droit d’accises",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/cameroun-internet-et-telephonie-mobile-la-taxe-sur-le-chiffre-daffaires-des-operateurs-passe-de-2-a-35-en-2027",
+      "q": [
+        "africa",
+        "digital",
+        "mobile",
+        "internet"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2025/12/minpostel.jpg?fit=696%2C517&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T10:05:14Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1902
+    },
+    {
+      "title": "Sénégal : une offre de 24 Go à 3 000 FCFA vaut à Sonatel une sanction de 3,77 milliards de F.CFA",
+      "slug": "senegal-une-offre-de-24-go-a-3-000-fcfa-vaut-a-sonatel-une-sanction-de-3-77-milliards-de-f-cfa",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – Au Sénégal, l’Autorité de régulation des télécommunications et des postes (ARTP) a infligé à Sonatel une sanction de 3,77 milliards de FCFA pour avoir commercialisé, sans son accord préalable, une offre promotionnelle de 24 Go d’Internet mobile à 3 000 FCFA. Dans un communiqué du 27 décembre 2026, l’opérateur, qui estime […]",
+      "content": {
+        "title": "Sénégal : une offre de 24 Go à 3 000 FCFA vaut à Sonatel une sanction de 3,77 milliards de F.CFA",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – Au Sénégal, l’Autorité de régulation des télécommunications et des postes (ARTP) a infligé à Sonatel une sanction de 3,77 milliards de FCFA pour avoir commercialisé, sans son accord préalable, une offre promotionnelle de 24 Go d’Internet mobile à 3 000 FCFA. Dans un communiqué du 27 décembre 2026, l’opérateur, qui estime […]",
+        "sections": []
+      },
+      "author_name": "Beaugas Orain DJOYUM",
+      "author_username": null,
+      "tags": [
+        "Articles recommandés",
+        "Cameroun",
+        "Dernières publications",
+        "Régulation",
+        "Sénégal",
+        "SLIDEHOME",
+        "ARTP",
+        "Brelotte Ba",
+        "Cheikh Tidiane Sarr",
+        "Hannafi Cissé",
+        "Sonatel",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/senegal-une-offre-de-24-go-a-3-000-fcfa-vaut-a-sonatel-une-sanction-de-377-milliards-de-f-cfa",
+      "q": [
+        "africa",
+        "digital",
+        "mobile",
+        "internet"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2026/12/DG-Sonatel-et-DG-ARTP-Senegal-SArr.png?fit=696%2C464&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T09:20:13Z",
+      "updated_at": "2026-12-29T17:02:02+00:00",
+      "id": 1903
+    },
+    {
+      "title": "Un accident d'avion fait quatre morts et une blessée au sud du Nigeria",
+      "slug": "un-accident-d-avion-fait-quatre-morts-et-une-blessee-au-sud-du-nigeria",
+      "is_active": false,
+      "summary": "Un avion s'est écrasé alors qu'il s'apprêtait à atterrir dans un aéroport du sud-est du Nigeria, faisant quatre morts et un blessé, ont indiqué mardi des responsables de l'aviation.",
+      "content": {
+        "title": "Un accident d'avion fait quatre morts et une blessée au sud du Nigeria",
+        "subtitle": "",
+        "desc": "Un avion s'est écrasé alors qu'il s'apprêtait à atterrir dans un aéroport du sud-est du Nigeria, faisant quatre morts et un blessé, ont indiqué mardi des responsables de l'aviation.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/29/un-accident-davion-fait-quatre-morts-et-une-blessee-au-sud-du-nigeria",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/19/07/640x360_cmsv2_3650cceb-9d27-55e8-b75e-4d9d2c7d8a91-10051907.jpg?1798555840"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T15:10:04Z",
+      "updated_at": "2026-12-29T17:02:03+00:00",
+      "id": 1904
+    },
+    {
+      "title": "CAN 2027 : Motsepe veut s’assurer que les trois pays hôtes seront prêts",
+      "slug": "can-2027-motsepe-veut-sassurer-que-les-trois-pays-hotes-seront-prets",
+      "is_active": false,
+      "summary": "À moins de six mois du coup d’envoi de la Coupe d’Afrique des nations 2027, les préparatifs se poursuivent au Kenya, en Tanzanie et en Ouganda. Le président de la Confédération africaine de football (CAF), Patrice Motsepe, prévoit de conduire une nouvelle mission d’inspection dans les trois pays.",
+      "content": {
+        "title": "CAN 2027 : Motsepe veut s’assurer que les trois pays hôtes seront prêts",
+        "subtitle": "",
+        "desc": "À moins de six mois du coup d’envoi de la Coupe d’Afrique des nations 2027, les préparatifs se poursuivent au Kenya, en Tanzanie et en Ouganda. Le président de la Confédération africaine de football (CAF), Patrice Motsepe, prévoit de conduire une nouvelle mission d’inspection dans les trois pays.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Ali Bamba)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/29/an-2027-motsepe-veut-sassurer-que-les-trois-pays-hotes-seront-prets",
+      "q": [
+        "afrique",
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/12/60/640x360_cmsv2_3619f7a7-22a1-5f1a-81ba-20054ba5bcd3-10051260.jpg?1798525508"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T13:51:45Z",
+      "updated_at": "2026-12-29T17:02:03+00:00",
+      "id": 1905
+    },
+    {
+      "title": "Le carnaval de Calabar transforme les rues nigérianes en la plus grande fête d'Afrique",
+      "slug": "le-carnaval-de-calabar-transforme-les-rues-nigerianes-en-la-plus-grande-fete-d-afrique",
+      "is_active": false,
+      "summary": "Des danseurs en costumes éclatants ont envahi Calabar pour le carnaval de Calabar, célébrant la musique, la danse et la culture lors de la plus grande fête de rue d'Afrique.",
+      "content": {
+        "title": "Le carnaval de Calabar transforme les rues nigérianes en la plus grande fête d'Afrique",
+        "subtitle": "",
+        "desc": "Des danseurs en costumes éclatants ont envahi Calabar pour le carnaval de Calabar, célébrant la musique, la danse et la culture lors de la plus grande fête de rue d'Afrique.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Frederique Mauduit)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/29/le-carnaval-de-calabar-transforme-les-rues-nigerianes-en-la-plus-grande-fete-dafrique",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/13/31/640x360_cmsv2_5e1b952f-4a44-5fc2-9ffe-8c86666ed910-10051331.jpg?1798528934"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T10:18:43Z",
+      "updated_at": "2026-12-29T17:02:03+00:00",
+      "id": 1906
+    },
+    {
+      "title": "Kenya: un artiste peint durant 254 heures d’affilée pour briser un record du «Guinness Book»",
+      "slug": "kenya-un-artiste-peint-durant-254-heures-daffilee-pour-briser-un-record-du-guinness-book",
+      "is_active": false,
+      "summary": "C’est un marathon non pas de course à pied mais artistique que vient d’achever un artiste kényan. Âgé de 30 ans, Alfred Mwatika a peint pendant plus de 250 heures d’affilée. Ce dernier a largement dépassé le record homologué par le Guinness Book, établi en 2025 par un Nigérian (un peu plus de 200 heures). Dans la nuit du 28 au 29 décembre, il a atteint son objectif : 254 heures, un nombre correspondant à l’indicatif téléphonique de son pays.",
+      "content": {
+        "title": "Kenya: un artiste peint durant 254 heures d’affilée pour briser un record du «Guinness Book»",
+        "subtitle": "",
+        "desc": "C’est un marathon non pas de course à pied mais artistique que vient d’achever un artiste kényan. Âgé de 30 ans, Alfred Mwatika a peint pendant plus de 250 heures d’affilée. Ce dernier a largement dépassé le record homologué par le Guinness Book, établi en 2025 par un Nigérian (un peu plus de 200 heures). Dans la nuit du 28 au 29 décembre, il a atteint son objectif : 254 heures, un nombre correspondant à l’indicatif téléphonique de son pays.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261229-kenya-un-artiste-peint-durant-254-heures-d-affil%C3%A9e-pour-briser-un-record-du-guinness-book",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/c12df1da-035c-11f2-b0e0-b345180e84f4/w:1024/p:16x9/WhatsApp-Image-2026-12-29-at-08-31-42.jpeg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T11:35:42Z",
+      "updated_at": "2026-12-29T17:02:03+00:00",
+      "id": 1907
     }
   ]
 }
