@@ -43710,6 +43710,84 @@
         "tech"
       ],
       "id": 1750
+    },
+    {
+      "title": "KCD Cairo 2027",
+      "slug": "kcd-cairo-2027",
+      "is_active": false,
+      "description": "Tech conference in Cairo, Egypt",
+      "event_date": "2027-04-16",
+      "location": "Cairo",
+      "type": "Conférence",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/kcd-cairo-2027-bnnni-dd",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:KCD%2520Cairo%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252016%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Cairo%252C%2520Egypt,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T18:18:00+00:00",
+      "updated_at": "2026-12-29T18:18:00+00:00",
+      "eventDate": "2027-04-16",
+      "q": [
+        "conference",
+        "egypt",
+        "cairo",
+        "tech"
+      ],
+      "id": 1751
+    },
+    {
+      "title": "AWS Community Day Egypt 2027",
+      "slug": "aws-community-day-egypt-2027",
+      "is_active": false,
+      "description": "Tech conference in Giza, Egypt",
+      "event_date": "2027-04-17",
+      "location": "Giza",
+      "type": "Conférence",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-community-day-egypt-2027-oujk-k-w",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520Community%2520Day%2520Egypt%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252017%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Giza%252C%2520Egypt,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T18:18:00+00:00",
+      "updated_at": "2026-12-29T18:18:00+00:00",
+      "eventDate": "2027-04-17",
+      "q": [
+        "conference",
+        "egypt",
+        "tech"
+      ],
+      "id": 1752
+    },
+    {
+      "title": "Hackathon Hussar Academy Brest",
+      "slug": "hackathon-hussar-academy-brest",
+      "is_active": false,
+      "description": "Tech hackathon in Brest, France",
+      "event_date": "2027-01-28",
+      "location": "Brest",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/hackathon-hussar-academy-brest-ug9v0-g4",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Hackathon%2520Hussar%2520Academy%2520Brest,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252028-29%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Brest%252C%2520France,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T18:18:41+00:00",
+      "updated_at": "2026-12-29T18:18:41+00:00",
+      "eventDate": "2027-01-28",
+      "q": [
+        "hackathon",
+        "tech"
+      ],
+      "id": 1753
     }
   ]
 }
