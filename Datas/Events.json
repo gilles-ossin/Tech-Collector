@@ -43432,6 +43432,284 @@
         "meetup"
       ],
       "id": 1739
+    },
+    {
+      "title": "AWS Community Year-End Meetup 2026",
+      "slug": "aws-community-year-end-meetup-2026",
+      "is_active": false,
+      "description": "AWS meetup in Addis Ababa, Ethiopia",
+      "event_date": "2026-12-30",
+      "location": "Addis Ababa",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-community-year-end-meetup-2026-317988431",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520Community%2520Year-End%2520Meetup%25202026%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252030%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Addis%2520Ababa%252C%2520Ethiopia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2026-12-30",
+      "q": [
+        "meetup",
+        "ethiopia",
+        "addis ababa"
+      ],
+      "id": 1740
+    },
+    {
+      "title": "ChennaiGLUG Ambattur",
+      "slug": "chennaiglug-ambattur",
+      "is_active": false,
+      "description": "Tech meetup in Chennai, India",
+      "event_date": "2027-01-03",
+      "location": "Chennai",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/chennai-glug-ambattur-317994138",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:ChennaiGLUG%2520Ambattur,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Chennai%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1741
+    },
+    {
+      "title": "Volunteer for a Free Medical Camps 2027",
+      "slug": "volunteer-for-a-free-medical-camps-2027",
+      "is_active": false,
+      "description": "Tech meetup in Hyderabad, India",
+      "event_date": "2027-01-03",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/volunteer-for-a-free-medical-camps-2027-316557044",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Volunteer%2520for%2520a%2520Free%2520Medical%2520Camps%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1742
+    },
+    {
+      "title": "Saigon Digital Social: Networking Night",
+      "slug": "saigon-digital-social-networking-night",
+      "is_active": false,
+      "description": "Tech meetup in Thanh phố Hồ Chi Minh, Vietnam",
+      "event_date": "2027-01-05",
+      "location": "Thanh phố Hồ Chi Minh",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/saigon-digital-social-networking-night-317985975",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Saigon%2520Digital%2520Social%253A%2520Networking%2520Night,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Thanh%2520ph%25E1%25BB%2591%2520H%25E1%25BB%2593%2520Chi%2520Minh%252C%2520Vietnam,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech",
+        "digital"
+      ],
+      "id": 1743
+    },
+    {
+      "title": "Yapay Zeka Uygulamaları ve Sahadan Tecrübeler",
+      "slug": "yapay-zeka-uygulamalar-ve-sahadan-tecrubeler",
+      "is_active": false,
+      "description": "Tech meetup in Kagithane, Türkiye",
+      "event_date": "2027-01-07",
+      "location": "Kagithane",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/yapay-zeka-uygulamalari-ve-sahadan-tecruebeler-317986936",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Yapay%2520Zeka%2520Uygulamalar%25C4%25B1%2520ve%2520Sahadan%2520Tecr%25C3%25BCbeler,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Kagithane%252C%2520T%25C3%25BCrkiye,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1744
+    },
+    {
+      "title": "ILUGC Monthly Meet",
+      "slug": "ilugc-monthly-meet-2",
+      "is_active": false,
+      "description": "Tech meetup in Chennai, India",
+      "event_date": "2027-01-09",
+      "location": "Chennai",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ilugc-monthly-meet-317994189",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:ILUGC%2520Monthly%2520Meet,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Chennai%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-09",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1745
+    },
+    {
+      "title": "How to Pitch to Investors and Get the Deal in a COVID-19 World",
+      "slug": "how-to-pitch-to-investors-and-get-the-deal-in-a-covid-19-world-4",
+      "is_active": false,
+      "description": "Tech meetup in Palo Alto, United States",
+      "event_date": "2026-12-31",
+      "location": "Palo Alto",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-pitch-to-investors-and-get-the-deal-in-a-covid-19-world-317952580",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520Pitch%2520to%2520Investors%2520and%2520Get%2520the%2520Deal%2520in%2520a%2520COVID-19%2520World,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Palo%2520Alto%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "pitch",
+        "tech"
+      ],
+      "id": 1746
+    },
+    {
+      "title": "Work and Chill",
+      "slug": "work-and-chill-4",
+      "is_active": false,
+      "description": "Tech meetup in Denver, United States",
+      "event_date": "2027-01-02",
+      "location": "Denver",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/work-and-chill-317812292",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Work%2520and%2520Chill,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Denver%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1747
+    },
+    {
+      "title": "Game Dev Co-Working",
+      "slug": "game-dev-co-working-4",
+      "is_active": false,
+      "description": "Game dev meetup in Montreal, Canada",
+      "event_date": "2027-01-02",
+      "location": "Montreal",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-co-working-317810577",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Co-Working,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Montreal%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup"
+      ],
+      "id": 1748
+    },
+    {
+      "title": "Seattle Blender User Group",
+      "slug": "seattle-blender-user-group",
+      "is_active": false,
+      "description": "Tech meetup in Seattle, United States",
+      "event_date": "2027-01-02",
+      "location": "Seattle",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/seattle-blender-user-group-317702958",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Seattle%2520Blender%2520User%2520Group,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Seattle%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1749
+    },
+    {
+      "title": "FREE! Pitch Practice: How to Pitch to Investors and Get the Deal",
+      "slug": "free-pitch-practice-how-to-pitch-to-investors-and-get-the-deal-4",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2026-12-31",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/free-pitch-practice-how-to-pitch-to-investors-and-get-the-deal-317784866",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FREE!%2520%2520Pitch%2520Practice%253A%2520How%2520to%2520Pitch%2520to%2520Investors%2520and%2520Get%2520the%2520Deal,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T07:40:28+00:00",
+      "updated_at": "2026-12-29T07:40:28+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "pitch",
+        "tech"
+      ],
+      "id": 1750
     }
   ]
 }
