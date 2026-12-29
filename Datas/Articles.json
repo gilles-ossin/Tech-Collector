@@ -59649,6 +59649,94 @@
       "created_at": "2026-12-29T11:35:42Z",
       "updated_at": "2026-12-29T17:02:03+00:00",
       "id": 1907
+    },
+    {
+      "title": "Le carnaval de Calabar célèbre la culture nigériane",
+      "slug": "le-carnaval-de-calabar-celebre-la-culture-nigeriane",
+      "is_active": false,
+      "summary": "Des milliers de danseurs et de spectateurs ont investi, lundi, les rues de Calabar, dans le sud du Nigeria, à l’occasion du grand défilé du carnaval annuel. Placée sous le thème « Repenser notre destin collectif », l'édition 2026 célèbre le patrimoine culturel et l’unité nationale.",
+      "content": {
+        "title": "Le carnaval de Calabar célèbre la culture nigériane",
+        "subtitle": "",
+        "desc": "Des milliers de danseurs et de spectateurs ont investi, lundi, les rues de Calabar, dans le sud du Nigeria, à l’occasion du grand défilé du carnaval annuel. Placée sous le thème « Repenser notre destin collectif », l'édition 2026 célèbre le patrimoine culturel et l’unité nationale.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/29/le-carnaval-de-calabar-celebre-la-culture-nigeriane",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/13/66/640x360_cmsv2_a3595979-0b06-574e-bb24-91de6103fadd-10051366.jpg?1798548413"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T18:14:45Z",
+      "updated_at": "2026-12-29T23:18:57+00:00",
+      "id": 1908
+    },
+    {
+      "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+      "slug": "cameroun-douze-militaires-tues-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays",
+      "is_active": false,
+      "summary": "Douze militaires camerounais sont morts samedi dernier dans une attaque attribuée à l'un des groupes issus de Boko Haram, l’État islamique en Afrique de l’Ouest, l'Iswap. L’annonce a été faite ce mardi 29 décembre dans un communiqué du ministère de la Défense. Il s’agit de soldats engagés au sein de la force mixte de la commission du bassin du lac Tchad, constituée des troupes du Nigeria, du Tchad et du Cameroun.",
+      "content": {
+        "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+        "subtitle": "",
+        "desc": "Douze militaires camerounais sont morts samedi dernier dans une attaque attribuée à l'un des groupes issus de Boko Haram, l’État islamique en Afrique de l’Ouest, l'Iswap. L’annonce a été faite ce mardi 29 décembre dans un communiqué du ministère de la Défense. Il s’agit de soldats engagés au sein de la force mixte de la commission du bassin du lac Tchad, constituée des troupes du Nigeria, du Tchad et du Cameroun.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays",
+      "q": [
+        "afrique",
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/8301aadc-03b1-11f2-b94d-dda51d11c6f2/w:1024/p:16x9/carte-cameroun-toumboum-ali.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T18:04:39Z",
+      "updated_at": "2026-12-29T23:18:57+00:00",
+      "id": 1909
+    },
+    {
+      "title": "Nigeria: 41 morts dans l'accident d'un camion surchargé dans l'État de Niger",
+      "slug": "nigeria-41-morts-dans-l-accident-d-un-camion-surcharge-dans-l-etat-de-niger",
+      "is_active": false,
+      "summary": "Au Nigeria, 41 personnes sont mortes et 71 autres ont été blessées dans un accident de la route survenu lundi 28 décembre au matin dans l'État de Niger, dans le centre du pays. Ces voyageurs, partis de l'État de Katsina, se rendaient à Lagos. Une enquête a été ouverte pour déterminer les causes exactes de l'accident, mais les premiers éléments établissent déjà que le véhicule était inadapté au transport de personnes et surchargé.",
+      "content": {
+        "title": "Nigeria: 41 morts dans l'accident d'un camion surchargé dans l'État de Niger",
+        "subtitle": "",
+        "desc": "Au Nigeria, 41 personnes sont mortes et 71 autres ont été blessées dans un accident de la route survenu lundi 28 décembre au matin dans l'État de Niger, dans le centre du pays. Ces voyageurs, partis de l'État de Katsina, se rendaient à Lagos. Une enquête a été ouverte pour déterminer les causes exactes de l'accident, mais les premiers éléments établissent déjà que le véhicule était inadapté au transport de personnes et surchargé.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261229-nigeria-41-morts-dans-l-accident-d-un-camion-surcharg%C3%A9-dans-l-%C3%A9tat-de-niger",
+      "q": [
+        "nigeria",
+        "lagos"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/6830528c-6e92-11ef-b060-005056bfb2b6/w:1024/p:16x9/000_33CJ7NH.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-29T22:31:50Z",
+      "updated_at": "2026-12-29T23:18:57+00:00",
+      "id": 1910
     }
   ]
 }
