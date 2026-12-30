@@ -43788,6 +43788,329 @@
         "tech"
       ],
       "id": 1753
+    },
+    {
+      "title": "UX Vienna Evening Meetup",
+      "slug": "ux-vienna-evening-meetup",
+      "is_active": false,
+      "description": "UI / UX meetup in Vienna, Austria",
+      "event_date": "2027-01-12",
+      "location": "Vienna",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ux-vienna-evening-meetup-317655680",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:UX%2520Vienna%2520Evening%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Vienna%252C%2520Austria,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup"
+      ],
+      "id": 1754
+    },
+    {
+      "title": "[Chtitedev] En non mixité : Féminisme n'est pas un gros mot. Engagez-vous !",
+      "slug": "chtitedev-en-non-mixite-feminisme-n-est-pas-un-gros-mot-engagez-vous",
+      "is_active": false,
+      "description": "Tech meetup in Lille, France",
+      "event_date": "2027-01-12",
+      "location": "Lille",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/chtitedev-en-non-mixite-feminisme-n-est-pas-un-gros-mot-engagez-vous-317473832",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BChtitedev%255D%2520En%2520non%2520mixit%25C3%25A9%2520%253A%2520F%25C3%25A9minisme%2520n'est%2520pas%2520un%2520gros%2520mot.%2520Engagez-vous%2520!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Lille%252C%2520France,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1755
+    },
+    {
+      "title": "Code For Münster Hacknight",
+      "slug": "code-for-munster-hacknight-2",
+      "is_active": false,
+      "description": "Tech meetup in Munster, Germany",
+      "event_date": "2027-01-12",
+      "location": "Munster",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-for-muenster-hacknight-tbmxxtykccbqb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520For%2520M%25C3%25BCnster%2520Hacknight,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252012%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Munster%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-12",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1756
+    },
+    {
+      "title": "Code and Tea at Panera",
+      "slug": "code-and-tea-at-panera-4",
+      "is_active": false,
+      "description": "Vue meetup in Indianapolis, United States",
+      "event_date": "2027-01-03",
+      "location": "Indianapolis",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-tea-at-panera-ptflxtykccbfb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Tea%2520at%2520Panera,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203-4%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Indianapolis%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup"
+      ],
+      "id": 1757
+    },
+    {
+      "title": "MTP - New Years Hangout",
+      "slug": "mtp-new-years-hangout",
+      "is_active": false,
+      "description": "Tech meetup in Hadley, United States",
+      "event_date": "2027-01-03",
+      "location": "Hadley",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mtp-new-years-hangout-317921211",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MTP%2520-%2520New%2520Years%2520Hangout,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203-4%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hadley%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1758
+    },
+    {
+      "title": "GameDev Coworking",
+      "slug": "gamedev-coworking-4",
+      "is_active": false,
+      "description": "Tech meetup in Cary, United States",
+      "event_date": "2027-01-04",
+      "location": "Cary",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-coworking-jbhzbvykccbgb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GameDev%2520Coworking,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25204-5%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Cary%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-04",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1759
+    },
+    {
+      "title": "Code and Coffee [Pour Mikes]",
+      "slug": "code-and-coffee-pour-mikes-4",
+      "is_active": false,
+      "description": "Tech meetup in St. Johns, United States",
+      "event_date": "2027-01-04",
+      "location": "St. Johns",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-pour-mikes-317834280",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee%2520%255BPour%2520Mikes%255D,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Johns%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-04",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1760
+    },
+    {
+      "title": "Accessibility in the AI Age:The Robots Are Also Blind by Nick Daniel w/ En Dash",
+      "slug": "accessibility-in-the-ai-age-the-robots-are-also-blind-by-nick-daniel-w-en-dash",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Richmond, United States",
+      "event_date": "2027-01-05",
+      "location": "Richmond",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/accessibility-in-the-ai-age-the-robots-are-also-blind-by-nick-daniel-w-en-dash-317269839",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Accessibility%2520in%2520the%2520AI%2520Age%253AThe%2520Robots%2520Are%2520Also%2520Blind%2520by%2520Nick%2520Daniel%2520w%252F%2520En%2520Dash,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Richmond%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1761
+    },
+    {
+      "title": "Open Hax",
+      "slug": "open-hax-5",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2027-01-05",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/open-hax-llklbtykccbhb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Open%2520Hax,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1762
+    },
+    {
+      "title": "Game Dev Coworking",
+      "slug": "game-dev-coworking-5",
+      "is_active": false,
+      "description": "Game dev meetup in Oakland, United States",
+      "event_date": "2027-01-05",
+      "location": "Oakland",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-coworking-qdvfktykccbhb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Coworking,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Oakland%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup"
+      ],
+      "id": 1763
+    },
+    {
+      "title": "MC12: Multi-Agent Systems with LangChain: One RAG Tool, One SQL Tool",
+      "slug": "mc12-multi-agent-systems-with-langchain-one-rag-tool-one-sql-tool",
+      "is_active": false,
+      "description": "SQL meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/mc-12-multi-agent-systems-with-lang-chain-one-rag-tool-one-sql-tool-317956252",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:MC12%253A%2520Multi-Agent%2520Systems%2520with%2520LangChain%253A%2520One%2520RAG%2520Tool%252C%2520One%2520SQL%2520Tool,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup"
+      ],
+      "id": 1764
+    },
+    {
+      "title": "Join Biggest Tech Community | Developers, Founders & Mentors",
+      "slug": "join-biggest-tech-community-developers-founders-mentors-4",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/join-biggest-tech-community-developers-founders-and-mentors-317995638",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Join%2520Biggest%2520Tech%2520Community%2520%257C%2520Developers%252C%2520Founders%2520%2526%2520Mentors,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1765
+    },
+    {
+      "title": "FREE 3-Hour GenAI Training",
+      "slug": "free-3-hour-genai-training",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/free-3-hour-gen-ai-training-317998562",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FREE%25203-Hour%2520GenAI%2520Training,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T01:35:51+00:00",
+      "updated_at": "2026-12-30T01:35:51+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "training",
+        "tech"
+      ],
+      "id": 1766
     }
   ]
 }
