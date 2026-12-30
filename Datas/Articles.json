@@ -59737,6 +59737,35 @@
       "created_at": "2026-12-29T22:31:50Z",
       "updated_at": "2026-12-29T23:18:57+00:00",
       "id": 1910
+    },
+    {
+      "title": "Maurice salue le choix du Kenya pour le prochain sommet du Commonwealth, plutôt que les Maldives",
+      "slug": "maurice-salue-le-choix-du-kenya-pour-le-prochain-sommet-du-commonwealth-plutot-que-les-maldives",
+      "is_active": false,
+      "summary": "Le Kenya accueillera le prochain sommet des chefs de gouvernement du Commonwealth, en 2028. La candidature des Maldives n'a finalement pas été retenue, une décision accueillie comme une victoire diplomatique à Port-Louis, qui s'y était fortement opposé. Le gouvernement mauricien s'en est officiellement réjoui mardi 29 décembre, estimant que l'issue de ce dossier conforte sa position sur la souveraineté de l'archipel des Chagos. Un nouvel épisode dans les tensions diplomatiques entre Maurice et l",
+      "content": {
+        "title": "Maurice salue le choix du Kenya pour le prochain sommet du Commonwealth, plutôt que les Maldives",
+        "subtitle": "",
+        "desc": "Le Kenya accueillera le prochain sommet des chefs de gouvernement du Commonwealth, en 2028. La candidature des Maldives n'a finalement pas été retenue, une décision accueillie comme une victoire diplomatique à Port-Louis, qui s'y était fortement opposé. Le gouvernement mauricien s'en est officiellement réjoui mardi 29 décembre, estimant que l'issue de ce dossier conforte sa position sur la souveraineté de l'archipel des Chagos. Un nouvel épisode dans les tensions diplomatiques entre Maurice et les Maldives.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261230-maurice-se-r%C3%A9jouit-que-les-maldives-n-accueillent-pas-le-prochain-sommet-du-commonwealth",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/722642be-87b6-11ef-9447-005056bf30b7/w:1024/p:16x9/AP24277482598469.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T04:27:02Z",
+      "updated_at": "2026-12-30T05:44:30+00:00",
+      "id": 1911
     }
   ]
 }
