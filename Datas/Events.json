@@ -44111,6 +44111,153 @@
         "tech"
       ],
       "id": 1766
+    },
+    {
+      "title": "Volunteer for Free Medical Camps 2027",
+      "slug": "volunteer-for-free-medical-camps-2027",
+      "is_active": false,
+      "description": "Tech meetup in Hyderabad, India",
+      "event_date": "2027-01-03",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/volunteer-for-free-medical-camps-2027-316557044",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Volunteer%2520for%2520Free%2520Medical%2520Camps%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:03+00:00",
+      "updated_at": "2026-12-30T13:10:03+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1767
+    },
+    {
+      "title": "AI Business, Investment & Professional Meetup",
+      "slug": "ai-business-investment-professional-meetup",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Dubai, United Arab Emirates",
+      "event_date": "2027-01-07",
+      "location": "Dubai",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-business-investment-and-professional-meetup-317987739",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Business%252C%2520Investment%2520%2526%2520Professional%2520Meetup,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Dubai%252C%2520United%2520Arab%2520Emirates,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:03+00:00",
+      "updated_at": "2026-12-30T13:10:03+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1768
+    },
+    {
+      "title": "Rust in January: Happy New Rust!",
+      "slug": "rust-in-january-happy-new-rust",
+      "is_active": false,
+      "description": "Rust meetup in Koln, Germany",
+      "event_date": "2027-01-06",
+      "location": "Koln",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/rust-in-january-happy-new-rust-318011756",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Rust%2520in%2520January%253A%2520Happy%2520New%2520Rust!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Koln%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:03+00:00",
+      "updated_at": "2026-12-30T13:10:03+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup"
+      ],
+      "id": 1769
+    },
+    {
+      "title": "AWS UG SP [Presencial] LinuxFest Install 2027",
+      "slug": "aws-ug-sp-presencial-linuxfest-install-2027",
+      "is_active": false,
+      "description": "AWS meetup in Vila Madalena, Brazil",
+      "event_date": "2027-01-30",
+      "location": "Vila Madalena",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-ug-sp-presencial-linux-fest-install-2027-317707701",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520UG%2520SP%2520%255BPresencial%255D%2520LinuxFest%2520Install%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252030%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Vila%2520Madalena%252C%2520Brazil,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:03+00:00",
+      "updated_at": "2026-12-30T13:10:03+00:00",
+      "eventDate": "2027-01-30",
+      "q": [
+        "meetup"
+      ],
+      "id": 1770
+    },
+    {
+      "title": "How to Cut Product Development Costs by up to 50%!",
+      "slug": "how-to-cut-product-development-costs-by-up-to-50-4",
+      "is_active": false,
+      "description": "Product management meetup Online",
+      "event_date": "2026-12-31",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-317957429",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:How%2520to%2520Cut%2520Product%2520Development%2520Costs%2520by%2520up%2520to%252050%2525!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:03+00:00",
+      "updated_at": "2026-12-30T13:10:03+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup"
+      ],
+      "id": 1771
+    },
+    {
+      "title": "Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech",
+      "slug": "tinubu-obi-and-atiku-pitch-rival-visions-for-nigerian-tech",
+      "is_active": false,
+      "description": "Ahead of Nigeria’s January 16, 2027 presidential election, Tinubu, Obi, and Atiku offer three distinct blueprints for a tech sector contributing 9.84% to the country's GDP—yet all three face the same unresolved hurdles.",
+      "event_date": "2027-01-16",
+      "location": "Nigeria",
+      "type": "Conférence",
+      "organizer_username": null,
+      "organizer_name": "TechCabal",
+      "link": "https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies",
+      "attendees_count": null,
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-30T13:10:04+00:00",
+      "updated_at": "2026-12-30T13:10:04+00:00",
+      "eventDate": "2027-01-16",
+      "q": [
+        "pitch",
+        "nigeria",
+        "tech"
+      ],
+      "id": 1772
     }
   ]
 }
