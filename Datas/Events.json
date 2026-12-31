@@ -44258,6 +44258,382 @@
         "tech"
       ],
       "id": 1772
+    },
+    {
+      "title": "AI Business Investment & Professional Meetup by Decoding Data Science",
+      "slug": "ai-business-investment-professional-meetup-by-decoding-data-science",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Dubai, United Arab Emirates",
+      "event_date": "2027-01-07",
+      "location": "Dubai",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-business-investment-and-professional-meetup-by-decoding-data-science-318015696",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Business%2520Investment%2520%2526%2520Professional%2520Meetup%2520by%2520Decoding%2520Data%2520Science,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25207%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Dubai%252C%2520United%2520Arab%2520Emirates,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-07",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence",
+        "data"
+      ],
+      "id": 1773
+    },
+    {
+      "title": "AWS SBG MJCET Core Team Get-Together (Team Only )",
+      "slug": "aws-sbg-mjcet-core-team-get-together-team-only",
+      "is_active": false,
+      "description": "AWS meetup in Hyderabad, India",
+      "event_date": "2027-01-09",
+      "location": "Hyderabad",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/aws-sbg-mjcet-core-team-get-together-team-only-318026935",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AWS%2520SBG%2520MJCET%2520Core%2520Team%2520Get-Together%2520(Team%2520Only%2520),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Hyderabad%252C%2520India,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-09",
+      "q": [
+        "meetup"
+      ],
+      "id": 1774
+    },
+    {
+      "title": "Saint Augustine Co-Work and Coffee [Starbucks Embassy Suites]",
+      "slug": "saint-augustine-co-work-and-coffee-starbucks-embassy-suites",
+      "is_active": false,
+      "description": "Tech meetup in St. Augustine, United States",
+      "event_date": "2026-12-31",
+      "location": "St. Augustine",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/saint-augustine-co-work-and-coffee-starbucks-embassy-suites-318023652",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Saint%2520Augustine%2520Co-Work%2520and%2520Coffee%2520%255BStarbucks%2520Embassy%2520Suites%255D,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Augustine%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1775
+    },
+    {
+      "title": "Meet New People!! Sunday Night Networking",
+      "slug": "meet-new-people-sunday-night-networking-4",
+      "is_active": false,
+      "description": "Tech meetup in Santa Clara, United States",
+      "event_date": "2027-01-04",
+      "location": "Santa Clara",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/meet-new-people-sunday-night-networking-317831215",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Meet%2520New%2520People!!%2520%2520Sunday%2520%2520Night%2520Networking%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Santa%2520Clara%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-04",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1776
+    },
+    {
+      "title": "Effect-UI:Testable Browser & Terminal UIs with Built-In LLM Tooling-Jesse Warden",
+      "slug": "effect-ui-testable-browser-terminal-uis-with-built-in-llm-tooling-jesse-warden",
+      "is_active": false,
+      "description": "UI / UX meetup in Richmond, United States",
+      "event_date": "2027-01-05",
+      "location": "Richmond",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/effect-ui-testable-browser-and-terminal-u-is-with-built-in-llm-tooling-jesse-warden-317269839",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Effect-UI%253ATestable%2520Browser%2520%2526%2520Terminal%2520UIs%2520with%2520Built-In%2520LLM%2520Tooling-Jesse%2520Warden,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Richmond%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup"
+      ],
+      "id": 1777
+    },
+    {
+      "title": "Film Club - Grosse Pointe Blank",
+      "slug": "film-club-grosse-pointe-blank",
+      "is_active": false,
+      "description": "Tech meetup in Lexington, United States",
+      "event_date": "2027-01-05",
+      "location": "Lexington",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/film-club-grosse-pointe-blank-317930971",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Film%2520Club%2520-%2520Grosse%2520Pointe%2520Blank,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Lexington%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1778
+    },
+    {
+      "title": "Pierce County Social",
+      "slug": "pierce-county-social-2",
+      "is_active": false,
+      "description": "Tech meetup in Tacoma, United States",
+      "event_date": "2027-01-05",
+      "location": "Tacoma",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/pierce-county-social-317832405",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Pierce%2520County%2520Social,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Tacoma%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1779
+    },
+    {
+      "title": "Baymeadows Code and Coffee",
+      "slug": "baymeadows-code-and-coffee-5",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2027-01-05",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/baymeadows-code-and-coffee-317349489",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Baymeadows%2520Code%2520and%2520Coffee,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1780
+    },
+    {
+      "title": "Code and Coffee Evenings (Open Hax)",
+      "slug": "code-and-coffee-evenings-open-hax-5",
+      "is_active": false,
+      "description": "Tech meetup in Jacksonville, United States",
+      "event_date": "2027-01-05",
+      "location": "Jacksonville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-evenings-open-hax-317349498",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee%2520Evenings%2520(Open%2520Hax),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Jacksonville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1781
+    },
+    {
+      "title": "Pause Café Linux : Dernière de l'année 2026",
+      "slug": "pause-cafe-linux-derniere-de-l-annee-2026",
+      "is_active": false,
+      "description": "Linux / OS meetup Online",
+      "event_date": "2026-12-31",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/pause-cafe-linux-derniere-de-l-annee-2026-318025823",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%2520Pause%2520Caf%25C3%25A9%2520Linux%2520%253A%2520Derni%25C3%25A8re%2520de%2520l'ann%25C3%25A9e%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup"
+      ],
+      "id": 1782
+    },
+    {
+      "title": "AI Support Triage Assistant on AWS: Lambda, DynamoDB and Bedrock (In Arabic)",
+      "slug": "ai-support-triage-assistant-on-aws-lambda-dynamodb-and-bedrock-in-arabic",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2026-12-31",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ai-support-triage-assistant-on-aws-lambda-dynamo-db-and-bedrock-in-arabic-318022825",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AI%2520Support%2520Triage%2520Assistant%2520on%2520AWS%253A%2520Lambda%252C%2520DynamoDB%2520and%2520Bedrock%2520(In%2520Arabic),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252031%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2026-12-31",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1783
+    },
+    {
+      "title": "Beyond the Demo: What AI Builders Need in 2027",
+      "slug": "beyond-the-demo-what-ai-builders-need-in-2027",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/beyond-the-demo-what-ai-builders-need-in-2027-318016976",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Beyond%2520the%2520Demo%253A%2520What%2520AI%2520Builders%2520Need%2520in%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1784
+    },
+    {
+      "title": "No evals: Prove it works",
+      "slug": "no-evals-prove-it-works",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-03",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/no-evals-prove-it-works-317988042",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:No%2520evals%253A%2520Prove%2520it%2520works,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1785
+    },
+    {
+      "title": "[Online] Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL...",
+      "slug": "online-database-weekend-2027-1a-edicao-sql-server-postgresql-mysql",
+      "is_active": false,
+      "description": "Data / Database meetup Online",
+      "event_date": "2027-01-03",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/online-database-weekend-2027-1a-edicao-sql-server-postgre-sql-my-sql-317948575",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%255BOnline%255D%2520Database%2520Weekend%25202027%2520-%25201a%2520edi%25C3%25A7%25C3%25A3o%253A%2520SQL%2520Server%252C%2520PostgreSQL%252C%2520MySQL...,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "data"
+      ],
+      "id": 1786
+    },
+    {
+      "title": "IVGDA NW Suburbs Meetup - DISCORD",
+      "slug": "ivgda-nw-suburbs-meetup-discord",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-03",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-318006586",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:IVGDA%2520NW%2520Suburbs%2520Meetup%2520-%2520DISCORD,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T07:18:02+00:00",
+      "updated_at": "2026-12-31T07:18:02+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1787
     }
   ]
 }
