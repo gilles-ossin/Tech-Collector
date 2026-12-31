@@ -60462,6 +60462,73 @@
       "created_at": "2026-12-30T17:32:23Z",
       "updated_at": "2026-12-30T21:09:16+00:00",
       "id": 1933
+    },
+    {
+      "title": "Internet au Burkina Faso : Starlink bientôt disponible sur le marché national",
+      "slug": "internet-au-burkina-faso-starlink-bientot-disponible-sur-le-marche-national",
+      "is_active": false,
+      "summary": "Le Burkina Faso pourrait bientôt accueillir une nouvelle offre d’accès à Internet. Parmi les acquis enregistrés en 2026 par le ministère de la Transition digitale, des Postes et des Communications électroniques (MTDPCE) figure la finalisation des négociations relatives à l’entrée de Starlink sur le marché national. Starlink est un service d’accès à Internet par satellite. … The post Internet au Burkina Faso : Starlink bientôt disponible sur le marché national appeared first on Burkina24.com - Ac",
+      "content": {
+        "title": "Internet au Burkina Faso : Starlink bientôt disponible sur le marché national",
+        "subtitle": "",
+        "desc": "Le Burkina Faso pourrait bientôt accueillir une nouvelle offre d’accès à Internet. Parmi les acquis enregistrés en 2026 par le ministère de la Transition digitale, des Postes et des Communications électroniques (MTDPCE) figure la finalisation des négociations relatives à l’entrée de Starlink sur le marché national. Starlink est un service d’accès à Internet par satellite. … The post Internet au Burkina Faso : Starlink bientôt disponible sur le marché national appeared first on Burkina24.com - Actualité du Burkina Faso 24h/24 .",
+        "sections": []
+      },
+      "author_name": "Agent - B24",
+      "author_username": null,
+      "tags": [
+        "Actualité",
+        "Actualité au BF",
+        "Alerte sms",
+        "Alertes 24h/24",
+        "Archives",
+        "Burkina",
+        "Tech",
+        "Technologies",
+        "actualité burkina",
+        "Alerte Burkina 24",
+        "des Postes et des Communications électroniques (MTDPCE)",
+        "Ministère de la Transition Digitale",
+        "Starlink",
+        "Burkina24 - Tech"
+      ],
+      "link": "https://burkina24.com/2026/12/30/internet-au-burkina-faso-starlink-bientot-disponible-sur-le-marche-national",
+      "q": [
+        "internet"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-30T21:25:44Z",
+      "updated_at": "2026-12-31T05:46:38+00:00",
+      "id": 1934
+    },
+    {
+      "title": "Afrique du Sud : manifestation pro-Cuba devant le consulat des États-Unis",
+      "slug": "afrique-du-sud-manifestation-pro-cuba-devant-le-consulat-des-etats-unis",
+      "is_active": false,
+      "summary": "Des dizaines de manifestants se sont rassemblés mercredi devant l’ambassade des États-Unis en Afrique du Sud pour condamner les opérations militaires américaines visant Cuba et dénoncer la politique de Washington à l’égard de La Havane.",
+      "content": {
+        "title": "Afrique du Sud : manifestation pro-Cuba devant le consulat des États-Unis",
+        "subtitle": "",
+        "desc": "Des dizaines de manifestants se sont rassemblés mercredi devant l’ambassade des États-Unis en Afrique du Sud pour condamner les opérations militaires américaines visant Cuba et dénoncer la politique de Washington à l’égard de La Havane.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/30/afrique-du-sud-manifestation-pro-cuba-devant-le-consulat-des-etats-unis",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/32/50/640x360_cmsv2_461b4dcd-2194-5fe2-9fae-08dd805fba73-10053250.jpg?1798650191"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-30T21:30:37Z",
+      "updated_at": "2026-12-31T05:46:38+00:00",
+      "id": 1935
     }
   ]
 }
