@@ -16,7 +16,7 @@
     "package_manager_command": "pip install scrapling",
     "version": "v0.5.4",
     "license": "BSD-3-Clause",
-    "stars": 111168,
+    "stars": 111218,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Karim shoair",
@@ -24,7 +24,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2026-12-31T07:15:41Z",
+    "updated_at": "2026-12-31T20:06:55Z",
     "reviews": [],
     "q": [
       "location:egypt"
@@ -48,7 +48,7 @@
     "package_manager_command": "",
     "version": "v20230903",
     "license": "MIT",
-    "stars": 81291,
+    "stars": 81298,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "AwesomeData",
@@ -56,12 +56,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2014-11-20T06:20:50Z",
-    "updated_at": "2026-12-31T03:37:11Z",
+    "updated_at": "2026-12-31T19:17:22Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T22:09:59Z"
+    "last_activity": "2026-12-31T19:29:01Z"
   },
   {
     "id": 49594603,
@@ -80,7 +80,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 24222,
+    "stars": 24225,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Abhishek B.",
@@ -88,7 +88,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-01-13T18:53:25Z",
-    "updated_at": "2026-12-30T17:04:48Z",
+    "updated_at": "2026-12-31T19:55:10Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -112,7 +112,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 22809,
+    "stars": 22811,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Deepak",
@@ -120,7 +120,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-09-17T11:15:29Z",
-    "updated_at": "2026-12-31T05:54:25Z",
+    "updated_at": "2026-12-31T15:33:09Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -144,7 +144,7 @@
     "package_manager_command": "npm install cesium",
     "version": "1.148.1",
     "license": "Apache-2.0",
-    "stars": 16166,
+    "stars": 16168,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Cesium",
@@ -152,12 +152,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2012-03-02T22:27:14Z",
-    "updated_at": "2026-12-31T06:13:50Z",
+    "updated_at": "2026-12-31T17:37:59Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T22:10:54Z"
+    "last_activity": "2026-12-31T19:09:26Z"
   },
   {
     "id": 85325902,
@@ -208,7 +208,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 12613,
+    "stars": 12615,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Manis DJEMMANE",
@@ -216,7 +216,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-09-01T03:41:47Z",
-    "updated_at": "2026-12-31T05:15:48Z",
+    "updated_at": "2026-12-31T12:45:21Z",
     "reviews": [],
     "q": [
       "location:algeria"
@@ -240,7 +240,7 @@
     "package_manager_command": "pip install pocket-tts",
     "version": "v4.0.2",
     "license": "MIT",
-    "stars": 10792,
+    "stars": 10796,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "kyutai",
@@ -248,7 +248,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-07T17:33:32Z",
-    "updated_at": "2026-12-31T04:42:13Z",
+    "updated_at": "2026-12-31T18:27:09Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -280,12 +280,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-07-20T14:13:45Z",
-    "updated_at": "2026-12-31T04:16:14Z",
+    "updated_at": "2026-12-31T17:07:38Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T15:01:14Z"
+    "last_activity": "2026-12-31T08:04:39Z"
   },
   {
     "id": 697193688,
@@ -304,7 +304,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 9105,
+    "stars": 9113,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "codeman008",
@@ -312,7 +312,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-09-27T08:40:59Z",
-    "updated_at": "2026-12-31T06:17:35Z",
+    "updated_at": "2026-12-31T19:27:03Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -336,7 +336,7 @@
     "package_manager_command": "",
     "version": "tidytuesday_tweets-dda1055",
     "license": "CC0-1.0",
-    "stars": 8566,
+    "stars": 8567,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Data Science Learning Community",
@@ -344,7 +344,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-14T16:22:58Z",
-    "updated_at": "2026-12-29T23:34:15Z",
+    "updated_at": "2026-12-31T08:27:44Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -408,7 +408,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-11-22T16:59:25Z",
-    "updated_at": "2026-12-30T23:08:30Z",
+    "updated_at": "2026-12-31T17:51:14Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -478,7 +478,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-29T15:34:29Z"
+    "last_activity": "2026-12-31T16:56:22Z"
   },
   {
     "id": 902137162,
@@ -639,38 +639,6 @@
       "africa in:readme package"
     ],
     "last_activity": "2026-11-20T10:54:05Z"
-  },
-  {
-    "id": 1169880696,
-    "title": "LetsFG",
-    "slug": "letsfg-letsfg",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "Python",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
-    "code_snippet": "{ \"mcpServers\": { \"letsfg\": { \"url\": \"https://letsfg.co/mcp\" } } }",
-    "documentation_url": "https://letsfg.co/developers/api/docs",
-    "github_url": "https://github.com/LetsFG/LetsFG",
-    "package_manager_command": "",
-    "version": "v2026.5.103",
-    "license": "",
-    "stars": 2359,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "LetsFG",
-    "author_slug": "letsfg",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-03-01T11:17:50Z",
-    "updated_at": "2026-12-31T01:19:21Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-12-27T07:32:01Z"
   },
   {
     "id": 271616776,
@@ -1086,7 +1054,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T00:02:28Z"
+    "last_activity": "2026-12-31T10:30:27Z"
   },
   {
     "id": 454732920,
@@ -1137,7 +1105,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 1165,
+    "stars": 1166,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Adewale Abati",
@@ -1145,7 +1113,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-03-18T08:31:15Z",
-    "updated_at": "2026-12-29T16:04:22Z",
+    "updated_at": "2026-12-31T08:45:11Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -1297,7 +1265,7 @@
     "package_manager_command": "",
     "version": "llmstxt-cli@0.4.1",
     "license": "",
-    "stars": 948,
+    "stars": 949,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "David Dias",
@@ -1305,12 +1273,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-02-20T15:59:19Z",
-    "updated_at": "2026-12-31T05:16:10Z",
+    "updated_at": "2026-12-31T19:18:21Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-31T06:50:25Z"
+    "last_activity": "2026-12-31T20:06:17Z"
   },
   {
     "id": 461051163,
@@ -1374,7 +1342,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-27T17:49:05Z"
+    "last_activity": "2026-12-31T14:56:28Z"
   },
   {
     "id": 80939052,
@@ -1489,7 +1457,7 @@
     "package_manager_command": "npm install pm2",
     "version": "2.4.5",
     "license": "",
-    "stars": 788,
+    "stars": 789,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Hector Manuel",
@@ -1497,7 +1465,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-07-02T13:52:37Z",
-    "updated_at": "2026-12-30T07:11:55Z",
+    "updated_at": "2026-12-31T17:50:39Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1854,7 +1822,7 @@
     "q": [
       "location:algeria"
     ],
-    "last_activity": "2026-12-30T20:04:27Z"
+    "last_activity": "2026-12-31T19:45:17Z"
   },
   {
     "id": 85306999,
@@ -2033,7 +2001,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 414,
+    "stars": 417,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Stas Kulesh",
@@ -2041,7 +2009,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-03-23T21:44:30Z",
-    "updated_at": "2026-12-31T00:11:20Z",
+    "updated_at": "2026-12-31T19:36:00Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2065,7 +2033,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 402,
+    "stars": 403,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ed Tee",
@@ -2073,12 +2041,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-08-07T03:56:17Z",
-    "updated_at": "2026-12-29T05:04:37Z",
+    "updated_at": "2026-12-31T09:45:29Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-23T23:16:48Z"
+    "last_activity": "2026-12-31T09:43:15Z"
   },
   {
     "id": 89657511,
@@ -2110,7 +2078,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T18:19:08Z"
+    "last_activity": "2026-12-31T18:27:53Z"
   },
   {
     "id": 1268625099,
@@ -2129,7 +2097,7 @@
     "package_manager_command": "",
     "version": "v0.13.0",
     "license": "MIT",
-    "stars": 379,
+    "stars": 380,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "ESANJU BABATUNDE",
@@ -2137,7 +2105,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-06-13T18:49:01Z",
-    "updated_at": "2026-12-29T18:02:21Z",
+    "updated_at": "2026-12-31T12:00:55Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2169,12 +2137,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2020-05-19T21:31:02Z",
-    "updated_at": "2026-12-31T06:38:55Z",
+    "updated_at": "2026-12-31T12:02:37Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-31T05:50:49Z"
+    "last_activity": "2026-12-31T18:01:20Z"
   },
   {
     "id": 41017333,
@@ -2321,7 +2289,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 330,
+    "stars": 331,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Mojaloop",
@@ -2329,7 +2297,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-10-12T19:41:44Z",
-    "updated_at": "2026-12-13T11:14:41Z",
+    "updated_at": "2026-12-31T18:27:59Z",
     "reviews": [],
     "q": [
       "topic:africa topic:fintech",
@@ -2450,7 +2418,7 @@
     "package_manager_command": "npm install cp",
     "version": "v1.24.4",
     "license": "AGPL-3.0",
-    "stars": 286,
+    "stars": 287,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ken Lasko",
@@ -2458,12 +2426,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-19T19:18:27Z",
-    "updated_at": "2026-12-31T06:36:57Z",
+    "updated_at": "2026-12-31T16:25:07Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-31T05:35:48Z"
+    "last_activity": "2026-12-31T19:55:37Z"
   },
   {
     "id": 50264169,
@@ -2514,7 +2482,7 @@
     "package_manager_command": "",
     "version": "2.49.0",
     "license": "",
-    "stars": 272,
+    "stars": 273,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Arelle",
@@ -2522,12 +2490,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2011-06-08T18:33:19Z",
-    "updated_at": "2026-12-30T22:00:17Z",
+    "updated_at": "2026-12-31T08:19:56Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-24T17:29:26Z"
+    "last_activity": "2026-12-31T18:02:47Z"
   },
   {
     "id": 37424982,
@@ -2562,6 +2530,38 @@
     "last_activity": "2026-12-20T12:56:35Z"
   },
   {
+    "id": 1231702374,
+    "title": "FloCafe",
+    "slug": "freeopensourcepos-flocafe",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "Free, open-source, offline-first Point of Sale (POS) for cafes, restaurants, and food businesses.",
+    "code_snippet": "",
+    "documentation_url": "https://flopos.com/documentation/getting-started",
+    "github_url": "https://github.com/FreeOpenSourcePOS/FloCafe",
+    "package_manager_command": "npm install npm",
+    "version": "3.22.12",
+    "license": "MIT",
+    "stars": 267,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "FreeOpenSourcePOS",
+    "author_slug": "freeopensourcepos",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-05-07T07:51:42Z",
+    "updated_at": "2026-12-31T18:21:31Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-12-31T11:52:34Z"
+  },
+  {
     "id": 464139190,
     "title": "food-ecommerce",
     "slug": "peter-kimanzi-food-ecommerce",
@@ -2592,38 +2592,6 @@
       "location:nairobi"
     ],
     "last_activity": "2025-01-03T07:31:26Z"
-  },
-  {
-    "id": 1231702374,
-    "title": "FloCafe",
-    "slug": "freeopensourcepos-flocafe",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "Free, open-source, offline-first Point of Sale (POS) for cafes, restaurants, and food businesses.",
-    "code_snippet": "",
-    "documentation_url": "https://flopos.com/documentation/getting-started",
-    "github_url": "https://github.com/FreeOpenSourcePOS/FloCafe",
-    "package_manager_command": "npm install npm",
-    "version": "3.22.12",
-    "license": "MIT",
-    "stars": 265,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "FreeOpenSourcePOS",
-    "author_slug": "freeopensourcepos",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-05-07T07:51:42Z",
-    "updated_at": "2026-12-31T07:13:14Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-12-30T12:06:36Z"
   },
   {
     "id": 247054942,
@@ -2802,7 +2770,7 @@
     "package_manager_command": "",
     "version": "android-v1.0.0",
     "license": "Apache-2.0",
-    "stars": 196,
+    "stars": 197,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Flowpayup",
@@ -2810,7 +2778,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-06-30T16:48:44Z",
-    "updated_at": "2026-12-24T15:28:44Z",
+    "updated_at": "2026-12-31T11:05:45Z",
     "reviews": [],
     "q": [
       "topic:ussd"
@@ -2850,6 +2818,38 @@
     "last_activity": "2025-12-01T17:07:49Z"
   },
   {
+    "id": 983536746,
+    "title": "phonextract",
+    "slug": "thakur2309-phonextract",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "Python",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "",
+    "code_snippet": "",
+    "documentation_url": "https://github.com/thakur2309/phonextract",
+    "github_url": "https://github.com/thakur2309/phonextract",
+    "package_manager_command": "",
+    "version": "",
+    "license": "",
+    "stars": 187,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Alok Thakur",
+    "author_slug": "thakur2309",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-05-14T14:25:49Z",
+    "updated_at": "2026-12-31T10:09:16Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-03-08T14:09:51Z"
+  },
+  {
     "id": 1210972307,
     "title": "lets-bet",
     "slug": "nutcas3-lets-bet",
@@ -2880,38 +2880,6 @@
       "topic:flutterwave"
     ],
     "last_activity": "2026-06-17T07:18:12Z"
-  },
-  {
-    "id": 983536746,
-    "title": "phonextract",
-    "slug": "thakur2309-phonextract",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "Python",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "",
-    "code_snippet": "",
-    "documentation_url": "https://github.com/thakur2309/phonextract",
-    "github_url": "https://github.com/thakur2309/phonextract",
-    "package_manager_command": "",
-    "version": "",
-    "license": "",
-    "stars": 186,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Alok Thakur",
-    "author_slug": "thakur2309",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-05-14T14:25:49Z",
-    "updated_at": "2026-12-30T04:07:24Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-03-08T14:09:51Z"
   },
   {
     "id": 509850132,
@@ -2960,7 +2928,7 @@
     "documentation_url": "https://gritframework.dev/docs/getting-started/installation",
     "github_url": "https://github.com/MUKE-coder/grit",
     "package_manager_command": "",
-    "version": "v3.643.2",
+    "version": "v3.644.0",
     "license": "MIT",
     "stars": 174,
     "reviews_count": 0,
@@ -2975,7 +2943,7 @@
     "q": [
       "location:uganda"
     ],
-    "last_activity": "2026-12-31T04:00:10Z"
+    "last_activity": "2026-12-31T10:38:31Z"
   },
   {
     "id": 29466157,
@@ -3058,7 +3026,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 167,
+    "stars": 168,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Steve Song",
@@ -3066,7 +3034,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-13T14:30:55Z",
-    "updated_at": "2026-12-13T02:17:00Z",
+    "updated_at": "2026-12-31T09:34:56Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -3657,6 +3625,38 @@
     "last_activity": "2026-12-04T13:17:11Z"
   },
   {
+    "id": 202363022,
+    "title": "origin",
+    "slug": "energywebfoundation-origin",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "Origin is a set of toolkits that together provide a system for issuance and management of Energy Attribute Certificates ",
+    "code_snippet": "",
+    "documentation_url": "https://energy-web-foundation-origin.readthedocs-hosted.com/en/latest/",
+    "github_url": "https://github.com/energywebfoundation/origin",
+    "package_manager_command": "yarn add @energyweb/",
+    "version": "ui-packages@0.4.1",
+    "license": "MIT",
+    "stars": 109,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Energy Web Foundation",
+    "author_slug": "energywebfoundation",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2019-08-14T14:06:18Z",
+    "updated_at": "2026-11-28T14:25:47Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-12-22T03:39:51Z"
+  },
+  {
     "id": 247865224,
     "title": "community",
     "slug": "africa-covid-19-response-toolkit-community",
@@ -4204,38 +4204,6 @@
     "last_activity": "2026-12-10T10:59:18Z"
   },
   {
-    "id": 1077924079,
-    "title": "idem",
-    "slug": "idem-ai-idem",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "",
-    "country": "Cameroun",
-    "description": "AI THAT CREATES PROFITABLE BUSINESSES",
-    "code_snippet": "",
-    "documentation_url": "https://docs.npmjs.com/cli/using-npm/workspaces",
-    "github_url": "https://github.com/Idem-AI/idem",
-    "package_manager_command": "",
-    "version": "",
-    "license": "",
-    "stars": 74,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Idem AI",
-    "author_slug": "idem-ai",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-10-17T00:20:03Z",
-    "updated_at": "2026-12-29T16:25:40Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-12-26T14:33:00Z"
-  },
-  {
     "id": 76851225,
     "title": "atom-i18n",
     "slug": "liuderchi-atom-i18n",
@@ -4266,7 +4234,39 @@
       "africa package",
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-21T02:16:13Z"
+    "last_activity": "2026-12-31T14:55:11Z"
+  },
+  {
+    "id": 1077924079,
+    "title": "idem",
+    "slug": "idem-ai-idem",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "Cameroun",
+    "description": "AI THAT CREATES PROFITABLE BUSINESSES",
+    "code_snippet": "",
+    "documentation_url": "https://docs.npmjs.com/cli/using-npm/workspaces",
+    "github_url": "https://github.com/Idem-AI/idem",
+    "package_manager_command": "",
+    "version": "",
+    "license": "",
+    "stars": 74,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Idem AI",
+    "author_slug": "idem-ai",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-10-17T00:20:03Z",
+    "updated_at": "2026-12-29T16:25:40Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2026-12-26T14:33:00Z"
   },
   {
     "id": 60390067,
@@ -4426,7 +4426,7 @@
     "q": [
       "africa package"
     ],
-    "last_activity": "2026-12-30T09:22:08Z"
+    "last_activity": "2026-12-31T09:22:03Z"
   },
   {
     "id": 480131067,
@@ -4938,7 +4938,39 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-31T01:31:00Z"
+    "last_activity": "2026-12-31T18:40:52Z"
+  },
+  {
+    "id": 1062053382,
+    "title": "mpesa2csv",
+    "slug": "davidamunga-mpesa2csv",
+    "type": "sdk",
+    "is_active": true,
+    "category": "fintech",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "Kenya",
+    "description": "mpesa2csv - convert your mpesa statements to excel/csv files",
+    "code_snippet": "",
+    "documentation_url": "https://mpesa2csv.com",
+    "github_url": "https://github.com/davidamunga/mpesa2csv",
+    "package_manager_command": "",
+    "version": "v1.2.1",
+    "license": "MIT",
+    "stars": 48,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "David Amunga",
+    "author_slug": "davidamunga",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-09-22T18:36:43Z",
+    "updated_at": "2026-12-31T08:26:50Z",
+    "reviews": [],
+    "q": [
+      "topic:mpesa"
+    ],
+    "last_activity": "2026-12-01T11:45:18Z"
   },
   {
     "id": 82103527,
@@ -5003,38 +5035,6 @@
       "topic:african-languages"
     ],
     "last_activity": "2026-12-10T07:32:31Z"
-  },
-  {
-    "id": 1062053382,
-    "title": "mpesa2csv",
-    "slug": "davidamunga-mpesa2csv",
-    "type": "sdk",
-    "is_active": true,
-    "category": "fintech",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "",
-    "country": "Kenya",
-    "description": "mpesa2csv - convert your mpesa statements to excel/csv files",
-    "code_snippet": "",
-    "documentation_url": "https://mpesa2csv.com",
-    "github_url": "https://github.com/davidamunga/mpesa2csv",
-    "package_manager_command": "",
-    "version": "v1.2.1",
-    "license": "MIT",
-    "stars": 47,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "David Amunga",
-    "author_slug": "davidamunga",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-09-22T18:36:43Z",
-    "updated_at": "2026-11-29T08:11:50Z",
-    "reviews": [],
-    "q": [
-      "topic:mpesa"
-    ],
-    "last_activity": "2026-12-01T11:45:18Z"
   },
   {
     "id": 1196118040,
@@ -5391,6 +5391,38 @@
     "last_activity": "2026-07-01T15:09:26Z"
   },
   {
+    "id": 1241348820,
+    "title": "togolm",
+    "slug": "omarfarouk228-togolm",
+    "type": "sdk",
+    "is_active": true,
+    "category": "ai",
+    "primary_language": "Python",
+    "supported_frameworks": "FastAPI",
+    "country": "Togo",
+    "description": "First open-source AI knowledge layer for Togo - 62K+ documents, RAG API, fine-tuned LLM.   Built for developers, startups and institutions in francophone West Africa",
+    "code_snippet": "import { TogoLM } from \"@togolm/sdk\";\nconst client = new TogoLM({ baseUrl: \"http://localhost:8000/v1\" });\nconst { answer } = await client.query({ question: \"Comment créer une entreprise au Togo ?\" });",
+    "documentation_url": "https://togolm.com",
+    "github_url": "https://github.com/omarfarouk228/togolm",
+    "package_manager_command": "npm install @togolm/sdk",
+    "version": "v1.0.1",
+    "license": "",
+    "stars": 41,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Omar farouk KOUGBADA",
+    "author_slug": "omarfarouk228",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-05-17T09:18:10Z",
+    "updated_at": "2026-11-03T22:21:16Z",
+    "reviews": [],
+    "q": [
+      "african api in:name,description,topics"
+    ],
+    "last_activity": "2026-12-31T14:56:11Z"
+  },
+  {
     "id": 1213775889,
     "title": "meridian",
     "slug": "drydocs-meridian",
@@ -5421,38 +5453,6 @@
       "africa in:readme package"
     ],
     "last_activity": "2026-12-30T20:43:32Z"
-  },
-  {
-    "id": 1241348820,
-    "title": "togolm",
-    "slug": "omarfarouk228-togolm",
-    "type": "sdk",
-    "is_active": true,
-    "category": "ai",
-    "primary_language": "Python",
-    "supported_frameworks": "FastAPI",
-    "country": "Togo",
-    "description": "First open-source AI knowledge layer for Togo - 62K+ documents, RAG API, fine-tuned LLM.   Built for developers, startups and institutions in francophone West Africa",
-    "code_snippet": "import { TogoLM } from \"@togolm/sdk\";\nconst client = new TogoLM({ baseUrl: \"http://localhost:8000/v1\" });\nconst { answer } = await client.query({ question: \"Comment créer une entreprise au Togo ?\" });",
-    "documentation_url": "https://togolm.com",
-    "github_url": "https://github.com/omarfarouk228/togolm",
-    "package_manager_command": "npm install @togolm/sdk",
-    "version": "v1.0.1",
-    "license": "",
-    "stars": 41,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Omar farouk KOUGBADA",
-    "author_slug": "omarfarouk228",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-05-17T09:18:10Z",
-    "updated_at": "2026-11-03T22:21:16Z",
-    "reviews": [],
-    "q": [
-      "african api in:name,description,topics"
-    ],
-    "last_activity": "2026-12-30T13:48:53Z"
   },
   {
     "id": 110799250,
@@ -5544,7 +5544,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-06-18T14:02:41Z",
-    "updated_at": "2026-12-30T10:58:41Z",
+    "updated_at": "2026-12-31T14:31:12Z",
     "reviews": [],
     "q": [
       "africa sdk in:name,description,topics",
@@ -5553,7 +5553,7 @@
       "topic:africa topic:fintech",
       "topic:mpesa"
     ],
-    "last_activity": "2026-12-31T01:59:50Z"
+    "last_activity": "2026-12-31T17:44:38Z"
   },
   {
     "id": 537215909,
@@ -5907,7 +5907,7 @@
       "african api in:name,description,topics",
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-04T21:21:24Z"
+    "last_activity": "2026-12-31T19:01:35Z"
   },
   {
     "id": 1044187983,
@@ -6875,7 +6875,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-08T07:57:32Z"
+    "last_activity": "2026-12-31T11:58:22Z"
   },
   {
     "id": 1116976048,
@@ -7039,6 +7039,38 @@
     "last_activity": "2025-06-15T02:00:19Z"
   },
   {
+    "id": 1087668625,
+    "title": "pi-spi-sdk",
+    "slug": "lomiafrica-pi-spi-sdk",
+    "type": "sdk",
+    "is_active": true,
+    "category": "fintech",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "",
+    "country": "Côte d’Ivoire",
+    "description": "TypeScript SDK for the π-SPI Business API.",
+    "code_snippet": "import { PiSpiSDK } from 'pi-spi-sdk';\nconst sdk = new PiSpiSDK({\n  baseUrl: 'https://sandbox.api.pi-spi.bceao.int/piz/v1',",
+    "documentation_url": "https://lomi.africa",
+    "github_url": "https://github.com/lomiafrica/pi-spi-sdk",
+    "package_manager_command": "pnpm add pi-spi-sdk",
+    "version": "",
+    "license": "MIT",
+    "stars": 19,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "lomi.",
+    "author_slug": "lomiafrica",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2025-11-01T11:52:24Z",
+    "updated_at": "2026-11-24T19:24:45Z",
+    "reviews": [],
+    "q": [
+      "mobile money africa in:name,description,topics,readme"
+    ],
+    "last_activity": "2026-12-31T11:21:44Z"
+  },
+  {
     "id": 1319647263,
     "title": "pharmacy_template_tier2",
     "slug": "elvinoacer-pharmacy-template-tier2",
@@ -7133,38 +7165,6 @@
       "location:egypt"
     ],
     "last_activity": "2026-12-21T07:36:27Z"
-  },
-  {
-    "id": 1087668625,
-    "title": "pi-spi-sdk",
-    "slug": "lomiafrica-pi-spi-sdk",
-    "type": "sdk",
-    "is_active": true,
-    "category": "fintech",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "",
-    "country": "Côte d’Ivoire",
-    "description": "TypeScript SDK for the π-SPI Business API.",
-    "code_snippet": "import { PiSpiSDK } from 'pi-spi-sdk';\nconst sdk = new PiSpiSDK({\n  baseUrl: 'https://sandbox.api.pi-spi.bceao.int/piz/v1',",
-    "documentation_url": "https://lomi.africa",
-    "github_url": "https://github.com/lomiafrica/pi-spi-sdk",
-    "package_manager_command": "pnpm add pi-spi-sdk",
-    "version": "",
-    "license": "MIT",
-    "stars": 19,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "lomi.",
-    "author_slug": "lomiafrica",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-11-01T11:52:24Z",
-    "updated_at": "2026-11-24T19:24:45Z",
-    "reviews": [],
-    "q": [
-      "mobile money africa in:name,description,topics,readme"
-    ],
-    "last_activity": "2026-12-08T09:36:03Z"
   },
   {
     "id": 1251953699,
@@ -8097,7 +8097,7 @@
       "africa sdk in:name,description,topics",
       "topic:africa topic:sdk"
     ],
-    "last_activity": "2026-12-31T07:05:36Z"
+    "last_activity": "2026-12-31T19:20:52Z"
   },
   {
     "id": 492270248,
@@ -8476,7 +8476,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-12-15T09:00:02Z",
-    "updated_at": "2026-12-24T03:50:28Z",
+    "updated_at": "2026-12-31T10:41:54Z",
     "reviews": [],
     "q": [
       "african api in:name,description,topics",
@@ -8487,7 +8487,7 @@
       "topic:mtn-momo",
       "topic:orange-money"
     ],
-    "last_activity": "2026-12-23T10:47:14Z"
+    "last_activity": "2026-12-31T12:04:40Z"
   },
   {
     "id": 1057591572,
