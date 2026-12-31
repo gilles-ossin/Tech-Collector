@@ -60529,6 +60529,728 @@
       "created_at": "2026-12-30T21:30:37Z",
       "updated_at": "2026-12-31T05:46:38+00:00",
       "id": 1935
+    },
+    {
+      "title": "The companies that made money from South Africa’s digital economy in 2026",
+      "slug": "the-companies-that-made-money-from-south-africas-digital-economy-in-2026",
+      "is_active": false,
+      "summary": "South Africa's digital economy is beginning to deliver financial returns, with nine companies including GoTyme, MTN, Takealot and Shoprite turning digital services into significant revenue and profit.",
+      "content": {
+        "title": "The companies that made money from South Africa’s digital economy in 2026",
+        "subtitle": "",
+        "desc": "South Africa's digital economy is beginning to deliver financial returns, with nine companies including GoTyme, MTN, Takealot and Shoprite turning digital services into significant revenue and profit.",
+        "sections": []
+      },
+      "author_name": "Phathisani Moyo",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "GoTyme Bank",
+        "MTN",
+        "shoprite",
+        "South African digital economy",
+        "takealot",
+        "Vodacom",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/south-african-digital-economy-winners",
+      "q": [
+        "africa",
+        "south africa",
+        "digital"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T13:39:30Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1936
+    },
+    {
+      "title": "Where African tech investors will put their money in 2027",
+      "slug": "where-african-tech-investors-will-put-their-money-in-2027",
+      "is_active": false,
+      "summary": "Investors backed established startups in 2026, with fintech still claiming a larger share of the funding pool than most sectors. Over the first 11 months of 2026, African tech startups raised $3.28 billion—down 1.24% year on year from 2025, according to TechCabal Insights.",
+      "content": {
+        "title": "Where African tech investors will put their money in 2027",
+        "subtitle": "",
+        "desc": "Investors backed established startups in 2026, with fintech still claiming a larger share of the funding pool than most sectors. Over the first 11 months of 2026, African tech startups raised $3.28 billion—down 1.24% year on year from 2025, according to TechCabal Insights.",
+        "sections": []
+      },
+      "author_name": "Temitayo Jaiyeola",
+      "author_username": null,
+      "tags": [
+        "Analysis",
+        "Africa",
+        "investors",
+        "Tech funding",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027",
+      "q": [
+        "african",
+        "tech",
+        "fintech"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/01_funding_concentration-1024x596.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T13:02:38Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1937
+    },
+    {
+      "title": "Your fintech account could automatically repay your bank loan in 2027",
+      "slug": "your-fintech-account-could-automatically-repay-your-bank-loan-in-2027",
+      "is_active": false,
+      "summary": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks.",
+      "content": {
+        "title": "Your fintech account could automatically repay your bank loan in 2027",
+        "subtitle": "",
+        "desc": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks.",
+        "sections": []
+      },
+      "author_name": "Temitayo Jaiyeola",
+      "author_username": null,
+      "tags": [
+        "News",
+        "CBN",
+        "Fintech",
+        "GSI",
+        "Nigeria",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery",
+      "q": [
+        "nigeria",
+        "fintech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T11:53:55Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1938
+    },
+    {
+      "title": "Kenya wants to know what makes its mobile money market hard to compete in",
+      "slug": "kenya-wants-to-know-what-makes-its-mobile-money-market-hard-to-compete-in",
+      "is_active": false,
+      "summary": "The Competition Authority of Kenya will examine bundling, switching costs, infrastructure access and whether stablecoins compete with mobile wallets.",
+      "content": {
+        "title": "Kenya wants to know what makes its mobile money market hard to compete in",
+        "subtitle": "",
+        "desc": "The Competition Authority of Kenya will examine bundling, switching costs, infrastructure access and whether stablecoins compete with mobile wallets.",
+        "sections": []
+      },
+      "author_name": "Kenn Abuya",
+      "author_username": null,
+      "tags": [
+        "Legislation",
+        "Airtel Money",
+        "CAK",
+        "CAK Kenya",
+        "M-PESA",
+        "Safaricom",
+        "T-Kash",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority",
+      "q": [
+        "kenya",
+        "mobile"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T11:21:11Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1939
+    },
+    {
+      "title": "Writing off African languages in AI repeats the mistake sceptics made about mobile money",
+      "slug": "writing-off-african-languages-in-ai-repeats-the-mistake-sceptics-made-about-mobile-money",
+      "is_active": false,
+      "summary": "Critics argue that African languages in AI belong only in academic research, not commercial products. Drawing lessons from M-Pesa, Wema Bank's voice banking, Spotify's local-language surge, Oluwole Fagbohun argues it is time to put a real price on them.",
+      "content": {
+        "title": "Writing off African languages in AI repeats the mistake sceptics made about mobile money",
+        "subtitle": "",
+        "desc": "Critics argue that African languages in AI belong only in academic research, not commercial products. Drawing lessons from M-Pesa, Wema Bank's voice banking, Spotify's local-language surge, Oluwole Fagbohun argues it is time to put a real price on them.",
+        "sections": []
+      },
+      "author_name": "Guest Author",
+      "author_username": null,
+      "tags": [
+        "Opinion",
+        "african languages",
+        "AI",
+        "local languages",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/african-language-ai-market-value-scale",
+      "q": [
+        "african",
+        "ai",
+        "mobile"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2024/12/mpesa-1024x576.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T10:53:38Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1940
+    },
+    {
+      "title": "Nigeria is making government websites look alike. Will they finally work?",
+      "slug": "nigeria-is-making-government-websites-look-alike-will-they-finally-work",
+      "is_active": false,
+      "summary": "Nigeria wants government websites to look and work more consistently through its new Design System. But with legacy platforms, adoption challenges and persistent digital access barriers, will the initiative make public services easier for citizens to use—or simply give them a uniform appearance?",
+      "content": {
+        "title": "Nigeria is making government websites look alike. Will they finally work?",
+        "subtitle": "",
+        "desc": "Nigeria wants government websites to look and work more consistently through its new Design System. But with legacy platforms, adoption challenges and persistent digital access barriers, will the initiative make public services easier for citizens to use—or simply give them a uniform appearance?",
+        "sections": []
+      },
+      "author_name": "Progress Godfrey",
+      "author_username": null,
+      "tags": [
+        "Government",
+        "Enterprise & Policy",
+        "NDS",
+        "Nigeria Design System",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/nigeria-government-websites-lookalike",
+      "q": [
+        "nigeria",
+        "digital"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/GwK7zG7XgAI0lRU.jpg-1024x683.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T09:02:53Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1941
+    },
+    {
+      "title": "UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules",
+      "slug": "uba-cant-demand-indemnity-from-blind-customers-before-issuing-atm-cards-nigeria-court-rules",
+      "is_active": false,
+      "summary": "A Nigerian court has ruled that United Bank for Africa (UBA) acted unlawfully and discriminatorily by requiring blind and visually impaired customers to sign an indemnity before receiving an ATM card. Awarding ₦5 million ($3,581.66) in damages to claimant Theophilus Michael Odaudu, the FCT High Court held that the policy violates Nigeria’s Disability Act 2018 and issued a perpetual injunction barring the bank from imposing extra conditions solely because of a customer’s disability.",
+      "content": {
+        "title": "UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules",
+        "subtitle": "",
+        "desc": "A Nigerian court has ruled that United Bank for Africa (UBA) acted unlawfully and discriminatorily by requiring blind and visually impaired customers to sign an indemnity before receiving an ATM card. Awarding ₦5 million ($3,581.66) in damages to claimant Theophilus Michael Odaudu, the FCT High Court held that the policy violates Nigeria’s Disability Act 2018 and issued a perpetual injunction barring the bank from imposing extra conditions solely because of a customer’s disability.",
+        "sections": []
+      },
+      "author_name": "Frank Eleanya",
+      "author_username": null,
+      "tags": [
+        "News",
+        "ATM cards",
+        "Investigation",
+        "Nigeria",
+        "Nigerian court",
+        "UBA",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card",
+      "q": [
+        "africa",
+        "nigeria"
+      ],
+      "img": [
+        "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Screenshot_20261230_104520_Slack-716x1024.webp"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T09:00:28Z",
+      "updated_at": "2026-12-31T14:10:07+00:00",
+      "id": 1942
+    },
+    {
+      "title": "Afrique : une année 2026 record pour les introductions en Bourse, du Kenya au Ghana et au Nigeria",
+      "slug": "afrique-une-annee-2026-record-pour-les-introductions-en-bourse-du-kenya-au-ghana-et-au-nigeria",
+      "is_active": false,
+      "summary": "Douze entreprises ayant d’importantes activités en Afrique ont levé au moins 100 millions de dollars chacune lors d’introductions en Bourse en 2026, pour un total de 5,8 milliards de dollars début décembre, soit plus que sur l’ensemble de la période 2020-2025, selon Renaissance Capital, cité par une tribune publiée par TechMoran (30 décembre 2026). Les Bourses de Nairobi, d’Accra et de Lagos ont accueilli plusieurs cotations, dont celles de Kenya Pipeline Company, de Fidelity Bank Ghana et de Da",
+      "content": {
+        "title": "Afrique : une année 2026 record pour les introductions en Bourse, du Kenya au Ghana et au Nigeria",
+        "subtitle": "",
+        "desc": "Douze entreprises ayant d’importantes activités en Afrique ont levé au moins 100 millions de dollars chacune lors d’introductions en Bourse en 2026, pour un total de 5,8 milliards de dollars début décembre, soit plus que sur l’ensemble de la période 2020-2025, selon Renaissance Capital, cité par une tribune publiée par TechMoran (30 décembre 2026). Les Bourses de Nairobi, d’Accra et de Lagos ont accueilli plusieurs cotations, dont celles de Kenya Pipeline Company, de Fidelity Bank Ghana et de Dangote Petroleum Refinery. La tribune, signée par le contributeur Eric Osiakwan, comporte des approximations que d’autres sources permettent de préciser. 5,8 milliards de dollars levés, selon Renaissance Capital cité par la tribune Dans une tribune publiée par TechMoran le 30 décembre 2026 sous la signature « Contributor », et reprise le même jour par MyJoyOnline, Eric Osiakwan écrit que douze entreprises ayant d’importantes activités africaines ont levé au moins 100 millions de dollars chacune e",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Afrique-une-annee-2026-record-pour-les-introductions-en-Bourse-du-Kenya-au-Ghana-et-au-Nigeria_a2666.html",
+      "q": [
+        "africa",
+        "afrique",
+        "nigeria",
+        "kenya",
+        "ghana",
+        "lagos",
+        "nairobi",
+        "accra"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99216859-69477196.jpg?v=1798704755"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T12:05:00Z",
+      "updated_at": "2026-12-31T14:10:08+00:00",
+      "id": 1943
+    },
+    {
+      "title": "Nigeria : Wellahealth atteint la rentabilité en 2026 grâce à une micro-assurance santé vendue dès 500 nairas par mois",
+      "slug": "nigeria-wellahealth-atteint-la-rentabilite-en-2026-grace-a-une-micro-assurance-sante-vendue-des-500-nairas-par-mois",
+      "is_active": false,
+      "summary": "Wellahealth, startup nigériane de santé numérique fondée en 2017, est devenue rentable en 2026 et a dégagé un EBITDA positif, selon son fondateur et directeur général Ikpeme Neto, cité par TechCabal (30 décembre 2026). Ce redressement, après une perte en 2025, repose notamment sur une micro-assurance santé vendue à partir de 500 nairas par mois via des applications comme PalmPay et Credit Direct. La startup prévoit de lancer cette couverture au Kenya au premier trimestre 2027, avec Zuri Health c",
+      "content": {
+        "title": "Nigeria : Wellahealth atteint la rentabilité en 2026 grâce à une micro-assurance santé vendue dès 500 nairas par mois",
+        "subtitle": "",
+        "desc": "Wellahealth, startup nigériane de santé numérique fondée en 2017, est devenue rentable en 2026 et a dégagé un EBITDA positif, selon son fondateur et directeur général Ikpeme Neto, cité par TechCabal (30 décembre 2026). Ce redressement, après une perte en 2025, repose notamment sur une micro-assurance santé vendue à partir de 500 nairas par mois via des applications comme PalmPay et Credit Direct. La startup prévoit de lancer cette couverture au Kenya au premier trimestre 2027, avec Zuri Health comme l’un de ses partenaires. Une rentabilité déclarée par le fondateur, avec un chiffre d’affaires en hausse de 8 % Selon TechCabal (30 décembre 2026), Wellahealth, qui tirait autrefois plus de 80 % de son activité des organismes de gestion de soins (HMO), a atteint la rentabilité en 2026 après avoir développé son assurance santé à bas coût pour les particuliers, proposée à partir de 500 nairas par mois. Son chiffre d’affaires a progressé de 8 % en nairas en 2026, a déclaré Ikpeme Neto à TechCa",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "business",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-Wellahealth-atteint-la-rentabilite-en-2026-grace-a-une-micro-assurance-sante-vendue-des-500-nairas-par-mois_a2665.html",
+      "q": [
+        "africa",
+        "nigeria",
+        "kenya",
+        "startup"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99216853-69477185.jpg?v=1798704655"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T11:20:00Z",
+      "updated_at": "2026-12-31T14:10:08+00:00",
+      "id": 1944
+    },
+    {
+      "title": "Nigeria : Starlink devient le premier fournisseur d’accès à internet hors opérateurs mobiles, selon les données de la NCC",
+      "slug": "nigeria-starlink-devient-le-premier-fournisseur-dacces-a-internet-hors-operateurs-mobiles-selon-les-donnees-de-la-ncc",
+      "is_active": false,
+      "summary": "Starlink comptait 108 072 abonnés actifs au Nigeria à la fin du troisième trimestre 2026, devant Spectranet (83 615) et FibreOne (60 161), selon les données sur les fournisseurs d’accès à internet publiées par la Nigerian Communications Commission (NCC). Le fournisseur satellite détenait ainsi environ 26 % des 418 358 abonnés actifs de ce segment, qui n’inclut pas les opérateurs mobiles. Après une révision à la baisse des chiffres de Spectranet, Starlink était déjà en tête à la fin du deuxième t",
+      "content": {
+        "title": "Nigeria : Starlink devient le premier fournisseur d’accès à internet hors opérateurs mobiles, selon les données de la NCC",
+        "subtitle": "",
+        "desc": "Starlink comptait 108 072 abonnés actifs au Nigeria à la fin du troisième trimestre 2026, devant Spectranet (83 615) et FibreOne (60 161), selon les données sur les fournisseurs d’accès à internet publiées par la Nigerian Communications Commission (NCC). Le fournisseur satellite détenait ainsi environ 26 % des 418 358 abonnés actifs de ce segment, qui n’inclut pas les opérateurs mobiles. Après une révision à la baisse des chiffres de Spectranet, Starlink était déjà en tête à la fin du deuxième trimestre. 108 072 abonnés actifs, devant Spectranet et FibreOne Selon TechCabal (30 décembre 2026), Starlink est devenu le premier fournisseur d’accès à internet (FAI) du Nigeria au troisième trimestre 2026, avec 108 072 abonnés actifs d’après les données de la NCC. La page « Internet Service Provider Data » du régulateur confirme ce chiffre : les 108 072 abonnés de Starlink Internet Services Nigeria Ltd sont tous comptés comme sans fil, et l’entreprise déclare un seul point de présence. Spectra",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "technologie",
+        "Techafrika"
+      ],
+      "link": "https://www.techafrika.net/Nigeria-Starlink-devient-le-premier-fournisseur-d-acces-a-internet-hors-operateurs-mobiles-selon-les-donnees-de-la-NCC_a2664.html",
+      "q": [
+        "africa",
+        "nigeria",
+        "lagos",
+        "data",
+        "mobile",
+        "internet"
+      ],
+      "img": [
+        "https://www.techafrika.net/photo/art/default/99216848-69477173.jpg?v=1798704551"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T10:32:00Z",
+      "updated_at": "2026-12-31T14:10:08+00:00",
+      "id": 1945
+    },
+    {
+      "title": "12 African tech startups to watch in 2027",
+      "slug": "12-african-tech-startups-to-watch-in-2027",
+      "is_active": false,
+      "summary": "Africa’s tech funding headlines in 2026 have been dominated by big numbers, from Spiro’s e-mobility mega-rounds to Flutterwave’s return to fundraising. But some of the continent’s most interesting companies are being built on far smaller cheques. This list focuses on startups that have raised less than US$3 million in disclosed funding, or nothing at all. [...] The post 12 African tech startups to watch in 2027 appeared first on Disrupt Africa .",
+      "content": {
+        "title": "12 African tech startups to watch in 2027",
+        "subtitle": "",
+        "desc": "Africa’s tech funding headlines in 2026 have been dominated by big numbers, from Spiro’s e-mobility mega-rounds to Flutterwave’s return to fundraising. But some of the continent’s most interesting companies are being built on far smaller cheques. This list focuses on startups that have raised less than US$3 million in disclosed funding, or nothing at all. [...] The post 12 African tech startups to watch in 2027 appeared first on Disrupt Africa .",
+        "sections": []
+      },
+      "author_name": "Tom Jackson",
+      "author_username": null,
+      "tags": [
+        "East Africa",
+        "Features",
+        "North Africa",
+        "Southern Africa",
+        "West Africa",
+        "12 startups to watch",
+        "featured",
+        "Disrupt Africa"
+      ],
+      "link": "https://disruptafrica.com/2026/12/31/12-african-tech-startups-to-watch-in-2027",
+      "q": [
+        "africa",
+        "african",
+        "tech"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T06:00:48Z",
+      "updated_at": "2026-12-31T14:10:11+00:00",
+      "id": 1946
+    },
+    {
+      "title": "Salem King, Hilda Baci, Layi Wasabi among 100 Nigerians celebrated in new RedLantan list",
+      "slug": "salem-king-hilda-baci-layi-wasabi-among-100-nigerians-celebrated-in-new-redlantan-list",
+      "is_active": false,
+      "summary": "The first-ever RedLantan 100 has launched to celebrate professionals making a difference in Nigeria’s marketing, advertising, media, and…",
+      "content": {
+        "title": "Salem King, Hilda Baci, Layi Wasabi among 100 Nigerians celebrated in new RedLantan list",
+        "subtitle": "",
+        "desc": "The first-ever RedLantan 100 has launched to celebrate professionals making a difference in Nigeria’s marketing, advertising, media, and…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/100-nigerians-celebrated-in-redlantan-list",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-97.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T12:53:14Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1947
+    },
+    {
+      "title": "AI blocked your cybersecurity work? Here’s what to do",
+      "slug": "ai-blocked-your-cybersecurity-work-heres-what-to-do",
+      "is_active": false,
+      "summary": "“How do you guys bypass opus5.6 cyber flags??” one user asked on X, referring to Anthropic’s Claude Opus…",
+      "content": {
+        "title": "AI blocked your cybersecurity work? Here’s what to do",
+        "subtitle": "",
+        "desc": "“How do you guys bypass opus5.6 cyber flags??” one user asked on X, referring to Anthropic’s Claude Opus…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "Explainer",
+        "Technext"
+      ],
+      "link": "https://technext24.com/explainer/how-to-get-security-access-on-ai-chatgpt",
+      "q": [
+        "ai",
+        "cybersecurity"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/X_1798687708345.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T11:09:13Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1948
+    },
+    {
+      "title": "These are the Fintech regulations to look out for in 2027",
+      "slug": "these-are-the-fintech-regulations-to-look-out-for-in-2027",
+      "is_active": false,
+      "summary": "As 2026 wraps up, Nigerian fintech companies are heading into the new year with a wave of new…",
+      "content": {
+        "title": "These are the Fintech regulations to look out for in 2027",
+        "subtitle": "",
+        "desc": "As 2026 wraps up, Nigerian fintech companies are heading into the new year with a wave of new…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "Industry Analysis",
+        "Technext"
+      ],
+      "link": "https://technext24.com/industry-analysis/fintech-regulations-look-out-2027",
+      "q": [
+        "fintech"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2023/06/Naira-To-Dollar-Exchange-Rates.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T11:00:00Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1949
+    },
+    {
+      "title": "Zoho data breach exposes customer records, raises risk of payment scams",
+      "slug": "zoho-data-breach-exposes-customer-records-raises-risk-of-payment-scams",
+      "is_active": false,
+      "summary": "Zoho has disclosed that attackers copied information from its customer records after deceiving two employees. Businesses that use…",
+      "content": {
+        "title": "Zoho data breach exposes customer records, raises risk of payment scams",
+        "subtitle": "",
+        "desc": "Zoho has disclosed that attackers copied information from its customer records after deceiving two employees. Businesses that use…",
+        "sections": []
+      },
+      "author_name": "Epiphanus Obia",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/zoho-data-breach-exposes-customer-records",
+      "q": [
+        "data"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/X_1798699059461.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T08:26:52Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1950
+    },
+    {
+      "title": "Here are 2026’s top tech stories",
+      "slug": "here-are-2026s-top-tech-stories",
+      "is_active": false,
+      "summary": "2026 was a particularly eventful year for the technology industry, with some of the biggest conversations centred on…",
+      "content": {
+        "title": "Here are 2026’s top tech stories",
+        "subtitle": "",
+        "desc": "2026 was a particularly eventful year for the technology industry, with some of the biggest conversations centred on…",
+        "sections": []
+      },
+      "author_name": "Arinola Moses",
+      "author_username": null,
+      "tags": [
+        "Review",
+        "editor_pick",
+        "Technext"
+      ],
+      "link": "https://technext24.com/reviews/here-are-2026s-top-tech-stories",
+      "q": [
+        "technology",
+        "tech"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/06/lonnn.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T08:22:14Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1951
+    },
+    {
+      "title": "Nigeria new approach to Security",
+      "slug": "nigeria-new-approach-to-security",
+      "is_active": false,
+      "summary": "",
+      "content": {
+        "title": "Nigeria new approach to Security",
+        "subtitle": "",
+        "desc": "",
+        "sections": []
+      },
+      "author_name": "Joshua Fagbemi",
+      "author_username": null,
+      "tags": [
+        "Newsletters",
+        "Technext"
+      ],
+      "link": "https://technext24.com/newsletters/nigeria-new-approach-to-security",
+      "q": [
+        "nigeria"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T07:17:30Z",
+      "updated_at": "2026-12-31T14:10:13+00:00",
+      "id": 1952
+    },
+    {
+      "title": "Nigeria : les réformes de Tinubu à l'épreuve des urnes [Business Africa]",
+      "slug": "nigeria-les-reformes-de-tinubu-a-l-epreuve-des-urnes-business-africa",
+      "is_active": false,
+      "summary": "Le 16 janvier, les Nigérians seront appelés aux urnes pour élire leur prochain président. Un scrutin déterminant pour l'avenir de ces réformes économiques",
+      "content": {
+        "title": "Nigeria : les réformes de Tinubu à l'épreuve des urnes [Business Africa]",
+        "subtitle": "",
+        "desc": "Le 16 janvier, les Nigérians seront appelés aux urnes pour élire leur prochain président. Un scrutin déterminant pour l'avenir de ces réformes économiques",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Ronald Lwere Kato)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/31/nigeria-les-reformes-de-tinubu-a-lepreuve-des-urnes-business-africa",
+      "q": [
+        "africa",
+        "nigeria"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/02/85/95/640x360_cmsv2_1e46d04a-55da-5cb3-a337-6bc7fe0d839b-10028595.jpg?1796898731"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T12:09:00Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1953
+    },
+    {
+      "title": "Kenya : des crayons en papier recyclé font germer des plantes",
+      "slug": "kenya-des-crayons-en-papier-recycle-font-germer-des-plantes",
+      "is_active": false,
+      "summary": "Une entreprise kényane transforme de vieux journaux en crayons contenant des graines. Une fois devenus trop courts pour écrire, ils peuvent être plantés afin de faire pousser des arbres, des légumes ou des plantes aromatiques.",
+      "content": {
+        "title": "Kenya : des crayons en papier recyclé font germer des plantes",
+        "subtitle": "",
+        "desc": "Une entreprise kényane transforme de vieux journaux en crayons contenant des graines. Une fois devenus trop courts pour écrire, ils peuvent être plantés afin de faire pousser des arbres, des légumes ou des plantes aromatiques.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Rédaction Africanews)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/31/kenya-des-crayons-en-papier-recycle-font-germer-des-plantes",
+      "q": [
+        "kenya"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/35/44/640x360_cmsv2_e5d4807e-8df0-57d5-b09c-a19f707db25a-10053544.jpg?1798699760"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T11:38:06Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1954
+    },
+    {
+      "title": "AGOA : Trump retire l’Afrique du Sud et le Rwanda du dispositif commercial préférentiel américain",
+      "slug": "agoa-trump-retire-lafrique-du-sud-et-le-rwanda-du-dispositif-commercial-preferentiel-americain",
+      "is_active": false,
+      "summary": "Le président américain Donald Trump a signé un décret mettant fin aux avantages commerciaux accordés à l’Afrique du Sud et au Rwanda dans le cadre de l’AGOA. La mesure entre en vigueur ce jeudi 1er janvier 2027 et prive les deux pays d’un accès préférentiel au marché américain.",
+      "content": {
+        "title": "AGOA : Trump retire l’Afrique du Sud et le Rwanda du dispositif commercial préférentiel américain",
+        "subtitle": "",
+        "desc": "Le président américain Donald Trump a signé un décret mettant fin aux avantages commerciaux accordés à l’Afrique du Sud et au Rwanda dans le cadre de l’AGOA. La mesure entre en vigueur ce jeudi 1er janvier 2027 et prive les deux pays d’un accès préférentiel au marché américain.",
+        "sections": []
+      },
+      "author_name": "editorial@africanews.com (Ali Bamba)",
+      "author_username": null,
+      "tags": [
+        "Africanews - Français"
+      ],
+      "link": "http://fr.africanews.com/2026/12/31/agoa-trump-retire-lafrique-du-sud-et-le-rwanda-du-dispositif-commercial-preferentiel-ameri",
+      "q": [
+        "afrique",
+        "rwanda"
+      ],
+      "img": [
+        "http://images.euronews.com/articles/stories/10/05/35/61/640x360_cmsv2_c4322c0c-78f9-5bb2-a3bb-91faf78abfe9-10053561.jpg?1798701609"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T09:46:14Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1955
+    },
+    {
+      "title": "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
+      "slug": "secretariat-general-de-lonu-antonio-guterres-un-defenseur-affiche-de-lafrique-mais-qui-a-peu-pese-sur-son-sort",
+      "is_active": false,
+      "summary": "C'est l'heure du bilan pour Antonio Guterres, qui achève son mandat de secrétaire général après dix années à la tête des Nations unies. Grand défenseur de l'Afrique, il a multiplié les déclarations de soutien au continent, pour dénoncer sa marginalisation sur la scène internationale. Mais sous sa direction, les crises sécuritaires se sont multipliées et l'ONU a été contournée par les grandes puissances.",
+      "content": {
+        "title": "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
+        "subtitle": "",
+        "desc": "C'est l'heure du bilan pour Antonio Guterres, qui achève son mandat de secrétaire général après dix années à la tête des Nations unies. Grand défenseur de l'Afrique, il a multiplié les déclarations de soutien au continent, pour dénoncer sa marginalisation sur la scène internationale. Mais sous sa direction, les crises sécuritaires se sont multipliées et l'ONU a été contournée par les grandes puissances.",
+        "sections": []
+      },
+      "author_name": "Clothilde Hazard",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261231-secr%C3%A9tariat-g%C3%A9n%C3%A9ral-de-l-onu-antonio-guterres-un-d%C3%A9fenseur-affich%C3%A9-de-l-afrique-mais-qui-a-peu-pes%C3%A9-sur-son-sort",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/f3ba074c-04f6-11f2-9ee8-595a5dbdf734/w:1024/p:16x9/AP26045415785379.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T10:13:31Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1956
+    },
+    {
+      "title": "Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique",
+      "slug": "afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strategique",
+      "is_active": false,
+      "summary": "L'Afrique est particulièrement exposée aux cyberattaques. La dernière notable en date a visé la Banque ouest-africaine de développement (BOAD) basée à Lomé. Or, l’intelligence artificielle est à l’origine de plus de la moitié de ces cyberinfractions qui explosent littéralement sur le continent.",
+      "content": {
+        "title": "Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique",
+        "subtitle": "",
+        "desc": "L'Afrique est particulièrement exposée aux cyberattaques. La dernière notable en date a visé la Banque ouest-africaine de développement (BOAD) basée à Lomé. Or, l’intelligence artificielle est à l’origine de plus de la moitié de ces cyberinfractions qui explosent littéralement sur le continent.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20261231-afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strat%C3%A9gique",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/302e2f72-28d2-11ea-a09a-005056bff430/w:1024/p:16x9/2017-05-13t173515z_304122399_rc199e77ae50_rtrmadp_3_cyber-attack_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T11:07:11Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1957
+    },
+    {
+      "title": "Rétrospectives: les Lions de l’Atlas du Maroc, une année au goût d’inachevé",
+      "slug": "retrospectives-les-lions-de-latlas-du-maroc-une-annee-au-gout-dinacheve",
+      "is_active": false,
+      "summary": "Quart de finaliste du Mondial, finaliste malheureux de la CAN et septième au classement FIFA : le Maroc a confirmé sa place parmi les grandes nations du football. Mais les Lions de l’Atlas terminent 2026 sans trophée.",
+      "content": {
+        "title": "Rétrospectives: les Lions de l’Atlas du Maroc, une année au goût d’inachevé",
+        "subtitle": "",
+        "desc": "Quart de finaliste du Mondial, finaliste malheureux de la CAN et septième au classement FIFA : le Maroc a confirmé sa place parmi les grandes nations du football. Mais les Lions de l’Atlas terminent 2026 sans trophée.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique foot",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique-foot/20261231-r%C3%A9trospectives-les-lions-de-l-atlas-du-maroc-une-ann%C3%A9e-au-go%C3%BBt-d-inachev%C3%A9",
+      "q": [
+        "maroc"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/622ad540-0366-11f2-893d-c96e65c7c051/w:1024/p:16x9/AFP-20260709-B9T63U3-v1-HighRes-FblWc2026Match97FraMar.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T06:20:23Z",
+      "updated_at": "2026-12-31T14:10:18+00:00",
+      "id": 1958
     }
   ]
 }
