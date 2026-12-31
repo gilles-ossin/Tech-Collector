@@ -44634,6 +44634,34 @@
         "tech"
       ],
       "id": 1787
+    },
+    {
+      "title": "NEXTEN Summit 2027",
+      "slug": "nexten-summit-2027",
+      "is_active": false,
+      "description": "Tech conference in Accra, Ghana",
+      "event_date": "2027-12-01",
+      "location": "Accra",
+      "type": "Conférence",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/nexten-summit-2027-withon63",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:NEXTEN%2520Summit%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25201-2%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Accra%252C%2520Ghana,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T18:07:41+00:00",
+      "updated_at": "2026-12-31T18:07:41+00:00",
+      "eventDate": "2027-12-01",
+      "q": [
+        "conference",
+        "summit",
+        "ghana",
+        "accra",
+        "tech"
+      ],
+      "id": 1788
     }
   ]
 }
