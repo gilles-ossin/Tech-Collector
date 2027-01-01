@@ -16,7 +16,7 @@
     "package_manager_command": "pip install scrapling",
     "version": "v0.5.4",
     "license": "BSD-3-Clause",
-    "stars": 111239,
+    "stars": 111295,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Karim shoair",
@@ -24,12 +24,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2027-01-01T07:36:45Z",
+    "updated_at": "2027-01-01T20:20:35Z",
     "reviews": [],
     "q": [
       "location:egypt"
     ],
-    "last_activity": "2026-12-31T22:11:19Z"
+    "last_activity": "2027-01-01T17:05:30Z"
   },
   {
     "id": 26898879,
@@ -48,7 +48,7 @@
     "package_manager_command": "",
     "version": "v20230903",
     "license": "MIT",
-    "stars": 81301,
+    "stars": 81304,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "AwesomeData",
@@ -56,12 +56,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2014-11-20T06:20:50Z",
-    "updated_at": "2027-01-01T07:08:43Z",
+    "updated_at": "2027-01-01T20:02:44Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-31T19:29:01Z"
+    "last_activity": "2027-01-01T17:33:33Z"
   },
   {
     "id": 49594603,
@@ -80,7 +80,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 24225,
+    "stars": 24226,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Abhishek B.",
@@ -88,7 +88,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-01-13T18:53:25Z",
-    "updated_at": "2026-12-31T19:55:10Z",
+    "updated_at": "2027-01-01T10:56:39Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -112,7 +112,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 22812,
+    "stars": 22815,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Deepak",
@@ -120,7 +120,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-09-17T11:15:29Z",
-    "updated_at": "2026-12-31T22:43:06Z",
+    "updated_at": "2027-01-01T15:26:23Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -144,7 +144,7 @@
     "package_manager_command": "npm install cesium",
     "version": "1.148.1",
     "license": "Apache-2.0",
-    "stars": 16168,
+    "stars": 16172,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Cesium",
@@ -152,12 +152,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2012-03-02T22:27:14Z",
-    "updated_at": "2026-12-31T17:37:59Z",
+    "updated_at": "2027-01-01T16:35:15Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2027-01-01T01:36:56Z"
+    "last_activity": "2027-01-01T19:27:26Z"
   },
   {
     "id": 85325902,
@@ -184,7 +184,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-03-17T15:18:39Z",
-    "updated_at": "2026-12-31T06:16:41Z",
+    "updated_at": "2027-01-01T14:04:24Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -208,7 +208,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 12615,
+    "stars": 12618,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Manis DJEMMANE",
@@ -216,7 +216,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-09-01T03:41:47Z",
-    "updated_at": "2026-12-31T12:45:21Z",
+    "updated_at": "2027-01-01T20:24:15Z",
     "reviews": [],
     "q": [
       "location:algeria"
@@ -240,7 +240,7 @@
     "package_manager_command": "pip install pocket-tts",
     "version": "v4.0.2",
     "license": "MIT",
-    "stars": 10797,
+    "stars": 10802,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "kyutai",
@@ -248,7 +248,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-07T17:33:32Z",
-    "updated_at": "2027-01-01T00:02:04Z",
+    "updated_at": "2027-01-01T20:13:25Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -272,7 +272,7 @@
     "package_manager_command": "pip install countrystatecity-api",
     "version": "v6.6.0-export.3",
     "license": "ODbL-1.0",
-    "stars": 10114,
+    "stars": 10116,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Darshan Gada",
@@ -280,12 +280,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-07-20T14:13:45Z",
-    "updated_at": "2026-12-31T20:44:23Z",
+    "updated_at": "2027-01-01T19:35:32Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-31T08:04:39Z"
+    "last_activity": "2027-01-01T20:24:06Z"
   },
   {
     "id": 697193688,
@@ -304,7 +304,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "",
-    "stars": 9114,
+    "stars": 9115,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "codeman008",
@@ -312,7 +312,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-09-27T08:40:59Z",
-    "updated_at": "2027-01-01T03:58:57Z",
+    "updated_at": "2027-01-01T16:58:21Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -400,7 +400,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 4028,
+    "stars": 4029,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Jonathan Becker",
@@ -408,7 +408,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-11-22T16:59:25Z",
-    "updated_at": "2027-01-01T01:42:42Z",
+    "updated_at": "2027-01-01T17:17:57Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -473,7 +473,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-05-27T07:29:57Z",
-    "updated_at": "2026-12-31T02:34:35Z",
+    "updated_at": "2027-01-01T10:57:42Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -497,7 +497,7 @@
     "package_manager_command": "npm install npm@12.1.0",
     "version": "v0.38.6",
     "license": "AGPL-3.0",
-    "stars": 3021,
+    "stars": 3023,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "OpenFront",
@@ -505,12 +505,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-12-12T01:27:03Z",
-    "updated_at": "2026-12-31T04:19:43Z",
+    "updated_at": "2027-01-01T16:39:02Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2027-01-01T01:41:43Z"
+    "last_activity": "2027-01-01T20:29:05Z"
   },
   {
     "id": 382113082,
@@ -569,7 +569,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2024-06-25T08:39:37Z",
-    "updated_at": "2027-01-01T02:22:13Z",
+    "updated_at": "2027-01-01T14:58:00Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -593,7 +593,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "CC0-1.0",
-    "stars": 2465,
+    "stars": 2466,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "A.R.P. Syndicate",
@@ -601,12 +601,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2023-01-02T10:17:04Z",
-    "updated_at": "2026-12-30T09:20:05Z",
+    "updated_at": "2027-01-01T12:27:44Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-25T01:12:53Z"
+    "last_activity": "2027-01-01T09:52:39Z"
   },
   {
     "id": 8635720,
@@ -817,7 +817,7 @@
     "package_manager_command": "composer require rinvex/countries",
     "version": "",
     "license": "MIT",
-    "stars": 1738,
+    "stars": 1739,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Rinvex",
@@ -825,7 +825,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2016-08-18T23:21:22Z",
-    "updated_at": "2026-12-29T15:07:02Z",
+    "updated_at": "2027-01-01T09:53:41Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -926,7 +926,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T08:25:41Z"
+    "last_activity": "2027-01-01T16:55:57Z"
   },
   {
     "id": 381042690,
@@ -1201,7 +1201,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "GPL-3.0",
-    "stars": 997,
+    "stars": 998,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Eric Butler",
@@ -1209,7 +1209,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2011-01-25T07:46:58Z",
-    "updated_at": "2026-12-27T04:36:53Z",
+    "updated_at": "2027-01-01T13:57:04Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -1278,7 +1278,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2027-01-01T04:39:52Z"
+    "last_activity": "2027-01-01T18:51:06Z"
   },
   {
     "id": 461051163,
@@ -1425,7 +1425,7 @@
     "package_manager_command": "",
     "version": "0.1.8",
     "license": "",
-    "stars": 791,
+    "stars": 792,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "James Curley",
@@ -1433,7 +1433,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2014-08-01T20:03:48Z",
-    "updated_at": "2026-12-18T11:37:30Z",
+    "updated_at": "2027-01-01T18:11:00Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1457,7 +1457,7 @@
     "package_manager_command": "npm install pm2",
     "version": "2.4.5",
     "license": "",
-    "stars": 789,
+    "stars": 790,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Hector Manuel",
@@ -1465,7 +1465,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-07-02T13:52:37Z",
-    "updated_at": "2026-12-31T17:50:39Z",
+    "updated_at": "2027-01-01T12:08:55Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1585,7 +1585,7 @@
     "package_manager_command": "",
     "version": "v3.1.0",
     "license": "GPL-3.0",
-    "stars": 677,
+    "stars": 678,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "metrodroid",
@@ -1593,7 +1593,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-07-02T13:10:08Z",
-    "updated_at": "2026-12-29T05:49:42Z",
+    "updated_at": "2027-01-01T13:49:03Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
@@ -1694,7 +1694,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-30T15:35:31Z"
+    "last_activity": "2027-01-01T14:55:21Z"
   },
   {
     "id": 98539507,
@@ -1713,7 +1713,7 @@
     "package_manager_command": "pip install pysits",
     "version": "v2.0.0",
     "license": "GPL-2.0",
-    "stars": 566,
+    "stars": 567,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "e-sensing",
@@ -1721,7 +1721,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2017-07-27T13:32:40Z",
-    "updated_at": "2026-12-30T17:14:16Z",
+    "updated_at": "2027-01-01T14:34:46Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1745,7 +1745,7 @@
     "package_manager_command": "",
     "version": "1.11.0",
     "license": "AGPL-3.0",
-    "stars": 565,
+    "stars": 563,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Nicolas Constant",
@@ -1753,7 +1753,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2018-03-13T02:05:13Z",
-    "updated_at": "2026-12-28T05:46:29Z",
+    "updated_at": "2027-01-01T18:08:53Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -1809,7 +1809,7 @@
     "package_manager_command": "pip install pyarabic",
     "version": "v0.6.16",
     "license": "GPL-3.0",
-    "stars": 506,
+    "stars": 507,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Taha Zerrouki (طه زروقي )",
@@ -1817,12 +1817,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2014-02-17T10:59:29Z",
-    "updated_at": "2026-12-27T12:52:38Z",
+    "updated_at": "2027-01-01T18:42:10Z",
     "reviews": [],
     "q": [
       "location:algeria"
     ],
-    "last_activity": "2026-12-31T23:05:44Z"
+    "last_activity": "2027-01-01T18:11:44Z"
   },
   {
     "id": 85306999,
@@ -2001,7 +2001,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 419,
+    "stars": 421,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Stas Kulesh",
@@ -2009,12 +2009,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-03-23T21:44:30Z",
-    "updated_at": "2027-01-01T00:26:41Z",
+    "updated_at": "2027-01-01T18:56:36Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2027-01-01T05:08:22Z"
+    "last_activity": "2027-01-01T12:39:47Z"
   },
   {
     "id": 99534860,
@@ -2046,7 +2046,7 @@
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-31T09:43:15Z"
+    "last_activity": "2027-01-01T15:49:26Z"
   },
   {
     "id": 89657511,
@@ -2078,7 +2078,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-31T18:27:53Z"
+    "last_activity": "2027-01-01T18:47:30Z"
   },
   {
     "id": 1268625099,
@@ -2122,14 +2122,14 @@
     "primary_language": "TypeScript",
     "supported_frameworks": "",
     "country": "",
-    "description": "Live weather satellite imagery for your desktop background",
+    "description": "Live weather satellite imagery as your desktop wallpaper, for Windows and Mac",
     "code_snippet": "",
     "documentation_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
     "github_url": "https://github.com/KYDronePilot/SpaceEye",
     "package_manager_command": "",
     "version": "v3.0.2",
     "license": "MIT",
-    "stars": 373,
+    "stars": 377,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Michael Galliers",
@@ -2137,12 +2137,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2020-05-19T21:31:02Z",
-    "updated_at": "2027-01-01T03:12:03Z",
+    "updated_at": "2027-01-01T17:45:42Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2027-01-01T03:46:17Z"
+    "last_activity": "2027-01-01T18:51:15Z"
   },
   {
     "id": 41017333,
@@ -2418,7 +2418,7 @@
     "package_manager_command": "npm install cp",
     "version": "v1.24.4",
     "license": "AGPL-3.0",
-    "stars": 288,
+    "stars": 289,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Ken Lasko",
@@ -2426,12 +2426,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-01-19T19:18:27Z",
-    "updated_at": "2026-12-31T20:36:36Z",
+    "updated_at": "2027-01-01T13:37:31Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-31T21:30:11Z"
+    "last_activity": "2027-01-01T20:30:34Z"
   },
   {
     "id": 50264169,
@@ -2482,7 +2482,7 @@
     "package_manager_command": "",
     "version": "2.49.0",
     "license": "",
-    "stars": 273,
+    "stars": 274,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Arelle",
@@ -2490,7 +2490,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2011-06-08T18:33:19Z",
-    "updated_at": "2026-12-31T08:19:56Z",
+    "updated_at": "2027-01-01T10:03:19Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2514,7 +2514,7 @@
     "package_manager_command": "",
     "version": "v1.2.0",
     "license": "",
-    "stars": 270,
+    "stars": 271,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "rOpenSci",
@@ -2522,7 +2522,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-06-14T18:50:13Z",
-    "updated_at": "2026-12-25T14:05:53Z",
+    "updated_at": "2027-01-01T12:15:40Z",
     "reviews": [],
     "q": [
       "africa package"
@@ -2559,7 +2559,7 @@
     "q": [
       "africa in:readme package"
     ],
-    "last_activity": "2026-12-31T11:52:34Z"
+    "last_activity": "2027-01-01T20:29:14Z"
   },
   {
     "id": 464139190,
@@ -2850,6 +2850,38 @@
     "last_activity": "2025-12-01T17:07:49Z"
   },
   {
+    "id": 7594081,
+    "title": "country-list",
+    "slug": "datasets-country-list",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "Python",
+    "supported_frameworks": "",
+    "country": "",
+    "description": "List of all countries in the world with their ISO 2 digit codes (ISO 3166-1) as CSV",
+    "code_snippet": "  import pandas as pd\n  df = pd.read_csv(\"data.csv\", keep_default_na=False)",
+    "documentation_url": "http://datahub.io/core/country-list",
+    "github_url": "https://github.com/datasets/country-list",
+    "package_manager_command": "",
+    "version": "",
+    "license": "",
+    "stars": 194,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "Curated open data",
+    "author_slug": "datasets",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2013-01-13T21:49:33Z",
+    "updated_at": "2026-12-19T01:33:43Z",
+    "reviews": [],
+    "q": [
+      "africa in:readme package"
+    ],
+    "last_activity": "2027-01-01T18:07:50Z"
+  },
+  {
     "id": 983536746,
     "title": "phonextract",
     "slug": "thakur2309-phonextract",
@@ -2874,7 +2906,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2025-05-14T14:25:49Z",
-    "updated_at": "2026-12-31T10:09:16Z",
+    "updated_at": "2027-01-01T16:51:53Z",
     "reviews": [],
     "q": [
       "africa in:readme package"
@@ -2976,38 +3008,6 @@
       "location:uganda"
     ],
     "last_activity": "2026-12-31T10:38:31Z"
-  },
-  {
-    "id": 29466157,
-    "title": "ctv-archaeology",
-    "slug": "benmarwick-ctv-archaeology",
-    "type": "sdk",
-    "is_active": true,
-    "category": "utility",
-    "primary_language": "R",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "CRAN Task View: Archaeological Science",
-    "code_snippet": "",
-    "documentation_url": "https://cran.r-project.org/web/packages/docxtractr",
-    "github_url": "https://github.com/benmarwick/ctv-archaeology",
-    "package_manager_command": "",
-    "version": "v1.0.0",
-    "license": "",
-    "stars": 174,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "Ben Marwick",
-    "author_slug": "benmarwick",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2015-01-19T10:44:41Z",
-    "updated_at": "2026-12-23T17:50:43Z",
-    "reviews": [],
-    "q": [
-      "africa in:readme package"
-    ],
-    "last_activity": "2026-12-13T04:14:08Z"
   },
   {
     "id": 25261082,
@@ -3222,7 +3222,7 @@
     "package_manager_command": "pip install africastalking",
     "version": "v2.0.3",
     "license": "MIT",
-    "stars": 163,
+    "stars": 164,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Africa's Talking",
@@ -3230,7 +3230,7 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2015-12-01T13:52:58Z",
-    "updated_at": "2026-12-02T15:08:59Z",
+    "updated_at": "2027-01-01T09:19:04Z",
     "reviews": [],
     "q": [
       "africa in:readme package",
@@ -4362,7 +4362,7 @@
     "q": [
       "africa package"
     ],
-    "last_activity": "2026-12-31T09:22:03Z"
+    "last_activity": "2027-01-01T13:27:07Z"
   },
   {
     "id": 58731130,
@@ -4669,7 +4669,7 @@
     "package_manager_command": "",
     "version": "",
     "license": "MIT",
-    "stars": 56,
+    "stars": 57,
     "reviews_count": 0,
     "average_rating": 0.0,
     "author_name": "Oso Ayotunde",
@@ -4677,12 +4677,12 @@
     "author_verified": 0,
     "status": "pending",
     "created_at": "2026-05-01T22:49:25Z",
-    "updated_at": "2026-12-20T22:36:36Z",
+    "updated_at": "2027-01-01T09:59:53Z",
     "reviews": [],
     "q": [
       "mobile money africa in:name,description,topics,readme"
     ],
-    "last_activity": "2026-12-18T01:59:19Z"
+    "last_activity": "2027-01-01T12:17:43Z"
   },
   {
     "id": 123297752,
@@ -4938,7 +4938,7 @@
     "q": [
       "african api in:name,description,topics"
     ],
-    "last_activity": "2026-12-31T18:40:52Z"
+    "last_activity": "2027-01-01T18:14:24Z"
   },
   {
     "id": 1062053382,
@@ -5391,6 +5391,42 @@
     "last_activity": "2026-07-01T15:09:26Z"
   },
   {
+    "id": 1273421576,
+    "title": "cheki",
+    "slug": "1rb-cheki",
+    "type": "sdk",
+    "is_active": true,
+    "category": "fintech",
+    "primary_language": "TypeScript",
+    "supported_frameworks": "Next.js",
+    "country": "",
+    "description": "Ethiopian bank receipt verifier: check CBE, Telebirr, BOA, M-Pesa, Dashen, Awash and eBirr receipts with the bank. Free, open source, REST API + SDKs.",
+    "code_snippet": "{\n  \"success\": true,\n  \"verified\": true,",
+    "documentation_url": "https://cheki.et/docs",
+    "github_url": "https://github.com/1RB/cheki",
+    "package_manager_command": "npm install cheki-verify",
+    "version": "v1.6.0",
+    "license": "MIT",
+    "stars": 41,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "ray",
+    "author_slug": "1rb",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-06-18T14:02:41Z",
+    "updated_at": "2027-01-01T07:54:45Z",
+    "reviews": [],
+    "q": [
+      "africa sdk in:name,description,topics",
+      "topic:africa topic:sdk",
+      "topic:africa topic:api",
+      "topic:africa topic:fintech",
+      "topic:mpesa"
+    ],
+    "last_activity": "2027-01-01T19:19:55Z"
+  },
+  {
     "id": 1241348820,
     "title": "togolm",
     "slug": "omarfarouk228-togolm",
@@ -5518,42 +5554,6 @@
       "topic:mpesa"
     ],
     "last_activity": "2025-02-25T10:28:54Z"
-  },
-  {
-    "id": 1273421576,
-    "title": "cheki",
-    "slug": "1rb-cheki",
-    "type": "sdk",
-    "is_active": true,
-    "category": "fintech",
-    "primary_language": "TypeScript",
-    "supported_frameworks": "Next.js",
-    "country": "",
-    "description": "Ethiopian bank receipt verifier: check CBE, Telebirr, BOA, M-Pesa, Dashen, Awash and eBirr receipts with the bank. Free, open source, REST API + SDKs.",
-    "code_snippet": "{\n  \"success\": true,\n  \"verified\": true,",
-    "documentation_url": "https://cheki.et/docs",
-    "github_url": "https://github.com/1RB/cheki",
-    "package_manager_command": "npm install cheki-verify",
-    "version": "v1.6.0",
-    "license": "MIT",
-    "stars": 40,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "ray",
-    "author_slug": "1rb",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2026-06-18T14:02:41Z",
-    "updated_at": "2026-12-31T14:31:12Z",
-    "reviews": [],
-    "q": [
-      "africa sdk in:name,description,topics",
-      "topic:africa topic:sdk",
-      "topic:africa topic:api",
-      "topic:africa topic:fintech",
-      "topic:mpesa"
-    ],
-    "last_activity": "2027-01-01T03:50:41Z"
   },
   {
     "id": 537215909,
@@ -7328,6 +7328,38 @@
     "last_activity": "2026-06-12T14:25:38Z"
   },
   {
+    "id": 1252530429,
+    "title": "RwandaHub",
+    "slug": "mordekai32-rwandahub",
+    "type": "sdk",
+    "is_active": true,
+    "category": "utility",
+    "primary_language": "JavaScript",
+    "supported_frameworks": "",
+    "country": "Rwanda",
+    "description": "",
+    "code_snippet": "",
+    "documentation_url": "https://rwandamarket.vercel.app",
+    "github_url": "https://github.com/Mordekai32/RwandaHub",
+    "package_manager_command": "",
+    "version": "",
+    "license": "",
+    "stars": 19,
+    "reviews_count": 0,
+    "average_rating": 0.0,
+    "author_name": "UKOBUKEYE Mordekai",
+    "author_slug": "mordekai32",
+    "author_verified": 0,
+    "status": "pending",
+    "created_at": "2026-05-28T16:00:57Z",
+    "updated_at": "2026-06-02T10:01:52Z",
+    "reviews": [],
+    "q": [
+      "mobile money africa in:name,description,topics,readme"
+    ],
+    "last_activity": "2026-05-30T07:24:58Z"
+  },
+  {
     "id": 663748366,
     "title": "africa-payment-sdk-node",
     "slug": "tecafrik-git-africa-payment-sdk-node",
@@ -8097,7 +8129,7 @@
       "africa sdk in:name,description,topics",
       "topic:africa topic:sdk"
     ],
-    "last_activity": "2027-01-01T05:35:41Z"
+    "last_activity": "2027-01-01T20:28:09Z"
   },
   {
     "id": 492270248,
@@ -9617,37 +9649,5 @@
       "topic:paystack"
     ],
     "last_activity": "2026-01-18T23:01:05Z"
-  },
-  {
-    "id": 1040332766,
-    "title": "paylink",
-    "slug": "payelink-paylink",
-    "type": "sdk",
-    "is_active": true,
-    "category": "fintech",
-    "primary_language": "Python",
-    "supported_frameworks": "",
-    "country": "",
-    "description": "A payment framework that helps developers easily integrate payments into their AI agents and apps.",
-    "code_snippet": "",
-    "documentation_url": "https://img.shields.io/badge/Documentation-📖-green",
-    "github_url": "https://github.com/payelink/paylink",
-    "package_manager_command": "",
-    "version": "",
-    "license": "MIT",
-    "stars": 10,
-    "reviews_count": 0,
-    "average_rating": 0.0,
-    "author_name": "PayeLink",
-    "author_slug": "payelink",
-    "author_verified": 0,
-    "status": "pending",
-    "created_at": "2025-08-18T20:13:59Z",
-    "updated_at": "2026-12-11T17:59:51Z",
-    "reviews": [],
-    "q": [
-      "topic:mpesa"
-    ],
-    "last_activity": "2025-11-30T14:48:11Z"
   }
 ]
