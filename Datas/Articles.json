@@ -61409,6 +61409,230 @@
       "created_at": "2026-12-31T17:44:43Z",
       "updated_at": "2026-12-31T21:16:47+00:00",
       "id": 1963
+    },
+    {
+      "title": "CBN gives banks till September 2027 to move transaction data home",
+      "slug": "cbn-gives-banks-till-september-2027-to-move-transaction-data-home",
+      "is_active": false,
+      "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to host the data, the extension gives financial institutions more time to finalise contracts, test systems, and complete migrations without disrupting live payments.",
+      "content": {
+        "title": "CBN gives banks till September 2027 to move transaction data home",
+        "subtitle": "",
+        "desc": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to host the data, the extension gives financial institutions more time to finalise contracts, test systems, and complete migrations without disrupting live payments.",
+        "sections": []
+      },
+      "author_name": "Frank Eleanya",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Enterprise & Policy",
+        "CBN",
+        "data localisation",
+        "NIBSS",
+        "Nigeria",
+        "NITDA",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027",
+      "q": [
+        "nigeria",
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T22:43:32Z",
+      "updated_at": "2027-01-01T06:06:44+00:00",
+      "id": 1964
+    },
+    {
+      "title": "Santé numérique : le dossier patient informatisé du Sénégal passe à 834 810 patients en 2026",
+      "slug": "sante-numerique-le-dossier-patient-informatise-du-senegal-passe-a-834-810-patients-en-2026",
+      "is_active": false,
+      "summary": "Dossier patient informatisé étendu à 834 810 patients, data center ministériel, 141 analystes de données, neuf scanners et six IRM attendues : le bilan numérique 2026 du ministère de la Santé.",
+      "content": {
+        "title": "Santé numérique : le dossier patient informatisé du Sénégal passe à 834 810 patients en 2026",
+        "subtitle": "",
+        "desc": "Dossier patient informatisé étendu à 834 810 patients, data center ministériel, 141 analystes de données, neuf scanners et six IRM attendues : le bilan numérique 2026 du ministère de la Santé.",
+        "sections": []
+      },
+      "author_name": "La Rédaction",
+      "author_username": null,
+      "tags": [
+        "Actualités Sénégal",
+        "Sénégal",
+        "Technologie",
+        "Social Net Link - Technologie"
+      ],
+      "link": "https://www.socialnetlink.org/2026/12/31/sante-numerique-senegal-dossier-patient-informatise-834810-patients-2026",
+      "q": [
+        "data"
+      ],
+      "img": [],
+      "status": "pending",
+      "created_at": "2026-12-31T22:47:46Z",
+      "updated_at": "2027-01-01T06:06:46+00:00",
+      "id": 1965
+    },
+    {
+      "title": "CBN extends deadline for banks, fintechs to localise their data to September 30",
+      "slug": "cbn-extends-deadline-for-banks-fintechs-to-localise-their-data-to-september-30",
+      "is_active": false,
+      "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks, fintechs, and other payment service providers…",
+      "content": {
+        "title": "CBN extends deadline for banks, fintechs to localise their data to September 30",
+        "subtitle": "",
+        "desc": "The Central Bank of Nigeria (CBN) has extended the deadline for banks, fintechs, and other payment service providers…",
+        "sections": []
+      },
+      "author_name": "Mubarak Bankole",
+      "author_username": null,
+      "tags": [
+        "News",
+        "Technext"
+      ],
+      "link": "https://technext24.com/news/cbn-extends-data-localisation-september-30",
+      "q": [
+        "nigeria",
+        "data"
+      ],
+      "img": [
+        "https://technext24.com/wp-content/uploads/2026/12/image-103.png"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T22:43:19Z",
+      "updated_at": "2027-01-01T06:06:48+00:00",
+      "id": 1966
+    },
+    {
+      "title": "Cyberattaque /BOAD: Zoom sur LockBit, l’hydre de Lerne LockBit impitoyable face aux données",
+      "slug": "cyberattaque-boad-zoom-sur-lockbit-lhydre-de-lerne-lockbit-impitoyable-face-aux-donnees",
+      "is_active": false,
+      "summary": "[DIGITAL Business Africa] – LockBit, l’identifiant qui hante les administrations. Derrière ce nom, se dissimule un groupe de hackers rusés. Leur dernière victime: la Banque Ouest-Africaine de Développement (BOAD). L’institution a confirmé fin décembre 2026, avoir identifié un incident de cybersécurité de type rançongiciel (ransomware), accompagné d’une divulgation non autorisée de données, observée sur des […]",
+      "content": {
+        "title": "Cyberattaque /BOAD: Zoom sur LockBit, l’hydre de Lerne LockBit impitoyable face aux données",
+        "subtitle": "",
+        "desc": "[DIGITAL Business Africa] – LockBit, l’identifiant qui hante les administrations. Derrière ce nom, se dissimule un groupe de hackers rusés. Leur dernière victime: la Banque Ouest-Africaine de Développement (BOAD). L’institution a confirmé fin décembre 2026, avoir identifié un incident de cybersécurité de type rançongiciel (ransomware), accompagné d’une divulgation non autorisée de données, observée sur des […]",
+        "sections": []
+      },
+      "author_name": "Jean Materne Zambo",
+      "author_username": null,
+      "tags": [
+        "Cybersécurité",
+        "Dernières publications",
+        "Logiciels",
+        "SLIDEHOME",
+        "Technologies",
+        "attaque",
+        "BOAD",
+        "Cybercriminalité",
+        "cybersécurité",
+        "données",
+        "LockBit",
+        "numérique",
+        "RaaS",
+        "rançongiciel",
+        "Digital Business Africa"
+      ],
+      "link": "https://www.digitalbusiness.africa/cyberattaque-boad-zoom-sur-lockbit-lhydre-de-lerne-lockbit-impitoyable-face-aux-donnees",
+      "q": [
+        "africa",
+        "digital"
+      ],
+      "img": [
+        "https://i0.wp.com/www.digitalbusiness.africa/wp-content/uploads/2015/07/Cyber-Security.jpg?fit=682%2C300&ssl=1"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T22:30:43Z",
+      "updated_at": "2027-01-01T06:06:50+00:00",
+      "id": 1967
+    },
+    {
+      "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+      "slug": "trump-exclut-lafrique-du-sud-et-le-rwanda-dun-accord-commercial-preferentiel-avec-les-etats-unis",
+      "is_active": false,
+      "summary": "À compter du 1er janvier 2027, l’Afrique du Sud et le Rwanda perdent leur accès préférentiel au marché américain dans le cadre de l’AGOA, un dispositif commercial destiné à soutenir les exportations des pays africains. Une décision de Donald Trump qui intervient dans un contexte de fortes tensions diplomatiques avec les deux pays.",
+      "content": {
+        "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+        "subtitle": "",
+        "desc": "À compter du 1er janvier 2027, l’Afrique du Sud et le Rwanda perdent leur accès préférentiel au marché américain dans le cadre de l’AGOA, un dispositif commercial destiné à soutenir les exportations des pays africains. Une décision de Donald Trump qui intervient dans un contexte de fortes tensions diplomatiques avec les deux pays.",
+        "sections": []
+      },
+      "author_name": "Anne Verdaguer",
+      "author_username": null,
+      "tags": [
+        "Économie",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
+      "q": [
+        "afrique",
+        "rwanda"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/d598f3dc-cb16-11f1-81c1-2d1c143cdef3/w:1024/p:16x9/Vue-du-port-de-la-zone-%C3%A9conomique-sp%C3%A9ciale-ZES-de-Coega-%C3%A0-Nelson-Mandela-Bay-dans-la-province-du-Cap-Oriental-en-Afrique-du-Sud-le-29-septembre-2026.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T04:58:26Z",
+      "updated_at": "2027-01-01T06:06:51+00:00",
+      "id": 1968
+    },
+    {
+      "title": "Produits africains et fêtes de fin d'année: les dattes du Maghreb s'adaptent pour s'exporter toute l'année [5/5]",
+      "slug": "produits-africains-et-fetes-de-fin-d-annee-les-dattes-du-maghreb-s-adaptent-pour-s-exporter-toute-l-annee-5-5",
+      "is_active": false,
+      "summary": "Rondes, sucrées, séchées ou fourrées à la pâte d'amande, il y a des dattes pour tous les goûts. Longtemps associées à la consommation pendant le Ramadan, les dattes d'Afrique du Nord ont désormais trouvé leur place sur les tables des fêtes de fin d'année.",
+      "content": {
+        "title": "Produits africains et fêtes de fin d'année: les dattes du Maghreb s'adaptent pour s'exporter toute l'année [5/5]",
+        "subtitle": "",
+        "desc": "Rondes, sucrées, séchées ou fourrées à la pâte d'amande, il y a des dattes pour tous les goûts. Longtemps associées à la consommation pendant le Ramadan, les dattes d'Afrique du Nord ont désormais trouvé leur place sur les tables des fêtes de fin d'année.",
+        "sections": []
+      },
+      "author_name": "Marie-Pierre Olphand",
+      "author_username": null,
+      "tags": [
+        "Afrique économie",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261231-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-les-dattes-du-maghreb-s-adaptent-pour-s-exporter-toute-l-ann%C3%A9e-5-5",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/4c7f00e4-15f3-11ea-ade7-005056a99247/w:1024/p:16x9/bionoor_dattes_images_001_0.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T23:23:43Z",
+      "updated_at": "2027-01-01T06:06:51+00:00",
+      "id": 1969
+    },
+    {
+      "title": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
+      "slug": "en-afrique-les-investisseurs-chinois-a-l-offensive-de-la-filiere-avicole",
+      "is_active": false,
+      "summary": "Au Gabon, les importations de poulets de chair doivent être interdites à partir du 1ᵉʳ janvier. Un défi pour un pays qui importe encore l'essentiel de sa consommation, et une aubaine pour les investisseurs chinois, qui multiplient les projets dans le secteur avicole au Gabon comme ailleurs sur le continent. Quelle place les investisseurs chinois comptent-ils prendre sur le marché gabonais ? À terme, ils pourraient assurer à eux seuls plus de la moitié de la consommation nationale de poulet.",
+      "content": {
+        "title": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
+        "subtitle": "",
+        "desc": "Au Gabon, les importations de poulets de chair doivent être interdites à partir du 1ᵉʳ janvier. Un défi pour un pays qui importe encore l'essentiel de sa consommation, et une aubaine pour les investisseurs chinois, qui multiplient les projets dans le secteur avicole au Gabon comme ailleurs sur le continent. Quelle place les investisseurs chinois comptent-ils prendre sur le marché gabonais ? À terme, ils pourraient assurer à eux seuls plus de la moitié de la consommation nationale de poulet.",
+        "sections": []
+      },
+      "author_name": "Clea Broadhurst",
+      "author_username": null,
+      "tags": [
+        "Chronique des matières premières",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-en-afrique-les-investisseurs-chinois-%C3%A0-l-offensive-de-la-fili%C3%A8re-avicole",
+      "q": [
+        "afrique"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/b81b8df8-2f7d-11ed-8070-005056bfb2b6/w:1024/p:16x9/poulet.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-31T23:18:52Z",
+      "updated_at": "2027-01-01T06:06:51+00:00",
+      "id": 1970
     }
   ]
 }
