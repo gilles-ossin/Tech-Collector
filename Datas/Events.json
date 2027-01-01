@@ -44662,6 +44662,178 @@
         "tech"
       ],
       "id": 1788
+    },
+    {
+      "title": "Atlanta Tech Meet-Up",
+      "slug": "atlanta-tech-meet-up",
+      "is_active": false,
+      "description": "Tech meetup in Peachtree Corners, United States",
+      "event_date": "2027-01-05",
+      "location": "Peachtree Corners",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/atlanta-tech-meet-up-318021722",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Atlanta%2520Tech%2520Meet-Up,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25205-6%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Peachtree%2520Corners%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-05",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1789
+    },
+    {
+      "title": "Code and Coffee",
+      "slug": "code-and-coffee-3",
+      "is_active": false,
+      "description": "Tech meetup in Kalamazoo, United States",
+      "event_date": "2027-01-06",
+      "location": "Kalamazoo",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/code-and-coffee-njwxxtykccbjb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Code%2520and%2520Coffee,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Kalamazoo%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1790
+    },
+    {
+      "title": "Hang out and talk code [Alfred's]",
+      "slug": "hang-out-and-talk-code-alfred-s-3",
+      "is_active": false,
+      "description": "Tech meetup in St. Augustine, United States",
+      "event_date": "2027-01-06",
+      "location": "St. Augustine",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/hang-out-and-talk-code-alfred-s-lllzbvykccbhb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Hang%2520out%2520and%2520talk%2520code%2520%255BAlfred's%255D,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:St.%2520Augustine%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1791
+    },
+    {
+      "title": "Portland Geek Dinner - Beaverton/Aloha!",
+      "slug": "portland-geek-dinner-beaverton-aloha",
+      "is_active": false,
+      "description": ".NET meetup in Aloha, United States",
+      "event_date": "2027-01-06",
+      "location": "Aloha",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/portland-geek-dinner-beaverton-aloha-317315056",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Portland%2520Geek%2520Dinner%2520-%2520Beaverton%252FAloha!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Aloha%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup"
+      ],
+      "id": 1792
+    },
+    {
+      "title": "Full Stack Code and Coffee",
+      "slug": "full-stack-code-and-coffee",
+      "is_active": false,
+      "description": ".NET meetup in Winnipeg, Canada",
+      "event_date": "2027-01-06",
+      "location": "Winnipeg",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/full-stack-code-and-coffee-shjsgtykccbjb",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Full%2520Stack%2520Code%2520and%2520Coffee,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206-7%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Winnipeg%252C%2520Canada,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup"
+      ],
+      "id": 1793
+    },
+    {
+      "title": "Lightning Talks!",
+      "slug": "lightning-talks-2",
+      "is_active": false,
+      "description": ".NET meetup in Indianapolis, United States",
+      "event_date": "2027-01-06",
+      "location": "Indianapolis",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/lightning-talks-317289960",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Lightning%2520Talks!,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25206-7%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Indianapolis%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-06",
+      "q": [
+        "meetup"
+      ],
+      "id": 1794
+    },
+    {
+      "title": "Silicon Valley Business Networking (Online)",
+      "slug": "silicon-valley-business-networking-online-8",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-04",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/silicon-valley-business-networking-online-318009078",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Silicon%2520Valley%2520Business%2520Networking%2520(Online)%2520,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25204%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T01:39:28+00:00",
+      "updated_at": "2027-01-01T01:39:28+00:00",
+      "eventDate": "2027-01-04",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1795
     }
   ]
 }
