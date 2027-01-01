@@ -44834,6 +44834,80 @@
         "tech"
       ],
       "id": 1795
+    },
+    {
+      "title": "Creative Mixer | Pizza, Pints & Possibilities",
+      "slug": "creative-mixer-pizza-pints-possibilities",
+      "is_active": false,
+      "description": "Tech meetup in Pasadena, United States",
+      "event_date": "2027-01-03",
+      "location": "Pasadena",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/creative-mixer-pizza-pints-and-possibilities-318037576",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:%2520Creative%2520Mixer%2520%257C%2520Pizza%252C%2520Pints%2520%2526%2520Possibilities,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Pasadena%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T13:57:32+00:00",
+      "updated_at": "2027-01-01T13:57:32+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1796
+    },
+    {
+      "title": "Game Dev Work & Play",
+      "slug": "game-dev-work-play-4",
+      "is_active": false,
+      "description": "Game dev meetup in Nashville, United States",
+      "event_date": "2027-01-03",
+      "location": "Nashville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-dev-work-and-play-318039210",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Dev%2520Work%2520%2526%2520Play,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Nashville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T13:57:32+00:00",
+      "updated_at": "2027-01-01T13:57:32+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup"
+      ],
+      "id": 1797
+    },
+    {
+      "title": "Game Creators Showcase",
+      "slug": "game-creators-showcase",
+      "is_active": false,
+      "description": "Tech meetup in Louisville, United States",
+      "event_date": "2027-01-03",
+      "location": "Louisville",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/game-creators-showcase-318028015",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Game%2520Creators%2520Showcase,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Louisville%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T13:57:32+00:00",
+      "updated_at": "2027-01-01T13:57:32+00:00",
+      "eventDate": "2027-01-03",
+      "q": [
+        "meetup",
+        "tech"
+      ],
+      "id": 1798
     }
   ]
 }
