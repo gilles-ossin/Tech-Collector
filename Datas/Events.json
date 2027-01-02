@@ -44908,6 +44908,58 @@
         "tech"
       ],
       "id": 1798
+    },
+    {
+      "title": "Developer's Gym: LeetCode Practice Session (Jan 2027)",
+      "slug": "developer-s-gym-leetcode-practice-session-jan-2027",
+      "is_active": false,
+      "description": "Tech meetup in Singapore, Singapore",
+      "event_date": "2027-01-09",
+      "location": "Singapore",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/developer-s-gym-leet-code-practice-session-jan-2027-318052772",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Developer's%2520Gym%253A%2520LeetCode%2520Practice%2520Session%2520(Jan%25202027),g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25209%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Singapore%252C%2520Singapore,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T07:03:28+00:00",
+      "updated_at": "2027-01-02T07:03:28+00:00",
+      "eventDate": "2027-01-09",
+      "q": [
+        "meetup",
+        "tech",
+        "developer"
+      ],
+      "id": 1799
+    },
+    {
+      "title": "FREE 3-Hour Claude 101 Workshop",
+      "slug": "free-3-hour-claude-101-workshop",
+      "is_active": false,
+      "description": "Tech meetup Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/free-3-hour-claude-101-workshop-318041926",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FREE%25203-Hour%2520Claude%2520101%2520Workshop,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T07:03:28+00:00",
+      "updated_at": "2027-01-02T07:03:28+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "meetup",
+        "workshop",
+        "tech"
+      ],
+      "id": 1800
     }
   ]
 }
