@@ -61966,6 +61966,65 @@
       "created_at": "2027-01-01T19:02:22Z",
       "updated_at": "2027-01-01T23:25:33+00:00",
       "id": 1981
+    },
+    {
+      "title": "Niger: le président Tiani accorde un délai supplémentaire d'une semaine à la communauté Mahamid pour quitter le pays",
+      "slug": "niger-le-president-tiani-accorde-un-delai-supplementaire-d-une-semaine-a-la-communaute-mahamid-pour-quitter-le-pays",
+      "is_active": false,
+      "summary": "Annoncé dans la soirée du jeudi 31 décembre, à quelques heures seulement de la fin du délai initial fixé par les autorités nigériennes, ce report accordé à la demande de l'Algérie intervient alors que l'exode en cours de la communauté arabe Mahamid en direction du Tchad et du Nigeria tend depuis plusieurs semaines les relations entre Niamey et Ndjamena.",
+      "content": {
+        "title": "Niger: le président Tiani accorde un délai supplémentaire d'une semaine à la communauté Mahamid pour quitter le pays",
+        "subtitle": "",
+        "desc": "Annoncé dans la soirée du jeudi 31 décembre, à quelques heures seulement de la fin du délai initial fixé par les autorités nigériennes, ce report accordé à la demande de l'Algérie intervient alors que l'exode en cours de la communauté arabe Mahamid en direction du Tchad et du Nigeria tend depuis plusieurs semaines les relations entre Niamey et Ndjamena.",
+        "sections": []
+      },
+      "author_name": "RFI",
+      "author_username": null,
+      "tags": [
+        "Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/afrique/20270102-niger-le-pr%C3%A9sident-tiani-accorde-un-d%C3%A9lai-suppl%C3%A9mentaire-d-une-semaine-%C3%A0-la-communaut%C3%A9-mahamid-pour-quitter-le-pays",
+      "q": [
+        "nigeria"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/03631796-e7e3-11f1-b780-ebb478925cf0/w:1024/p:16x9/Photo-3-Daboua.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T03:52:38Z",
+      "updated_at": "2027-01-02T05:36:49+00:00",
+      "id": 1982
+    },
+    {
+      "title": "L'IA et la 3D au secours des amputés de Tanzanie: «J'ai l'impression de marcher sur de l'air»",
+      "slug": "l-ia-et-la-3d-au-secours-des-amputes-de-tanzanie-j-ai-l-impression-de-marcher-sur-de-l-air",
+      "is_active": false,
+      "summary": "En Tanzanie, l'intelligence artificielle et l'impression 3D ouvrent de nouvelles perspectives pour les patients amputés. Une entreprise à Dar es Salaam a développé une gamme de produits imprimés en totalité ou en partie en 3D. Une innovation qui permet aux patients d'avoir des produits sur mesure et plus rapidement.",
+      "content": {
+        "title": "L'IA et la 3D au secours des amputés de Tanzanie: «J'ai l'impression de marcher sur de l'air»",
+        "subtitle": "",
+        "desc": "En Tanzanie, l'intelligence artificielle et l'impression 3D ouvrent de nouvelles perspectives pour les patients amputés. Une entreprise à Dar es Salaam a développé une gamme de produits imprimés en totalité ou en partie en 3D. Une innovation qui permet aux patients d'avoir des produits sur mesure et plus rapidement.",
+        "sections": []
+      },
+      "author_name": "Élodie Goulesque",
+      "author_username": null,
+      "tags": [
+        "Reportage Afrique",
+        "RFI Afrique"
+      ],
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20270101-l-ia-et-la-3d-au-secours-des-amput%C3%A9s-de-tanzanie-j-ai-l-impression-de-marcher-sur-de-l-air",
+      "q": [
+        "ai",
+        "innovation"
+      ],
+      "img": [
+        "https://s.rfi.fr/media/display/a361ad6e-0635-11f2-9de9-59ec80bf33d0/w:1024/p:16x9/protheseTazanie.jpg"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-01T23:42:02Z",
+      "updated_at": "2027-01-02T05:36:49+00:00",
+      "id": 1983
     }
   ]
 }
