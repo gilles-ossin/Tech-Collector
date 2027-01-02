@@ -44960,6 +44960,131 @@
         "tech"
       ],
       "id": 1800
+    },
+    {
+      "title": "checkpoint 1 — games for good",
+      "slug": "checkpoint-1-games-for-good",
+      "is_active": false,
+      "description": "Game dev hackathon Online",
+      "event_date": "2027-01-08",
+      "location": "En ligne",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/checkpoint-1-games-for-good-exkhxqrh",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:checkpoint%25201%2520%25E2%2580%2594%2520games%2520for%2520good,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25208-10%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T17:06:22+00:00",
+      "updated_at": "2027-01-02T17:06:22+00:00",
+      "eventDate": "2027-01-08",
+      "q": [
+        "hackathon"
+      ],
+      "id": 1801
+    },
+    {
+      "title": "FrostByte",
+      "slug": "frostbyte",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) hackathon Online",
+      "event_date": "2027-01-02",
+      "location": "En ligne",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/frost-byte-pmycua4s",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:FrostByte,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25202-17%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T17:06:22+00:00",
+      "updated_at": "2027-01-02T17:06:22+00:00",
+      "eventDate": "2027-01-02",
+      "q": [
+        "hackathon",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1802
+    },
+    {
+      "title": "SunnyHacks Jan 2027",
+      "slug": "sunnyhacks-jan-2027",
+      "is_active": false,
+      "description": "Machine Learning (ML) hackathon Online",
+      "event_date": "2027-01-25",
+      "location": "En ligne",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/sunny-hacks-jan-2027-xgrzj6-h",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:SunnyHacks%2520Jan%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252025%2520-%2520Feb%25201%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T17:06:22+00:00",
+      "updated_at": "2027-01-02T17:06:22+00:00",
+      "eventDate": "2027-01-25",
+      "q": [
+        "hackathon",
+        "machine learning"
+      ],
+      "id": 1803
+    },
+    {
+      "title": "DeveloperWeek 2027 Hackathon",
+      "slug": "developerweek-2027-hackathon",
+      "is_active": false,
+      "description": "Hardware / IoT hackathon in Santa Clara, United States",
+      "event_date": "2027-01-25",
+      "location": "Santa Clara",
+      "type": "Hackathon",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/developer-week-2027-hackathon-owy6xoks",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:DeveloperWeek%25202027%2520Hackathon,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252025%2520-%2520Feb%252011%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Santa%2520Clara%252C%2520United%2520States,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T17:06:22+00:00",
+      "updated_at": "2027-01-02T17:06:22+00:00",
+      "eventDate": "2027-01-25",
+      "q": [
+        "hackathon"
+      ],
+      "id": 1804
+    },
+    {
+      "title": "AIshala Sydney Meetup: Practical AI Workflows",
+      "slug": "aishala-sydney-meetup-practical-ai-workflows",
+      "is_active": false,
+      "description": "Artificial Intelligence (AI) meetup in Sydney, Australia",
+      "event_date": "2027-03-03",
+      "location": "Sydney",
+      "type": "Meetup",
+      "organizer_username": null,
+      "organizer_name": null,
+      "link": "https://dev.events/conferences/a-ishala-sydney-meetup-practical-ai-workflows-lngjgfbu",
+      "attendees_count": null,
+      "img": [
+        "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:AIshala%2520Sydney%2520Meetup%253A%2520Practical%2520AI%2520Workflows,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25203%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Sydney%252C%2520Australia,g_north_west,x_100,y_430/devevents-og_o00xcs.png"
+      ],
+      "status": "pending",
+      "created_at": "2027-01-02T17:06:39+00:00",
+      "updated_at": "2027-01-02T17:06:39+00:00",
+      "eventDate": "2027-03-03",
+      "q": [
+        "meetup",
+        "ai",
+        "artificial intelligence"
+      ],
+      "id": 1805
     }
   ]
 }
